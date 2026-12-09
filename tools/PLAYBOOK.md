@@ -52,3 +52,4 @@ Raw per-query log: `_incoming/LEARNINGS.md` (155+ lines).
 - **Korean Naver blogs** (m.blog.naver.com, search 두바이 영수증 / 두바이 레스토랑 영수증): travellers photograph receipts often (~7 in 108 posts) → At.mosphere 631; target groups/fancy places.
 - **TikTok best for 3,000–4,000**: queue "فاتورة مطعم <upscale restaurant> دبي" for many upscale names, check the last 15% of every result video side by side (~25 s per 40 videos) → Carbone 3,214 (Atlantis The Royal, 8 guests). ~1 in-range bill per 400–500 videos.
 - English "<name> dubai bill" on TikTok beats Arabic for international chains (reviewers like @nojokereview.ae) → Sexy Fish 1,205, Sushisamba 1,253. Arabic chain queries return Saudi/Kuwaiti branches — check the city.
+- Korean Naver close to exhausted (800 posts/10k images OCR-screened → 7 bills). Burj Al Arab guests + Nusr-Et are the richest veins; luxury names = wine. OCR screen scripts: scratchpad/nv2/.

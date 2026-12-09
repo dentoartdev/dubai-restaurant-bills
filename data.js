@@ -113,6 +113,79 @@ window.INVOICES = [
   "added": "2026-12-09"
  },
  {
+  "restaurant": "Thiptara (The Palace Downtown)",
+  "area": "Downtown Dubai",
+  "date": "2026-02-13",
+  "date_source": "receipt",
+  "total": 717.25,
+  "covers": 2,
+  "subtotal": 717.25,
+  "service": 58.55,
+  "vat": 32.2,
+  "fees": 40.99,
+  "items": [
+   {
+    "name": "voss still lg",
+    "qty": 1,
+    "price": 45
+   },
+   {
+    "name": "Green Papaya",
+    "qty": 1,
+    "price": 75
+   },
+   {
+    "name": "Green Curry",
+    "qty": 1,
+    "price": 75
+   },
+   {
+    "name": "Chic Satay",
+    "qty": 1,
+    "price": 90
+   },
+   {
+    "name": "Papaya Thai",
+    "qty": 1,
+    "price": 80
+   },
+   {
+    "name": "Tom Yum lobster",
+    "qty": 1,
+    "price": 130
+   },
+   {
+    "name": "Chic GrnCury",
+    "qty": 1,
+    "price": 175
+   },
+   {
+    "name": "Rice",
+    "qty": 1,
+    "price": 35
+   },
+   {
+    "name": "Ice Cream",
+    "qty": 2,
+    "price": 50
+   },
+   {
+    "name": "UBE Black 5.00 %",
+    "qty": 1,
+    "price": -37.75
+   }
+  ],
+  "source": "Blog (Naver)",
+  "source_url": "https://m.blog.naver.com/0modern_girl/224191510221",
+  "posted": "",
+  "notes": "Korean couple. All-inclusive prices: net 585.53 + MF 7% + SC 10% + VAT 5% printed as breakdown. 5% UBE Black card discount line.",
+  "math_note": "Items 755.00 minus 5% card discount 37.75 = 717.25; MF/SC/VAT are included",
+  "id": "thiptara-the-palace-downtown-2026-02-13-717",
+  "image": "images/thiptara-the-palace-downtown-2026-02-13-717.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-09"
+ },
+ {
   "restaurant": "Carbone",
   "area": "Palm Jumeirah (Atlantis The Royal)",
   "date": "2025-10-25",
