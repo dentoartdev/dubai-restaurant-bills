@@ -292,6 +292,39 @@
   "added": "2026-12-09"
  },
  {
+  "restaurant": "Nobu",
+  "area": "Atlantis The Palm",
+  "date": "2025-12-26",
+  "date_source": "receipt",
+  "total": 834.0,
+  "covers": 3,
+  "subtotal": 834,
+  "service": null,
+  "vat": null,
+  "fees": null,
+  "items": [
+   {
+    "name": "Acqua Panna 1Ltr",
+    "qty": 1,
+    "price": 39
+   },
+   {
+    "name": "Christmas Lunch set (incl. tacos, salad, squid, tiradito, shitake, rolls, lamb chop, duck, salmon, rice, desserts)",
+    "qty": 3,
+    "price": 795
+   }
+  ],
+  "source": "TikTok",
+  "source_url": "https://www.tiktok.com/@ttswas/video/7593609904334671106",
+  "posted": "2026-01-10",
+  "notes": "Christmas set lunch for 3 at Nobu Dubai (The Palm Limited, Crescent Road). Footer: prices inclusive of 7% municipality fee, 10% service charge & 5% VAT. Only a cashier name on the receipt, no customer name. No alcohol.",
+  "math_note": "VAT/service/municipality inclusive, not itemised; 39 + 795 = 834",
+  "id": "nobu-2025-12-26-834",
+  "image": "images/nobu-2025-12-26-834.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-09"
+ },
+ {
   "restaurant": "Carbone",
   "area": "Palm Jumeirah (Atlantis The Royal)",
   "date": "2025-10-25",
