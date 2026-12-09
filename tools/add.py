@@ -21,7 +21,7 @@ def check(b):
     t = num(b["total"]); st = num(b.get("subtotal"))
     if not (600 <= t <= 4000): errs.append(f"total {t} outside 600-4000")
     items = b.get("items") or []
-    if len(items) < 2: errs.append("need full item list")
+    if len(items) < (1 if b.get("single_item_ok") else 2): errs.append("need full item list")
     isum = sum(num(i.get("price", 0)) or 0 for i in items)  # price = line amount
     if st is not None and items and abs(isum - st) > max(2, st * 0.01) and not b.get("math_note"):
         errs.append(f"items sum {isum:.2f} != subtotal {st}")

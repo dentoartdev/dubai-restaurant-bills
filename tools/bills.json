@@ -185,6 +185,35 @@
   "added": "2026-12-09"
  },
  {
+  "restaurant": "Gastronomy (Atlantis, The Palm)",
+  "area": "Palm Jumeirah",
+  "date": "2026-01-01",
+  "date_source": "receipt",
+  "total": 730.0,
+  "covers": 2,
+  "subtotal": 730.0,
+  "service": null,
+  "vat": null,
+  "fees": null,
+  "items": [
+   {
+    "name": "DN Buffet Adult",
+    "qty": 2,
+    "price": 730.0
+   }
+  ],
+  "source": "TikTok",
+  "source_url": "https://www.tiktok.com/@yavkiparoli_dubai/video/7642618598514593031",
+  "posted": "2026-05-22",
+  "notes": "Russian creator, dinner buffet for 2 at Gastronomy, Atlantis The Palm (caption says Atlantis the Royal, header reads '...e Palm'). Footer: prices inclusive of 7% municipality fee, 10% service charge and 5% VAT. No drinks on bill. Frame at ~95% of video.",
+  "math_note": "VAT/service/municipality included in the 730 line price per footer",
+  "single_item_ok": true,
+  "id": "gastronomy-atlantis-the-palm-2026-01-01-730",
+  "image": "images/gastronomy-atlantis-the-palm-2026-01-01-730.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-09"
+ },
+ {
   "restaurant": "Carbone",
   "area": "Palm Jumeirah (Atlantis The Royal)",
   "date": "2025-10-25",
