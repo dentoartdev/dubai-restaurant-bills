@@ -113,6 +113,68 @@ window.INVOICES = [
   "added": "2026-12-09"
  },
  {
+  "restaurant": "At.mosphere Burj Khalifa - The Lounge",
+  "area": "Downtown Dubai (Burj Khalifa)",
+  "date": "2025-09-16",
+  "date_source": "receipt",
+  "total": 631.0,
+  "covers": 2,
+  "subtotal": 631.0,
+  "service": null,
+  "vat": null,
+  "fees": null,
+  "items": [
+   {
+    "name": "Baby Gem Salad",
+    "qty": 1,
+    "price": 115.0
+   },
+   {
+    "name": "Avocado Toast",
+    "qty": 1,
+    "price": 115.0
+   },
+   {
+    "name": "Vegan Roulade",
+    "qty": 1,
+    "price": 140.0
+   },
+   {
+    "name": "Coconut Chia",
+    "qty": 1,
+    "price": 95.0
+   },
+   {
+    "name": "Eira Sparkling Large",
+    "qty": 1,
+    "price": 46.0
+   },
+   {
+    "name": "Lemongrass Ginger",
+    "qty": 1,
+    "price": 60.0
+   },
+   {
+    "name": "Moroccan Mint",
+    "qty": 1,
+    "price": 60.0
+   },
+   {
+    "name": "Pick up Desserts",
+    "qty": 1,
+    "price": 0.0
+   }
+  ],
+  "source": "Naver Blog (Korean)",
+  "source_url": "https://m.blog.naver.com/fangjia79/224074898397",
+  "posted": "",
+  "notes": "Breakfast at At.mosphere The Lounge, Chk 32836, Tbl 204/1, Gst 2, 16 Sep 2025 7:17 AM. Tax invoice header TRN 100479384000003. No alcohol: sparkling water and teas only. VAT/fees not broken out on the visible part (prices are probably inclusive).",
+  "id": "at-mosphere-burj-khalifa-the-lounge-2025-09-16-631",
+  "image": "images/at-mosphere-burj-khalifa-the-lounge-2025-09-16-631.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-09"
+ },
+ {
   "restaurant": "Zuma",
   "area": "DIFC (Gate Village 6)",
   "date": "2025-04-02",

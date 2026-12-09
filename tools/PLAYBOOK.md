@@ -49,3 +49,4 @@ Raw per-query log: `_incoming/LEARNINGS.md` (155+ lines).
 - Food blogs with receipt photos (eatgosee.com files named `<Name>-Receipt`, foodiva) → Monno 756; crawl their sitemaps for 600–800 bills.
 - Luxury names on Tripadvisor (Zuma, Coya, Hakkasan, Nobu, LPM…) have no bill-captioned photos. Tripadvisor via image search is not a 3,000–4,000 source.
 - Google Images in browser: space queries ≥6 s or CAPTCHA after ~45.
+- **Korean Naver blogs** (m.blog.naver.com, search 두바이 영수증 / 두바이 레스토랑 영수증): travellers photograph receipts often (~7 in 108 posts) → At.mosphere 631; target groups/fancy places.
