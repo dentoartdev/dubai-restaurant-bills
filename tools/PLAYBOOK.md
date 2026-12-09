@@ -1,0 +1,41 @@
+# Dubai bills — search playbook (living doc; update after every agent report)
+
+Goal: real, full, legible Dubai restaurant receipts (AED), zero alcohol lines, not Ramadan.
+Ranges: 3000–4000 (rare) · 600–3000 (main dataset → 1000).
+
+## What WORKS (ranked by bills found per hour) — updated 9 Dec 2026 22:15
+
+**For 3000–4000 specifically:** ① Arabic news stories about "overcharging"/"فاتورة مطعم في دبي" ("بالصور") — Gulf families post big alcohol-free bills; open EVERY image in the article (a sharper sibling photo resolves blurry digits) → Nusr-Et 3,850 (2015). ② Arab food vloggers who over-order (CZN Burak 2,606).
+
+| # | Source / method | Keywords / how | Yield so far |
+|---|---|---|---|
+| 1 | **Tripadvisor photos via image search** | Google Images / Bing / DuckDuckGo `i.js` with `"Picture of <Restaurant>" bill` or `tripadvisor dubai restaurant bill`; TA photo filenames are the caption slug (`…/bill.jpg`, `…/receipt.jpg`); full-res = `media-cdn.tripadvisor.com/media/photo-o/<path>` via curl (TA pages themselves 403) | 3 receipts in ~30 min (NAR 655, Times of Arabia 738, Nusr-Et 2,260 w/ mojito); ~70% of first-page `"bill" "Picture of" <place> Dubai` results are real bills, but they're old (2015–19) and small, and the same ~15 recur — rotate restaurant names to get new ones |
+| 2 | **Google Maps review search** | open place → Reviews → magnifier → `bill` (complaint reviews attach the printed check) + `receipt`/`فاتورة`/`الحساب`; contact-sheet the review photos, open only white-paper thumbnails | SLOW: ~30 places, ~600 review photos → 1 bill in 40 photos, mostly <600 or with alcohol; only Zuma 1,030 valid. Exact-word search ("VAT", "overcharged" → 0). Use only for a specific target restaurant |
+| 3 | **TikTok Arabic "bill at the end" phrasing** | photo search `الفاتورة آخر شي دبي`, `الفاتورة اخر الفيديو دبي`; open posts by URL (some profile grids won't load) | RSVP 607; creators who always show the bill: @tastebuds_ae, @trywith.sarah, @uae.335678, @sara.deniz1, @dubai0006 (old posts) — mostly couples, 300–650 AED |
+| 4 | **Arab food vloggers visiting Dubai who over-order** | e.g. @hanyfood (Hany Food) at CZN Burak: 2,606 AED for a small group, bill shown near the end | best lead for 2,000–4,000 alcohol-free bills |
+| 4b | **Arabic news stories (Google/Bing Images, Arabic)** | `فاتورة مطعم دبي درهم`, `فاتورة نصرت دبي`, `بالصور فاتورة مطعم في دبي` → open the article, check every photo | Nusr-Et 3,850 + its 2,707 re-print in one story |
+| 5 | Stack Exchange API (travel.stackexchange) | `api.stackexchange.com` with `filter=withbody` → image URLs | few, near misses |
+| 6 | X/Twitter original images | `pbs.twimg.com/media/<id>?format=jpg&name=orig` | Long Teng 837 |
+
+## What does NOT work (skip)
+| Source / method | Why |
+|---|---|
+| YouTube (110 videos, 8 languages) | vloggers say the price but almost never film the receipt |
+| Instagram (any keyword/hashtag) | multi-word & Arabic keyword search = "No results"; "dubai bill" = viral mega-bills + DEWA; @dubaibills has 0 posts |
+| TikTok English searches ("dubai dinner bill", "bill reveal") | deal/promo videos and caption-only prices |
+| TikTok numbers in query ("فاتورة 3000 درهم") | returns "199 AED offer" promos |
+| Lemon8 | no UAE region; results are US/SG lifestyle |
+| Reddit (any route) | 403/login wall; mirrors bot-check; images deleted |
+| Luxury places on Google Maps (CZN Burak, Coya, Hakkasan, Al Hadheerah) | reviewers post food/chef photos, not bills |
+| Famous names ("Nusr-Et bill", "Salt Bae bill") | viral 100k+ AED alcohol bills |
+| Google Maps "Menu" photo category | menus only |
+| Tripadvisor generic captions "receipt"/"the bill" | exhausted fast, skew to cheap cafés (<600); use exact `"Picture of <exact TA name>"` instead |
+| Image search on receipt words ("Amount Due" "Municipality") | DEWA/legal noise — captions matter, not receipt text |
+| TikTok bulk end-frame scan of review videos | only ~5% show a printed bill; mostly 90–450 AED |
+| Google Maps: Cheesecake Factory, Karam Beirut, Em Sherif Café, Gunaydin, HuQQa | 0 or small/cocktail bills |
+| Ramadan suhoor/iftar videos | excluded by rule |
+| @foodsuae / @ny_reviews / @alfalasi_reviews | overlap the old folder (and recent posts small) |
+
+## Keyword log (agents append: query → hits / looked at)
+
+Raw per-query log: `_incoming/LEARNINGS.md` (155+ lines).

@@ -328,6 +328,147 @@ window.INVOICES = [
   "added": "2026-12-09"
  },
  {
+  "restaurant": "YABA (Chef Shaheen)",
+  "area": "Dubai",
+  "date": "2022-07-15",
+  "date_source": "receipt",
+  "total": 1064.02,
+  "covers": 8,
+  "subtotal": 1013.35,
+  "service": null,
+  "vat": 50.67,
+  "fees": null,
+  "items": [
+   {
+    "name": "Still Water Large (750ml)",
+    "qty": 2,
+    "price": 47.5
+   },
+   {
+    "name": "Chips Karrada (FREE)",
+    "qty": 3,
+    "price": 0.0
+   },
+   {
+    "name": "Still Water Large (750ml)",
+    "qty": 1,
+    "price": 23.75
+   },
+   {
+    "name": "Black Truffle Mushroom Kubba",
+    "qty": 2,
+    "price": 104.5
+   },
+   {
+    "name": "Black Salad",
+    "qty": 1,
+    "price": 45.6
+   },
+   {
+    "name": "Yaki Lamb",
+    "qty": 1,
+    "price": 57.0
+   },
+   {
+    "name": "Dolma",
+    "qty": 2,
+    "price": 228.0
+   },
+   {
+    "name": "Quzi",
+    "qty": 4,
+    "price": 475.0
+   },
+   {
+    "name": "Zabeeb with mountain mint",
+    "qty": 1,
+    "price": 32.0
+   },
+   {
+    "name": "Iraqi Tea",
+    "qty": 8,
+    "price": 0.0
+   },
+   {
+    "name": "Iraqi Tea",
+    "qty": 8,
+    "price": 0.0
+   }
+  ],
+  "source": "Facebook (Iraqi food page 'ناشيونال جيوغرافيك مطاعم' / @n.geo.r)",
+  "source_url": "https://www.facebook.com/NationalGeographicRestaurants/photos/a.100164801711647/619384006456388/",
+  "posted": "2022-07-15",
+  "notes": "Iraqi restaurant YABA by Chef Shaheen in Dubai; post titled 'فاتورة مطعم يابا للشيف العراقي شاهين في دبي'. Invoice copy, Table 20, INV# YJ-22-5170, 8 covers, 15-Jul-2022 06:39 PM. No alcohol (water, Iraqi tea, zabeeb drink). Image is a low-res social card (found via Bing thumbnail tse1.mm.bing.net/th/id/OIP.jdAqBRoOZKahxhfSsYBq5gHaHa); Black Salad digit read as 45.60 and confirmed by arithmetic. The '@n.geo.r' sticker covers only the VAT line's label, not its amount. Full card: news/yaba_1064_post.jpg. Posted date = receipt date (exact post date not visible).",
+  "math_note": "Lines 47.50+0+23.75+104.50+45.60+57.00+228.00+475.00+32.00 = 1,013.35 = printed Sub Total; VAT 5% 50.67 (label hidden by sticker; amount = 5% of 1,013.35); total AED 1,064.02. No service charge.",
+  "id": "yaba-chef-shaheen-2022-07-15-1064",
+  "image": "images/yaba-chef-shaheen-2022-07-15-1064.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-09"
+ },
+ {
+  "restaurant": "CZN Burak (Arsh Restaurant & Cafe)",
+  "area": "Downtown Dubai (Boulevard Point)",
+  "date": "2021-06-09",
+  "date_source": "receipt",
+  "total": 793.0,
+  "covers": 4,
+  "subtotal": 755.24,
+  "service": null,
+  "vat": 37.76,
+  "fees": null,
+  "items": [
+   {
+    "name": "Coca Cola @ 19.00",
+    "qty": 2,
+    "price": 38.0
+   },
+   {
+    "name": "Cola Zero",
+    "qty": 1,
+    "price": 19.0
+   },
+   {
+    "name": "Still Water Sml",
+    "qty": 1,
+    "price": 18.0
+   },
+   {
+    "name": "Lamb Chops in Oven",
+    "qty": 1,
+    "price": 420.0
+   },
+   {
+    "name": "Mixed grilled 2",
+    "qty": 1,
+    "price": 197.0
+   },
+   {
+    "name": "Vine Leaves Dolma",
+    "qty": 1,
+    "price": 32.0
+   },
+   {
+    "name": "Hummus",
+    "qty": 1,
+    "price": 32.0
+   },
+   {
+    "name": "Eggplant Shaksuka",
+    "qty": 1,
+    "price": 37.0
+   }
+  ],
+  "source": "News (Sada / slaati.com, from Rotana Khalijia 'Ya Hala')",
+  "source_url": "https://slaati.com/2021/06/13/p1867260.html",
+  "posted": "2021-06-13",
+  "notes": "Saudi diner Mishal Al-Sharif complained of poor treatment at CZN Burak Boulevard Point (Dubai); table for 4, staff asked if Saudis could pay; he paid double (1,500 SAR) in protest without eating. Printed check: Arsh Restaurant & Cafe, Downtown Boulevard Point, Dubai, server Omar, TBL 202/1, Gst 4, check 140096, 9 Jun'21 11:19 PM. Food 718.00 + Beverage 75.00 = Total Due 793.00; all item lines legible and sum exactly. No alcohol (Coca Cola, Cola Zero, water). Full-res source frame: news/sl1_og.jpg (composite TV still; bill on left).",
+  "math_note": "VAT-inclusive: printed Net Amount 755.24 + VAT 5% 37.76 = AmountDue 793; item lines (38+19+18+420+197+32+32+37) = 793.00. No service charge line.",
+  "id": "czn-burak-arsh-restaurant-cafe-2021-06-09-793",
+  "image": "images/czn-burak-arsh-restaurant-cafe-2021-06-09-793.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-09"
+ },
+ {
   "restaurant": "Times Of Arabia - Al Seef",
   "area": "Al Seef, Creek",
   "date": "2018-07-25",
