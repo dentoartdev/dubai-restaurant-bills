@@ -58,3 +58,4 @@ Raw per-query log: `_incoming/LEARNINGS.md` (155+ lines).
 - Yahoo JP image: drained; "<restaurant> Dubai receipt" surfaces TA photos (swap photo-s→photo-o). DIFC/luxury bills ≥3000 almost always carry alcohol.
 - Hotel-stay vlogs (EU couples, "makan di burj al arab habis") → Al Iwan 1,440 buffet bill. Malay/Indonesian, Gulf-phrasing, Persian/Turkish/Hindi TikTok, Google Maps, Bing/Pinterest/FB reposts, Arabic news image search, JP/CN blogs: all dead for 3,000+.
 - TikTok buffet/brunch + EU hotel-stay vlogs: dead (videos show food, not bills); TikTok search rate-limits after ~20 queries. YouTube long vlogs: dead. Best remaining: Tripadvisor "Picture of <restaurant> Dubai" via Yahoo JP + OCR all photos.
+- Zomato galleries (curl works, 0 receipts/1,000 photos), Foursquare (login), Yelp (403), direct Tripadvisor pages (DataDome captcha after ~40 loads): dead. TA via image search now mostly duplicates.
