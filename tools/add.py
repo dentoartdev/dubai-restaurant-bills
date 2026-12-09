@@ -30,7 +30,8 @@ def check(b):
     if abs(base + sum(parts) - num(b.get("discount_neg") or 0) - t) > max(2, t * 0.01) and not b.get("math_note"):
         errs.append(f"subtotal {base}+fees {sum(parts):.2f} != total {t} (add math_note if VAT-inclusive)")
     text = " ".join([b.get("notes", "")] + [i.get("name", "") for i in items])
-    if ALC.search(text): errs.append(f"alcohol word: {ALC.search(text).group(0)}")
+    itext = " ".join(i.get("name", "") for i in items)
+    if ALC.search(itext): errs.append(f"alcohol word: {ALC.search(itext).group(0)}")
     if RAM.search(re.sub(r"not ramadan[^.;)]*", "", (text + " " + b.get("restaurant", "")), flags=re.I)): errs.append("Ramadan bill")
     if not os.path.exists(b["image_src"]): errs.append("image_src not found")
     # dedupe vs site

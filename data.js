@@ -497,6 +497,104 @@ window.INVOICES = [
   "added": "2026-12-09"
  },
  {
+  "restaurant": "SUSHISAMBA Dubai",
+  "area": "Palm Jumeirah (The St. Regis Gardens)",
+  "date": "2023-07-14",
+  "date_source": "post",
+  "total": 1252.57,
+  "covers": 5,
+  "subtotal": 1181.0,
+  "service": null,
+  "vat": null,
+  "fees": 71.57,
+  "items": [
+   {
+    "name": "Large Still Eira",
+    "qty": 1,
+    "price": 30.0
+   },
+   {
+    "name": "Large Sparkling Eira",
+    "qty": 1,
+    "price": 30.0
+   },
+   {
+    "name": "Virgin Mojito Passion",
+    "qty": 1,
+    "price": 45.0
+   },
+   {
+    "name": "Edamame Spicy",
+    "qty": 1,
+    "price": 33.0
+   },
+   {
+    "name": "Guacamole",
+    "qty": 1,
+    "price": 77.0
+   },
+   {
+    "name": "Corn Salad",
+    "qty": 1,
+    "price": 58.0
+   },
+   {
+    "name": "Salmon Tiradito",
+    "qty": 1,
+    "price": 75.0
+   },
+   {
+    "name": "Samba Dubai Maki",
+    "qty": 1,
+    "price": 155.0
+   },
+   {
+    "name": "California Maki",
+    "qty": 1,
+    "price": 72.0
+   },
+   {
+    "name": "Shrimp Tempura",
+    "qty": 1,
+    "price": 65.0
+   },
+   {
+    "name": "Short Rib",
+    "qty": 1,
+    "price": 196.0
+   },
+   {
+    "name": "Wagyu Ribeye",
+    "qty": 1,
+    "price": 198.0
+   },
+   {
+    "name": "Calamari",
+    "qty": 1,
+    "price": 64.0
+   },
+   {
+    "name": "Pepsi",
+    "qty": 1,
+    "price": 25.0
+   },
+   {
+    "name": "Yuzu Cheesecake",
+    "qty": 1,
+    "price": 58.0
+   }
+  ],
+  "source": "TikTok",
+  "source_url": "https://www.tiktok.com/@marwaaltamimi_/video/7255734220893523202",
+  "posted": "2023-07-14",
+  "notes": "5 covers, group dinner shown in last ~1 s of a 14 s video. Restaurant identified by 'Samba Dubai Maki' item (header cut off). Mojito printed 'Virgin'. No separate VAT line (UAE menu prices VAT-inclusive); Municipality Fee 7% on 1,181.00 = 71.57. Prices print one line above their item name (15 items, 15 amounts, sum checks). Division hint 1,252.57/5 = 250.51.",
+  "math_note": "1181.00 + 71.57 municipality fee = 1252.57; VAT included in item prices",
+  "id": "sushisamba-dubai-2023-07-14-1253",
+  "image": "images/sushisamba-dubai-2023-07-14-1253.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-09"
+ },
+ {
   "id": "long-teng-2023-06-30",
   "restaurant": "Long Teng Seafood Restaurant",
   "area": "Business Bay",
