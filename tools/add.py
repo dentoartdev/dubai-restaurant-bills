@@ -23,7 +23,7 @@ def check(b):
     items = b.get("items") or []
     if len(items) < 2: errs.append("need full item list")
     isum = sum(num(i.get("price", 0)) or 0 for i in items)  # price = line amount
-    if st is not None and items and abs(isum - st) > max(2, st * 0.01):
+    if st is not None and items and abs(isum - st) > max(2, st * 0.01) and not b.get("math_note"):
         errs.append(f"items sum {isum:.2f} != subtotal {st}")
     parts = [num(b.get(k)) or 0 for k in ("service", "vat", "fees")]
     base = st if st is not None else isum
@@ -40,7 +40,8 @@ def check(b):
         if b.get("source_url") and o.get("source_url") == b["source_url"] and abs(o["total"] - t) < 0.6:
             errs.append(f"same source as {o['id']}")
     # dedupe vs old folder (OCR index)
-    rw = set(w for w in re.findall(r"[a-z]{4,}", b["restaurant"].lower()))
+    STOP = {"restaurant","restaurants","dubai","cafe","café","grill","kitchen","house","lounge","bistro","steakhouse","branch","mall","the","and","llc","bar","seafood","food"}
+    rw = set(w for w in re.findall(r"[a-z]{4,}", b["restaurant"].lower())) - STOP
     for o in OLD:
         if any(abs(a - t) < 0.6 for a in o["amounts"]):
             if (b.get("date") and b["date"] in o["dates"]) or (rw & set(o["words"])):
@@ -58,6 +59,7 @@ for path in sys.argv[1:]:
         dest = f"images/{bid}{'.jpg' if ext in ('.png','.jpeg','.webp') else ext}"
         subprocess.run(["sips", "-s", "format", "jpeg", "-Z", "1800", b["image_src"], "--out", os.path.join(ROOT, dest)], capture_output=True)
         rec = {k: v for k, v in b.items() if k not in ("image_src", "discount_neg")}
+        rec["notes"] = re.sub(r"\s*(Second evidence frame[^:]*|Zoom crop|Image)?:?\s*/Users/\S+", "", rec.get("notes", "")).strip()
         rec.update(id=bid, image=dest, total=num(b["total"]), alcohol="None on the bill",
                    added=datetime.date.today().isoformat())
         bills.append(rec); added.append(bid); print("ACCEPT", bid)

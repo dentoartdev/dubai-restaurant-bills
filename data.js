@@ -1,6 +1,190 @@
 // Generated from tools/bills.json by tools/add.py — newest first.
 window.INVOICES = [
  {
+  "restaurant": "RSVP Restaurant",
+  "area": "Box Park, Al Wasl Road",
+  "date": "2026-05-31",
+  "date_source": "receipt",
+  "total": 606.9,
+  "covers": 2,
+  "subtotal": 550.48,
+  "service": 27.52,
+  "vat": 28.9,
+  "fees": null,
+  "items": [
+   {
+    "name": "Wagyu Sando",
+    "qty": 1,
+    "price": 195.0
+   },
+   {
+    "name": "Calamari",
+    "qty": 1,
+    "price": 82.0
+   },
+   {
+    "name": "RSVP Salad",
+    "qty": 1,
+    "price": 86.0
+   },
+   {
+    "name": "Ginger Ale",
+    "qty": 2,
+    "price": 60.0
+   },
+   {
+    "name": "Chicken Picatta",
+    "qty": 1,
+    "price": 155.0
+   }
+  ],
+  "source": "TikTok",
+  "source_url": "https://www.tiktok.com/@tastebuds_ae/photo/7660169138882514184",
+  "posted": "2026-07-08",
+  "notes": "@tastebuds_ae couple dinner, bill is the last slide. Check 139341, Table 35, 31 May 2026 19:32. The printer puts each price one row below its item; mapped in order. Item lines sum to 578.00; printed subtotal 550.48 + 5% service 27.52 + 5% VAT 28.90 = 606.90. Ginger Ale is a soft drink.",
+  "math_note": "Item lines sum to 578.00 VAT-inclusive; printed Subtotal 550.48 is ex-VAT (578/1.05). Total = 550.48 + 27.52 service (5%) + 28.90 VAT = 606.90.",
+  "id": "rsvp-restaurant-2026-05-31-607",
+  "image": "images/rsvp-restaurant-2026-05-31-607.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-09"
+ },
+ {
+  "restaurant": "Zuma",
+  "area": "DIFC (Gate Village 6)",
+  "date": "2025-04-02",
+  "date_source": "receipt",
+  "total": 1030.4,
+  "covers": null,
+  "subtotal": 966.0,
+  "service": null,
+  "vat": 46.0,
+  "fees": 64.4,
+  "items": [
+   {
+    "name": "Eira still",
+    "qty": 1,
+    "price": 38.0
+   },
+   {
+    "name": "Miso soup",
+    "qty": 1,
+    "price": 43.0
+   },
+   {
+    "name": "Spicy crab soup",
+    "qty": 1,
+    "price": 56.0
+   },
+   {
+    "name": "Spicy edamame",
+    "qty": 1,
+    "price": 36.0
+   },
+   {
+    "name": "Crispy squid",
+    "qty": 1,
+    "price": 80.0
+   },
+   {
+    "name": "King crab salad",
+    "qty": 1,
+    "price": 205.0
+   },
+   {
+    "name": "Grilled sweetcorn",
+    "qty": 1,
+    "price": 76.0
+   },
+   {
+    "name": "Spicy beef tenderloin",
+    "qty": 1,
+    "price": 243.0
+   },
+   {
+    "name": "Beef maki",
+    "qty": 1,
+    "price": 88.0
+   },
+   {
+    "name": "Coke zero",
+    "qty": 1,
+    "price": 28.0
+   },
+   {
+    "name": "Special chocolate",
+    "qty": 1,
+    "price": 73.0
+   }
+  ],
+  "source": "Google Maps",
+  "source_url": "https://maps.google.com/?cid=12733616706334140021",
+  "posted": "",
+  "notes": "Google Maps review photo (posted late 2025). Tax invoice CHK 20088875, 2 Apr 2025 15:00 lunch. Item prices include 5% VAT (AED 46 shown as inclusive); 7% municipality fee added on top. No alcohol (still water, Coke Zero). Covers not printed.",
+  "math_note": "VAT 5% (46.00) is included in item prices; total = subtotal 966.00 + municipality fee 64.40 (7% of VAT-exclusive 920) = 1,030.40",
+  "id": "zuma-2025-04-02-1030",
+  "image": "images/zuma-2025-04-02-1030.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-09"
+ },
+ {
+  "restaurant": "CZN Burak",
+  "area": "Downtown Dubai (Boulevard Point)",
+  "date": "2025-02-09",
+  "date_source": "receipt",
+  "total": 2606.0,
+  "covers": null,
+  "subtotal": 2606.0,
+  "service": null,
+  "vat": 124.1,
+  "fees": null,
+  "items": [
+   {
+    "name": "Water Still Large",
+    "qty": 1,
+    "price": 28.0
+   },
+   {
+    "name": "Stuf Lamb Ribs w Vineleaves",
+    "qty": 1,
+    "price": 915.0
+   },
+   {
+    "name": "Salted Roasted Chicken",
+    "qty": 1,
+    "price": 455.0
+   },
+   {
+    "name": "Perde Pilav w Lamb Shank",
+    "qty": 1,
+    "price": 460.0
+   },
+   {
+    "name": "Meter Kebab",
+    "qty": 1,
+    "price": 435.0
+   },
+   {
+    "name": "Ilgaz Tava (name partly legible)",
+    "qty": 1,
+    "price": 255.0
+   },
+   {
+    "name": "Turkish Coffee @ 29.00",
+    "qty": 2,
+    "price": 58.0
+   }
+  ],
+  "source": "TikTok",
+  "source_url": "https://www.tiktok.com/@hanyfood/video/7471316576898125064",
+  "posted": "2025-02-14",
+  "notes": "Hany Food (Egyptian food creator) at CZN Burak Downtown; bill shown at ~5:45 of the video. Tax invoice from Arun Restaurant & Cafe (CZN Burak's operator), 9 Feb 2025 21:43. Printed: Food 2,520 + Beverage 86 = Total Due 2,606; Net 2,481.90 + VAT 5% 124.10 (VAT-inclusive prices). No service charge, no alcohol. Receipt prints 'GST 1' but the food is clearly for a group, so guests are left blank.",
+  "math_note": "VAT-inclusive pricing: items sum to 2606.00 (Food 2520 + Beverage 86); net 2481.90 + VAT 124.10 = 2606.00",
+  "id": "czn-burak-2025-02-09-2606",
+  "image": "images/czn-burak-2025-02-09-2606.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-09"
+ },
+ {
   "id": "long-teng-2023-06-30",
   "restaurant": "Long Teng Seafood Restaurant",
   "area": "Business Bay",
@@ -77,6 +261,137 @@ window.INVOICES = [
   "image": "images/long-teng-2023-06-30.jpg",
   "alcohol": "None on the bill",
   "notes": "Lunch for 3, 12:16–14:09. U-Bora Tower 3, Business Bay. Dish amount 797 + 5% VAT 39.85 = 837 AED. No service charge, no tip.",
+  "added": "2026-12-09"
+ },
+ {
+  "restaurant": "Times Of Arabia - Al Seef",
+  "area": "Al Seef, Creek",
+  "date": "2018-07-25",
+  "date_source": "receipt",
+  "total": 738.15,
+  "covers": null,
+  "subtotal": 703.0,
+  "service": null,
+  "vat": 35.15,
+  "fees": null,
+  "items": [
+   {
+    "name": "Mixed Cold Mezza",
+    "qty": 1,
+    "price": 150.0
+   },
+   {
+    "name": "Kofta Meshwi",
+    "qty": 2,
+    "price": 160.0
+   },
+   {
+    "name": "The Entertainer (discount)",
+    "qty": 1,
+    "price": -80.0
+   },
+   {
+    "name": "The Entertainer (discount)",
+    "qty": 1,
+    "price": -80.0
+   },
+   {
+    "name": "Mixed Grill",
+    "qty": 2,
+    "price": 198.0
+   },
+   {
+    "name": "Fried Prawns",
+    "qty": 2,
+    "price": 230.0
+   },
+   {
+    "name": "Chicken Biryani with Saffron",
+    "qty": 2,
+    "price": 170.0
+   },
+   {
+    "name": "The Entertainer (discount)",
+    "qty": 1,
+    "price": -85.0
+   },
+   {
+    "name": "Water Local Large",
+    "qty": 2,
+    "price": 40.0
+   }
+  ],
+  "source": "Tripadvisor",
+  "source_url": "https://www.tripadvisor.com/LocationPhotoDirectLink-g295424-d13170933-i334577487-Times_of_Arabia_Restaurant_Al_Seef-Dubai_Emirate_of_Dubai.html",
+  "posted": "",
+  "notes": "Tripadvisor photo captioned 'Bill'. Guest bill, Table 110, receipt 22496, 25 Jul 2018 19:01. Three 'The Entertainer' buy-one-get-one discount lines (−80, −80, −85). '#2' printed before items (recorded as quantity). Prices include the 7% municipality fee (per footer); 5% VAT added on top. No alcohol.",
+  "math_note": "items 948.00 - Entertainer discounts 245.00 = 703.00; +5% VAT 35.15 = 738.15. Municipality fee is included in item prices.",
+  "id": "times-of-arabia-al-seef-2018-07-25-738",
+  "image": "images/times-of-arabia-al-seef-2018-07-25-738.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-09"
+ },
+ {
+  "restaurant": "NAR Restaurant",
+  "area": "City Walk",
+  "date": "2017-01-07",
+  "date_source": "receipt",
+  "total": 655.0,
+  "covers": 6,
+  "subtotal": 655.0,
+  "service": null,
+  "vat": null,
+  "fees": null,
+  "items": [
+   {
+    "name": "On The Rocks Mix Up 2",
+    "qty": 1,
+    "price": 32.0
+   },
+   {
+    "name": "Fire Starter Mix 4",
+    "qty": 1,
+    "price": 68.0
+   },
+   {
+    "name": "Pomogranite Juice",
+    "qty": 2,
+    "price": 60.0
+   },
+   {
+    "name": "NAR Mocktail",
+    "qty": 3,
+    "price": 90.0
+   },
+   {
+    "name": "The NAR Mix Grill",
+    "qty": 1,
+    "price": 69.0
+   },
+   {
+    "name": "NAR Mocktail",
+    "qty": 1,
+    "price": 30.0
+   },
+   {
+    "name": "Super Juicy Lamb Chop",
+    "qty": 3,
+    "price": 237.0
+   },
+   {
+    "name": "The NAR Mix Grill",
+    "qty": 1,
+    "price": 69.0
+   }
+  ],
+  "source": "Tripadvisor",
+  "source_url": "https://www.tripadvisor.com/LocationPhotoDirectLink-g295424-d7650843-i240173970-Nar-Dubai_Emirate_of_Dubai.html",
+  "posted": "",
+  "notes": "Tripadvisor photo captioned 'Restaurant bill'. Ticket T001/173923, Table 7, 6 covers, 7 Jan 2017 21:07 — before UAE VAT (2018), so no VAT or service lines. 'On The Rocks Mix Up 2' and 'Fire Starter Mix 4' are shisha flavour mixes (NAR is a grill & shisha venue that does not serve alcohol).",
+  "math_note": "Pre-VAT bill: items sum to 655.00 = total.",
+  "id": "nar-restaurant-2017-01-07-655",
+  "image": "images/nar-restaurant-2017-01-07-655.jpg",
+  "alcohol": "None on the bill",
   "added": "2026-12-09"
  }
 ];
