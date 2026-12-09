@@ -1739,6 +1739,54 @@ window.INVOICES = [
   "added": "2026-12-09"
  },
  {
+  "restaurant": "Scalini (Garden, Four Seasons Jumeirah)",
+  "area": "Jumeirah",
+  "date": "2018-06-11",
+  "date_source": "receipt",
+  "total": 863.67,
+  "covers": 2,
+  "subtotal": 757.0,
+  "service": null,
+  "vat": 37.85,
+  "fees": 68.82,
+  "items": [
+   {
+    "name": "Gamberoni Medite",
+    "qty": 2,
+    "price": 560.0
+   },
+   {
+    "name": "Patate Rosmarino",
+    "qty": 2,
+    "price": 60.0
+   },
+   {
+    "name": "Sorbet Selection",
+    "qty": 1,
+    "price": 50.0
+   },
+   {
+    "name": "Chocolate cake",
+    "qty": 1,
+    "price": 65.0
+   },
+   {
+    "name": "Still Water",
+    "qty": 1,
+    "price": 22.0
+   }
+  ],
+  "source": "Tripadvisor",
+  "source_url": "https://www.tripadvisor.com/LocationPhotoDirectLink-g295424-d13388470-i327338814-Scalini-Dubai_Emirate_of_Dubai.html",
+  "posted": "2018-06-11",
+  "notes": "Tripadvisor review photo, full-res photo-o. 2 guests, no alcohol (still water only). Fee line = Municipality fee 68.82. Name on bill is the server.",
+  "math_note": "",
+  "id": "scalini-garden-four-seasons-jumeirah-2018-06-11-864",
+  "image": "images/scalini-garden-four-seasons-jumeirah-2018-06-11-864.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-09"
+ },
+ {
   "restaurant": "Al Hallab Bab El Bahr",
   "area": "Downtown Dubai",
   "date": "2017-09-06",
