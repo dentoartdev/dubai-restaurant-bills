@@ -46,3 +46,6 @@ Raw per-query log: `_incoming/LEARNINGS.md` (155+ lines).
 - Tripadvisor loads in the built-in browser; review search "bill" works but few attach photos; gallery stops ~90 photos.
 - Iraqi Facebook food pages ("ناشيونال جيوغرافيك مطاعم", "يوميات مطاعم بغداد") post Dubai bills of Iraqi groups → YABA 1,064; images via Bing copy tse1.mm.bing.net/th/id/<id>?w=1200.
 - Saudi tabloids (slaati.com) use the bill TV still as main image → CZN Burak 793.
+- Food blogs with receipt photos (eatgosee.com files named `<Name>-Receipt`, foodiva) → Monno 756; crawl their sitemaps for 600–800 bills.
+- Luxury names on Tripadvisor (Zuma, Coya, Hakkasan, Nobu, LPM…) have no bill-captioned photos. Tripadvisor via image search is not a 3,000–4,000 source.
+- Google Images in browser: space queries ≥6 s or CAPTCHA after ~45.

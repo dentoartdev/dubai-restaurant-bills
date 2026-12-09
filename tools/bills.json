@@ -327,6 +327,109 @@
   "added": "2026-12-09"
  },
  {
+  "restaurant": "Monno Restaurant LLC",
+  "area": "Jumeirah",
+  "date": "2022-11-19",
+  "date_source": "receipt",
+  "total": 756.0,
+  "covers": null,
+  "subtotal": 720.0,
+  "service": null,
+  "vat": 36.0,
+  "fees": null,
+  "items": [
+   {
+    "name": "Bread and Olives",
+    "qty": 1,
+    "price": 0.0
+   },
+   {
+    "name": "Water Large",
+    "qty": 1,
+    "price": 26.0
+   },
+   {
+    "name": "Calamari",
+    "qty": 1,
+    "price": 55.0
+   },
+   {
+    "name": "Gnocchi Tomato",
+    "qty": 1,
+    "price": 65.0
+   },
+   {
+    "name": "Trofie Pesto",
+    "qty": 1,
+    "price": 85.0
+   },
+   {
+    "name": "Salamino di Wagyu",
+    "qty": 1,
+    "price": 75.0
+   },
+   {
+    "name": "Filetto di Manzo AF",
+    "qty": 1,
+    "price": 175.0
+   },
+   {
+    "name": "Insalata di Fichi",
+    "qty": 1,
+    "price": 48.0
+   },
+   {
+    "name": "Water Large",
+    "qty": 1,
+    "price": 26.0
+   },
+   {
+    "name": "Cannolo Siciliano",
+    "qty": 1,
+    "price": 35.0
+   },
+   {
+    "name": "Tiramisu",
+    "qty": 1,
+    "price": 35.0
+   },
+   {
+    "name": "Souffle al Cioccolato",
+    "qty": 1,
+    "price": 47.0
+   },
+   {
+    "name": "Cappucino",
+    "qty": 1,
+    "price": 22.0
+   },
+   {
+    "name": "Espresso Double",
+    "qty": 1,
+    "price": 24.0
+   },
+   {
+    "name": "Tea Selections",
+    "qty": 1,
+    "price": 22.0
+   },
+   {
+    "name": "Sparkling Water S",
+    "qty": 1,
+    "price": 16.0
+   }
+  ],
+  "source": "Blog (eatgosee.com)",
+  "source_url": "https://eatgosee.com/wp-content/uploads/2022/12/Monno-Receipt-2.webp",
+  "posted": "2022-12",
+  "notes": "Food-blog review receipt (Monno, Jumeirah). Check 112754, table 20, 19 Nov 2022 18:00. No alcohol lines.",
+  "math_note": "Item prices are VAT-inclusive: items sum to 756.00 = total; printed sub-total 720.00 + VAT 36.00 = 756.00.",
+  "id": "monno-restaurant-llc-2022-11-19-756",
+  "image": "images/monno-restaurant-llc-2022-11-19-756.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-09"
+ },
+ {
   "restaurant": "YABA (Chef Shaheen)",
   "area": "Dubai",
   "date": "2022-07-15",
