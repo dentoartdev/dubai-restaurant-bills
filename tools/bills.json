@@ -185,6 +185,84 @@
   "added": "2026-12-09"
  },
  {
+  "restaurant": "Coffeemania GCC",
+  "area": "",
+  "date": "2026-01-04",
+  "date_source": "receipt",
+  "total": 858.0,
+  "covers": 3,
+  "subtotal": 858.0,
+  "service": null,
+  "vat": 40.86,
+  "fees": null,
+  "items": [
+   {
+    "name": "Children's blini 80g",
+    "qty": 1,
+    "price": 48.0
+   },
+   {
+    "name": "Chicken broth with meatballs 270g",
+    "qty": 1,
+    "price": 50.0
+   },
+   {
+    "name": "Fresh460",
+    "qty": 1,
+    "price": 0.0
+   },
+   {
+    "name": "Fresh Orange 115ml",
+    "qty": 4,
+    "price": 88.0
+   },
+   {
+    "name": "Filette still 375 ml",
+    "qty": 1,
+    "price": 32.0
+   },
+   {
+    "name": "Greco Salad 380g",
+    "qty": 1,
+    "price": 100.0
+   },
+   {
+    "name": "Pozharsky cutlet 350g",
+    "qty": 1,
+    "price": 150.0
+   },
+   {
+    "name": "Fresh Green 460ml",
+    "qty": 1,
+    "price": 49.0
+   },
+   {
+    "name": "Tartar Parisian 225g",
+    "qty": 1,
+    "price": 150.0
+   },
+   {
+    "name": "Apple & Fir Tree & Lemon 350ml",
+    "qty": 1,
+    "price": 41.0
+   },
+   {
+    "name": "Salmon Poke 210g",
+    "qty": 1,
+    "price": 150.0
+   }
+  ],
+  "source": "Telegram",
+  "source_url": "https://t.me/istomin_chef/3566",
+  "posted": "2026-01-04",
+  "notes": "Russian chef's family (3 guests) review of the newly opened Coffeemania in Dubai; bill split per guest (218 + 299 + 341). Post confirms Dubai and 858 AED. Borscht was removed from the bill. 'Apple & Fir Tree & Lemon' is a house lemonade (Coffeemania is a cafe, no alcohol). No name/signature on bill.",
+  "math_note": "VAT 5% included in prices; no service charge line",
+  "id": "coffeemania-gcc-2026-01-04-858",
+  "image": "images/coffeemania-gcc-2026-01-04-858.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-09"
+ },
+ {
   "restaurant": "Gastronomy (Atlantis, The Palm)",
   "area": "Palm Jumeirah",
   "date": "2026-01-01",
@@ -1400,6 +1478,74 @@
   "added": "2026-12-09"
  },
  {
+  "restaurant": "Hakkasan",
+  "area": "Atlantis The Palm, Crescent Road, Palm Jumeirah",
+  "date": "2019-08-03",
+  "date_source": "receipt",
+  "total": 1351.0,
+  "covers": null,
+  "subtotal": 1351.0,
+  "service": null,
+  "vat": null,
+  "fees": null,
+  "items": [
+   {
+    "name": "Fresh Orange Juice",
+    "qty": 1,
+    "price": 37.0
+   },
+   {
+    "name": "Mushroom soup",
+    "qty": 2,
+    "price": 120.0
+   },
+   {
+    "name": "Peking duck",
+    "qty": 1,
+    "price": 698.0
+   },
+   {
+    "name": "Spicy prawn",
+    "qty": 1,
+    "price": 165.0
+   },
+   {
+    "name": "Tofu claypot",
+    "qty": 1,
+    "price": 80.0
+   },
+   {
+    "name": "Satay chicken",
+    "qty": 1,
+    "price": 115.0
+   },
+   {
+    "name": "Hakka noodle",
+    "qty": 1,
+    "price": 78.0
+   },
+   {
+    "name": "Duck 2nd Course",
+    "qty": 1,
+    "price": 0.0
+   },
+   {
+    "name": "Coca Cola Light Bottle",
+    "qty": 2,
+    "price": 58.0
+   }
+  ],
+  "source": "Tripadvisor",
+  "source_url": "https://www.tripadvisor.com/LocationPhotoDirectLink-g295424-d2417528-i439127404-Hakkasan_Dubai-Dubai_Emirate_of_Dubai.html",
+  "posted": "2019-08-03",
+  "notes": "Dinner 18:11, CHK 1590, TBL 17/1. Full-res photo-o from media-cdn.tripadvisor.com/media/daodao/photo-o/18/af/d1/e1/photo7jpg.jpg. All drinks soft (orange juice, Coke Light). Guest count not printed.",
+  "math_note": "Footer: prices inclusive of 7% municipality fee, 10% service charge and 5% VAT; subtotal = total.",
+  "id": "hakkasan-2019-08-03-1351",
+  "image": "images/hakkasan-2019-08-03-1351.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-09"
+ },
+ {
   "restaurant": "Sky View Bar (Burj Al Arab)",
   "area": "Umm Suqeim / Burj Al Arab",
   "date": "2018-10-04",
@@ -1618,6 +1764,69 @@
   "math_note": "Pre-VAT bill: items sum to 655.00 = total.",
   "id": "nar-restaurant-2017-01-07-655",
   "image": "images/nar-restaurant-2017-01-07-655.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-09"
+ },
+ {
+  "restaurant": "La Petite Maison",
+  "area": "DIFC, Gate Village Building 08",
+  "date": "2015-12-19",
+  "date_source": "receipt",
+  "total": 982.3,
+  "covers": 2,
+  "subtotal": 893.0,
+  "service": null,
+  "vat": null,
+  "fees": 89.3,
+  "items": [
+   {
+    "name": "Evian",
+    "qty": 1,
+    "price": 28.0
+   },
+   {
+    "name": "Oyster",
+    "qty": 4,
+    "price": 180.0
+   },
+   {
+    "name": "Quinoa",
+    "qty": 1,
+    "price": 45.0
+   },
+   {
+    "name": "Rib Eye",
+    "qty": 1,
+    "price": 295.0
+   },
+   {
+    "name": "Lamb Cutlets",
+    "qty": 1,
+    "price": 185.0
+   },
+   {
+    "name": "Gratinated Potatoes",
+    "qty": 1,
+    "price": 35.0
+   },
+   {
+    "name": "Cranberry Juice",
+    "qty": 2,
+    "price": 30.0
+   },
+   {
+    "name": "Snails",
+    "qty": 1,
+    "price": 95.0
+   }
+  ],
+  "source": "Tripadvisor",
+  "source_url": "https://www.tripadvisor.com/LocationPhotoDirectLink-g295424-d2139844-i51694335-La_Petite_Maison-Dubai_Emirate_of_Dubai.html",
+  "posted": "2015-12-19",
+  "notes": "Lunch 12:45pm, table 88, 2 covers. Logo cropped; venue from the Tripadvisor page and printed tel 04 439 (LPM's number 04 439 0505). Pre-VAT era (2015): 10% authority fee only. Drinks: Evian, cranberry juice.",
+  "math_note": "893.00 + 10% authority fee 89.30 = 982.30.",
+  "id": "la-petite-maison-2015-12-19-982",
+  "image": "images/la-petite-maison-2015-12-19-982.jpg",
   "alcohol": "None on the bill",
   "added": "2026-12-09"
  },
