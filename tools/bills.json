@@ -423,6 +423,79 @@
   "added": "2026-12-09"
  },
  {
+  "restaurant": "Sexy Fish Dubai",
+  "area": "DIFC",
+  "date": "2025-01-29",
+  "date_source": "receipt",
+  "total": 1205.33,
+  "covers": 2,
+  "subtotal": 1130.0,
+  "service": null,
+  "vat": 53.81,
+  "fees": 75.33,
+  "items": [
+   {
+    "name": "Rock Shrimp & Yuzu Mayo",
+    "qty": 1,
+    "price": 103.0
+   },
+   {
+    "name": "Prawn Gyoza",
+    "qty": 1,
+    "price": 105.0
+   },
+   {
+    "name": "Yellowtail Mandarin",
+    "qty": 1,
+    "price": 98.0
+   },
+   {
+    "name": "Salmon Tartare",
+    "qty": 1,
+    "price": 87.0
+   },
+   {
+    "name": "Salmon & Avocado",
+    "qty": 1,
+    "price": 67.0
+   },
+   {
+    "name": "Tiger Prawn Tempura Maki",
+    "qty": 1,
+    "price": 78.0
+   },
+   {
+    "name": "Caramelized Black Cod",
+    "qty": 1,
+    "price": 247.0
+   },
+   {
+    "name": "Spicy Beef Tenderloin (Medium)",
+    "qty": 1,
+    "price": 243.0
+   },
+   {
+    "name": "Kimchi Fried Rice",
+    "qty": 1,
+    "price": 72.0
+   },
+   {
+    "name": "Eira Sparkling Large",
+    "qty": 1,
+    "price": 30.0
+   }
+  ],
+  "source": "TikTok",
+  "source_url": "https://www.tiktok.com/@nojokereview.ae/video/7465699911418252551",
+  "posted": "2025-01-30",
+  "notes": "Couple dinner, CHK 210836 TBL 109/1 GST 2. Prices VAT-inclusive (VAT 5% 53.81 printed inside 1,130). Food 1,100 + Non Alcoholic Beverage 30; 7% Authority Fee 75.33.",
+  "math_note": "1130.00 items (VAT-inclusive) + 75.33 authority fee = 1205.33",
+  "id": "sexy-fish-dubai-2025-01-29-1205",
+  "image": "images/sexy-fish-dubai-2025-01-29-1205.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-09"
+ },
+ {
   "id": "long-teng-2023-06-30",
   "restaurant": "Long Teng Seafood Restaurant",
   "area": "Business Bay",
