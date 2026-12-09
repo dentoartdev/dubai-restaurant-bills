@@ -56,3 +56,4 @@ Raw per-query log: `_incoming/LEARNINGS.md` (155+ lines).
 - Russian TikTok queries (счет ресторан дубай, чек ресторан дубай дирхам) → Gastronomy Atlantis 730; couples 300–900. Arabic name+فاتورة shows a bill in ~8/100 videos vs ~2/100 English. Check two points near video end (last 2–3%). Group-dinner wording = dead end.
 - Russian TikTok/Telegram: poor for 3,000–4,000 (Coffeemania 858 only). Telegram in-channel search t.me/s/<ch>?q=чек works.
 - Yahoo JP image: drained; "<restaurant> Dubai receipt" surfaces TA photos (swap photo-s→photo-o). DIFC/luxury bills ≥3000 almost always carry alcohol.
+- Hotel-stay vlogs (EU couples, "makan di burj al arab habis") → Al Iwan 1,440 buffet bill. Malay/Indonesian, Gulf-phrasing, Persian/Turkish/Hindi TikTok, Google Maps, Bing/Pinterest/FB reposts, Arabic news image search, JP/CN blogs: all dead for 3,000+.
