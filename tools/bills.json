@@ -641,6 +641,64 @@
   "added": "2026-12-09"
  },
  {
+  "restaurant": "Le Petit Beefbar (MB Hospitality Limited)",
+  "area": "DIFC, Gate Village 02",
+  "date": "2025-02-26",
+  "date_source": "receipt",
+  "total": 1088.0,
+  "covers": 3,
+  "subtotal": 1020.0,
+  "service": null,
+  "vat": 48.58,
+  "fees": 68.0,
+  "items": [
+   {
+    "name": "Filet Frites",
+    "qty": 1,
+    "price": 195.0
+   },
+   {
+    "name": "La Sauce Beef Bar",
+    "qty": 1,
+    "price": 25.0
+   },
+   {
+    "name": "Seasonal vegetables",
+    "qty": 1,
+    "price": 30.0
+   },
+   {
+    "name": "Signature Bao Bun",
+    "qty": 1,
+    "price": 95.0
+   },
+   {
+    "name": "Wagyu fillet mignon",
+    "qty": 2,
+    "price": 590.0
+   },
+   {
+    "name": "La Sauce Beef Bar",
+    "qty": 1,
+    "price": 25.0
+   },
+   {
+    "name": "Evian Still",
+    "qty": 2,
+    "price": 60.0
+   }
+  ],
+  "source": "Tripadvisor",
+  "source_url": "https://www.tripadvisor.in/Restaurant_Review-g295424-d25241519-Reviews-Le_Petit_Beefbar-Dubai_Emirate_of_Dubai.html",
+  "posted": "2025-02-26",
+  "notes": "Lunch 15:04, 3 guests, table 25. Logo cut off at top; venue from the Tripadvisor page + DIFC Gate Village address. Image: dynamic-media-cdn.tripadvisor.com/media/photo-o/2f/18/d1/92/caption.jpg. Service not included.",
+  "math_note": "Prices VAT-inclusive: 1020 + 68 authority fee (7%) = 1088; VAT 48.58 printed as included.",
+  "id": "le-petit-beefbar-mb-hospitality-limited-2025-02-26-1088",
+  "image": "images/le-petit-beefbar-mb-hospitality-limited-2025-02-26-1088.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-09"
+ },
+ {
   "restaurant": "CZN Burak",
   "area": "Downtown Dubai (Boulevard Point)",
   "date": "2025-02-09",
@@ -1338,6 +1396,97 @@
   "math_note": "VAT-inclusive: printed Net Amount 755.24 + VAT 5% 37.76 = AmountDue 793; item lines (38+19+18+420+197+32+32+37) = 793.00. No service charge line.",
   "id": "czn-burak-arsh-restaurant-cafe-2021-06-09-793",
   "image": "images/czn-burak-arsh-restaurant-cafe-2021-06-09-793.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-09"
+ },
+ {
+  "restaurant": "Sky View Bar (Burj Al Arab)",
+  "area": "Umm Suqeim / Burj Al Arab",
+  "date": "2018-10-04",
+  "date_source": "receipt",
+  "total": 1370.0,
+  "covers": 2,
+  "subtotal": 1118.35,
+  "service": 190.14,
+  "vat": 61.51,
+  "fees": null,
+  "items": [
+   {
+    "name": "Skyview Bar A/Tea",
+    "qty": 2,
+    "price": 1270.0
+   },
+   {
+    "name": "Window",
+    "qty": 1,
+    "price": 100.0
+   }
+  ],
+  "source": "Japanese blog",
+  "source_url": "https://cat-horizon.com/burj_al_arab-afternoon_tea/",
+  "posted": "2018-11-03",
+  "notes": "Japanese traveller blog (image hosted on hatena fotolife katsushika-miyah 20181103). Burj Al Arab Sky View Bar tax invoice, Jumeirah Beach Resort LLC, CHK 4586, TBL 64/1, 2 guests, walk-in, 4 Oct 2018 13:19. Afternoon tea x2 @635 + window seat 100. No alcohol lines. Name/room/signature fields are blank.",
+  "math_note": "Prices inclusive: footer 'Price Incl. 7% M.Fees, 10% SC & 5% VAT'. Printed breakdown Net 1118.35 + MF & SVC 190.14 + VAT 61.51 = 1370.00; 'subtotal' field holds the printed Net Amount (printed Subtotal line = 1370.00).",
+  "id": "sky-view-bar-burj-al-arab-2018-10-04-1370",
+  "image": "images/sky-view-bar-burj-al-arab-2018-10-04-1370.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-09"
+ },
+ {
+  "restaurant": "Nusr-Et (Nusret Restaurant LLC, Four Seasons Jumeirah)",
+  "area": "Jumeirah (Four Seasons Resort)",
+  "date": "2018-08-02",
+  "date_source": "receipt",
+  "total": 657.0,
+  "covers": 2,
+  "subtotal": 657.0,
+  "service": null,
+  "vat": 31.28,
+  "fees": 40.95,
+  "items": [
+   {
+    "name": "Fillet Mignon",
+    "qty": 1,
+    "price": 337.0
+   },
+   {
+    "name": "Nusret Burger",
+    "qty": 1,
+    "price": 135.0
+   },
+   {
+    "name": "Spinach",
+    "qty": 1,
+    "price": 28.0
+   },
+   {
+    "name": "Jacket Potato",
+    "qty": 1,
+    "price": 28.0
+   },
+   {
+    "name": "Chips",
+    "qty": 1,
+    "price": 28.0
+   },
+   {
+    "name": "Nusret Baklava",
+    "qty": 1,
+    "price": 62.0
+   },
+   {
+    "name": "Still Water 800",
+    "qty": 1,
+    "price": 39.0
+   }
+  ],
+  "source": "Tripadvisor",
+  "source_url": "https://www.tripadvisor.com/LocationPhotoDirectLink-g295424-d7684584-i435598147-Nusr_Et_Steakhouse_Dubai-Dubai_Emirate_of_Dubai.html",
+  "posted": "2018-08",
+  "notes": "Tripadvisor traveller photo, full-res photo-o. Table 53, 2 guests, chk 6169. No alcohol (still water only). No customer name on the slip.",
+  "math_note": "Prices inclusive of 5% VAT (31.28) and Municipality fee (40.95); items sum to 657.00 = Amount Due.",
+  "id": "nusr-et-nusret-restaurant-llc-four-seaso-2018-08-02-657",
+  "image": "images/nusr-et-nusret-restaurant-llc-four-seaso-2018-08-02-657.jpg",
   "alcohol": "None on the bill",
   "added": "2026-12-09"
  },
