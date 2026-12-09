@@ -112,6 +112,119 @@
   "added": "2026-12-09"
  },
  {
+  "restaurant": "Carbone",
+  "area": "Palm Jumeirah (Atlantis The Royal)",
+  "date": "2025-10-25",
+  "date_source": "receipt",
+  "total": 3214.0,
+  "covers": 8,
+  "subtotal": 3214.0,
+  "service": null,
+  "vat": null,
+  "fees": null,
+  "items": [
+   {
+    "name": "Acqua Panna 1Ltr",
+    "qty": 1,
+    "price": 40.0
+   },
+   {
+    "name": "Pepsi Zero Can",
+    "qty": 2,
+    "price": 64.0
+   },
+   {
+    "name": "PF Virgin Mojito",
+    "qty": 2,
+    "price": 120.0
+   },
+   {
+    "name": "F&S Ginger Ale",
+    "qty": 2,
+    "price": 70.0
+   },
+   {
+    "name": "Carpaccio",
+    "qty": 1,
+    "price": 135.0
+   },
+   {
+    "name": "Caprese",
+    "qty": 1,
+    "price": 175.0
+   },
+   {
+    "name": "Ceasar alla ZZ",
+    "qty": 1,
+    "price": 140.0
+   },
+   {
+    "name": "Spicy Rigatoni",
+    "qty": 2,
+    "price": 250.0
+   },
+   {
+    "name": "Meatball",
+    "qty": 1,
+    "price": 120.0
+   },
+   {
+    "name": "Angel Hair Aop",
+    "qty": 1,
+    "price": 95.0
+   },
+   {
+    "name": "Shrimp Scampi",
+    "qty": 4,
+    "price": 680.0
+   },
+   {
+    "name": "NY Strip",
+    "qty": 1,
+    "price": 935.0
+   },
+   {
+    "name": "Grilled Asparagus",
+    "qty": 1,
+    "price": 75.0
+   },
+   {
+    "name": "Americano",
+    "qty": 1,
+    "price": 50.0
+   },
+   {
+    "name": "Flat White",
+    "qty": 1,
+    "price": 50.0
+   },
+   {
+    "name": "Single Espresso",
+    "qty": 1,
+    "price": 45.0
+   },
+   {
+    "name": "Chocolate Cake",
+    "qty": 1,
+    "price": 85.0
+   },
+   {
+    "name": "Tiramisu",
+    "qty": 1,
+    "price": 85.0
+   }
+  ],
+  "source": "TikTok",
+  "source_url": "https://www.tiktok.com/@taimalfalasi/video/7565458470061886737",
+  "posted": "2025-10-26",
+  "notes": "Receipt header 'Dubai, UAE / Carbone', CHK 4580, TBL 92/1, '92/ALFALASI/EXT', GST 8, 25 Oct '25 23:21. 18 lines; the printout is skewed so each price sits slightly below its item name, but 18 names and 18 amounts in order sum exactly to the printed 3,214.00. No alcohol: the mojitos are printed 'Virgin', ginger ale is a soft drink. Area is not printed: Carbone's only Dubai branch is in Atlantis The Royal, and the bill has a 'Room #' line, which fits a hotel. Bill shown at 38-39s, the last second of a 39s video. Larger crops: .../mcp-Claude_Browser-blob-1796836911483-62gesh.jpg (top) and .../mcp-Claude_Browser-blob-1796836917595-kgq5p3.jpg (bottom). DE-DUP WARNING: the poster is @taimalfalasi and the reservation reads ALFALASI, so this may already be in the old @alfalasi_reviews collection.",
+  "math_note": "All-inclusive: the footer reads 'Prices are Inclusive of 7% Municipality Fee, 10% Service Charge & 5% VAT'. Printed Subtotal 3,214.00 = Amt Due 3,214.00. VAT, service and municipality amounts are not printed separately.",
+  "id": "carbone-2025-10-25-3214",
+  "image": "images/carbone-2025-10-25-3214.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-09"
+ },
+ {
   "restaurant": "At.mosphere Burj Khalifa - The Lounge",
   "area": "Downtown Dubai (Burj Khalifa)",
   "date": "2025-09-16",
