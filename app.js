@@ -129,6 +129,7 @@
       inv.service != null ? ["Service charge", `<span class="amt">${money(inv.service)}</span>`] : null,
       inv.vat != null ? ["VAT", `<span class="amt">${money(inv.vat)}</span>`] : null,
       inv.fees != null ? ["Municipality / tourism fee", `<span class="amt">${money(inv.fees)}</span>`] : null,
+      inv.alcohol ? ["Alcohol", esc(inv.alcohol)] : null,
       ["Source", esc(inv.source)],
       inv.posted ? ["Posted online", fmtDate(inv.posted)] : null,
     ].filter(Boolean);
