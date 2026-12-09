@@ -1,6 +1,70 @@
 // Generated from tools/bills.json by tools/add.py — newest first.
 window.INVOICES = [
  {
+  "restaurant": "La Maison Ani",
+  "area": "Downtown Dubai",
+  "date": "2026-08-30",
+  "date_source": "receipt",
+  "total": 675.0,
+  "covers": 4,
+  "subtotal": 642.86,
+  "service": null,
+  "vat": 32.14,
+  "fees": null,
+  "items": [
+   {
+    "name": "Caesar Salad Chicken",
+    "qty": 1,
+    "price": 100.0
+   },
+   {
+    "name": "Burrata Salad",
+    "qty": 1,
+    "price": 95.0
+   },
+   {
+    "name": "Escargots",
+    "qty": 1,
+    "price": 110.0
+   },
+   {
+    "name": "Crispy Calamari",
+    "qty": 1,
+    "price": 75.0
+   },
+   {
+    "name": "Warm Prawn",
+    "qty": 1,
+    "price": 95.0
+   },
+   {
+    "name": "Diavola",
+    "qty": 1,
+    "price": 95.0
+   },
+   {
+    "name": "Sprite",
+    "qty": 2,
+    "price": 70.0
+   },
+   {
+    "name": "Ginger Ale",
+    "qty": 1,
+    "price": 35.0
+   }
+  ],
+  "source": "TikTok",
+  "source_url": "https://www.tiktok.com/@foundbyy/video/7685109049997741333",
+  "posted": "2026-09-13",
+  "notes": "Tax invoice from Chez Carine Restaurant and Cafe (La Maison Ani), check 219650, table 20, 4 guests, 30 Aug 2026 20:40. Food 570 + Beverage 105 = Total Due 675; VAT-inclusive (32.14 VAT printed). No service charge, no alcohol (Ginger Ale is a soft drink). Video opens on a Downtown Dubai street view.",
+  "math_note": "VAT-inclusive: printed '32.14 VAT 5%' is included in 675.00; subtotal 642.86 is derived (675.00 - 32.14), not printed. No service charge line.",
+  "restaurant_ar": "",
+  "id": "la-maison-ani-2026-08-30-675",
+  "image": "images/la-maison-ani-2026-08-30-675.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-09"
+ },
+ {
   "restaurant": "RSVP Restaurant",
   "area": "Box Park, Al Wasl Road",
   "date": "2026-05-31",
@@ -391,6 +455,89 @@ window.INVOICES = [
   "math_note": "Pre-VAT bill: items sum to 655.00 = total.",
   "id": "nar-restaurant-2017-01-07-655",
   "image": "images/nar-restaurant-2017-01-07-655.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-09"
+ },
+ {
+  "restaurant": "Nusr-Et Steakhouse",
+  "area": "Four Seasons Resort Jumeirah Beach (Restaurant Village)",
+  "date": "2015-11-06",
+  "date_source": "receipt",
+  "total": 3850.0,
+  "covers": null,
+  "subtotal": 3500.0,
+  "service": null,
+  "vat": null,
+  "fees": 350.0,
+  "items": [
+   {
+    "name": "Tomahawk",
+    "qty": 1,
+    "price": 500.0
+   },
+   {
+    "name": "Lokum",
+    "qty": 1,
+    "price": 300.0
+   },
+   {
+    "name": "Nusret Special 4",
+    "qty": 1,
+    "price": 950.0
+   },
+   {
+    "name": "Goat's Che.Salad",
+    "qty": 2,
+    "price": 80.0
+   },
+   {
+    "name": "Nusret Burger",
+    "qty": 1,
+    "price": 120.0
+   },
+   {
+    "name": "NusretCheM.balls",
+    "qty": 1,
+    "price": 125.0
+   },
+   {
+    "name": "0.5 Lokum",
+    "qty": 1,
+    "price": 150.0
+   },
+   {
+    "name": "Nusret Baklava",
+    "qty": 5,
+    "price": 270.0
+   },
+   {
+    "name": "Asado for 5",
+    "qty": 1,
+    "price": 750.0
+   },
+   {
+    "name": "Sprite",
+    "qty": 3,
+    "price": 45.0
+   },
+   {
+    "name": "Coca Cola",
+    "qty": 3,
+    "price": 45.0
+   },
+   {
+    "name": "Still Water 800",
+    "qty": 5,
+    "price": 165.0
+   }
+  ],
+  "source": "News (Akhbaar24)",
+  "source_url": "https://www.akhbaar24.com/article/detail/244526",
+  "posted": "2015-11-07",
+  "notes": "Bill posted by a Saudi businessman and published by Akhbaar24 (7 Nov 2015). Check 8603, table 70, 6 Nov 2015 00:02, amount due printed 01:25. 'No service charge'; before UAE VAT (2018), so only the 10% municipality tax. Alcohol-free (Sprite, Coca-Cola, water). DISPUTED: the customer marked 'Asado for 5', '0.5 Lokum' and 'Nusret Special 4' as not ordered; the restaurant re-printed the same check at 01:42 for AED 2,707.10 (subtotal 2,461 + 246.10). Treat as one meal. Three blurry amounts (950 / 125 / 270) confirmed from the sharper re-print and by the subtotal arithmetic.",
+  "math_note": "subtotal 3,500.00 + MUNICIP.TAX 350.00 (10%) = 3,850.00",
+  "id": "nusr-et-steakhouse-2015-11-06-3850",
+  "image": "images/nusr-et-steakhouse-2015-11-06-3850.jpg",
   "alcohol": "None on the bill",
   "added": "2026-12-09"
  }
