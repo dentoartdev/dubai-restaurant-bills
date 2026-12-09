@@ -1705,6 +1705,124 @@
   "added": "2026-12-09"
  },
  {
+  "restaurant": "Al Hallab Bab El Bahr",
+  "area": "Downtown Dubai",
+  "date": "2017-09-06",
+  "date_source": "receipt",
+  "total": 786.24,
+  "covers": 1,
+  "subtotal": 786.24,
+  "service": null,
+  "vat": null,
+  "fees": null,
+  "items": [
+   {
+    "name": "Hommos",
+    "qty": 1,
+    "price": 22
+   },
+   {
+    "name": "Mohamara",
+    "qty": 1,
+    "price": 24
+   },
+   {
+    "name": "Fatoush",
+    "qty": 1,
+    "price": 24
+   },
+   {
+    "name": "Kebbe Samak",
+    "qty": 1,
+    "price": 30
+   },
+   {
+    "name": "Fish Shawarma",
+    "qty": 1,
+    "price": 48
+   },
+   {
+    "name": "Fried Calamari",
+    "qty": 1,
+    "price": 38
+   },
+   {
+    "name": "Shrimp Fekhara",
+    "qty": 1,
+    "price": 48
+   },
+   {
+    "name": "Jumbo Shrimps Deep Fried (Item 00121)",
+    "qty": 1,
+    "price": 132.24
+   },
+   {
+    "name": "Siyedeyet Samak",
+    "qty": 1,
+    "price": 64
+   },
+   {
+    "name": "Shish Tawouk",
+    "qty": 1,
+    "price": 54
+   },
+   {
+    "name": "Shrimp Cocktail",
+    "qty": 1,
+    "price": 62
+   },
+   {
+    "name": "Rakakat Jebneh",
+    "qty": 1,
+    "price": 22
+   },
+   {
+    "name": "Fish & Chips",
+    "qty": 1,
+    "price": 92
+   },
+   {
+    "name": "Ghazal Ice Crm",
+    "qty": 1,
+    "price": 28
+   },
+   {
+    "name": "Mamoul Ashta",
+    "qty": 1,
+    "price": 24
+   },
+   {
+    "name": "Comp Jam",
+    "qty": 1,
+    "price": 0
+   },
+   {
+    "name": "Water Large",
+    "qty": 1,
+    "price": 14
+   },
+   {
+    "name": "Diet Pepsi",
+    "qty": 1,
+    "price": 12
+   },
+   {
+    "name": "Pepsi",
+    "qty": 4,
+    "price": 48
+   }
+  ],
+  "source": "Tripadvisor",
+  "source_url": "https://www.tripadvisor.com/LocationPhotoDirectLink-g295424-d5894096-i240022136-Al_Hallab_Bab_El_Bahr-Dubai_Emirate_of_Dubai.html",
+  "posted": "2017-09",
+  "notes": "Tripadvisor traveller photo (full-res). Group seafood/Lebanese dinner; soft drinks + water only. Printed 'Gst 1' though clearly a group order. Amount column prints slightly above item names; mapping checked by sum.",
+  "math_note": "Pre-VAT bill (Sep 2017, before UAE VAT): no VAT/service/fee lines printed; 19 line amounts sum exactly to TOTAL DUE 786.24. Flag for review if tax/fee line is mandatory.",
+  "id": "al-hallab-bab-el-bahr-2017-09-06-786",
+  "image": "images/al-hallab-bab-el-bahr-2017-09-06-786.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-09"
+ },
+ {
   "restaurant": "NAR Restaurant",
   "area": "City Walk",
   "date": "2017-01-07",
