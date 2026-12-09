@@ -847,6 +847,59 @@
   "added": "2026-12-09"
  },
  {
+  "restaurant": "Nusr-Et",
+  "area": "Four Seasons Jumeirah",
+  "date": "2022-12-23",
+  "date_source": "receipt",
+  "total": 1010.0,
+  "covers": 2,
+  "subtotal": null,
+  "service": null,
+  "vat": 45.09,
+  "fees": 63.13,
+  "items": [
+   {
+    "name": "CornfedChkenWhol",
+    "qty": 1,
+    "price": 275
+   },
+   {
+    "name": "Istanbul S.Loin",
+    "qty": 1,
+    "price": 540
+   },
+   {
+    "name": "Jacket Potato",
+    "qty": 1,
+    "price": 50
+   },
+   {
+    "name": "French Fries",
+    "qty": 1,
+    "price": 50
+   },
+   {
+    "name": "Coca Cola",
+    "qty": 1,
+    "price": 45
+   },
+   {
+    "name": "Sparkling 800",
+    "qty": 1,
+    "price": 50
+   }
+  ],
+  "source": "Blog (Naver)",
+  "source_url": "https://m.blog.naver.com/coco__zi/223035274826",
+  "posted": "",
+  "notes": "Korean couple, dinner. Prices inclusive of 7% municipality fee and 5% VAT; service not included. Line 2 first digit partly cut by fold, items sum confirms 540.",
+  "math_note": "VAT and municipality tax are included in the 1010.00 amount due",
+  "id": "nusr-et-2022-12-23-1010",
+  "image": "images/nusr-et-2022-12-23-1010.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-09"
+ },
+ {
   "restaurant": "Monno Restaurant LLC",
   "area": "Jumeirah",
   "date": "2022-11-19",
