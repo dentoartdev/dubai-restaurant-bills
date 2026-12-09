@@ -491,6 +491,69 @@
   "added": "2026-12-09"
  },
  {
+  "restaurant": "At.mosphere Burj Khalifa - The Restaurant",
+  "area": "Downtown Dubai (Burj Khalifa)",
+  "date": "2025-09-24",
+  "date_source": "receipt",
+  "total": 2072.0,
+  "covers": 2,
+  "subtotal": 2072.0,
+  "service": 169.15,
+  "vat": 93.03,
+  "fees": 118.4,
+  "items": [
+   {
+    "name": "Discovery Menu",
+    "qty": 2,
+    "price": 1980.0
+   },
+   {
+    "name": "Z. Art Foie Gras",
+    "qty": 2,
+    "price": 0.0
+   },
+   {
+    "name": "Z. Cappelletti",
+    "qty": 2,
+    "price": 0.0
+   },
+   {
+    "name": "Z. Red Mullet",
+    "qty": 2,
+    "price": 0.0
+   },
+   {
+    "name": "Z. Wagyu Beef",
+    "qty": 2,
+    "price": 0.0
+   },
+   {
+    "name": "Z. Sorbet",
+    "qty": 2,
+    "price": 0.0
+   },
+   {
+    "name": "Z. Exotic",
+    "qty": 2,
+    "price": 0.0
+   },
+   {
+    "name": "Eira Sparkling Large",
+    "qty": 2,
+    "price": 92.0
+   }
+  ],
+  "source": "Naver Blog (Korean)",
+  "source_url": "https://m.blog.naver.com/single1911/224036156180",
+  "posted": "",
+  "notes": "Dinner tasting menu for 2 at At.mosphere The Restaurant, Chk 22201, Tbl 10/1, 24 Sep 2025 7:20 PM. Prices inclusive: footer breaks out net 1,691.46 + MF 7% 118.40 + SC 10% 169.15 + VAT 5% 93.03 = 1,872 due. Only drink is Eira sparkling water. Guest and server names blurred.",
+  "math_note": "Bill value 2,072 (prices incl. 7% MF, 10% SC, 5% VAT); 200 AED deposit paid in advance, 1,872 due at table.",
+  "id": "at-mosphere-burj-khalifa-the-restaurant-2025-09-24-2072",
+  "image": "images/at-mosphere-burj-khalifa-the-restaurant-2025-09-24-2072.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
+ },
+ {
   "restaurant": "Sobahn Korean Restaurant",
   "area": "",
   "date": "2025-09-23",
@@ -902,6 +965,44 @@
   "math_note": "VAT/service/municipality fee inclusive in item prices (footer: Price Incl. 7% M.Fees, 10% SC & 5% VAT); subtotal = total.",
   "id": "al-iwan-burj-al-arab-2025-02-08-1440",
   "image": "images/al-iwan-burj-al-arab-2025-02-08-1440.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
+ },
+ {
+  "restaurant": "Cloud Fifty One Cafe & Restaurant",
+  "area": "Palm Jumeirah",
+  "date": "2025-02-05",
+  "date_source": "receipt",
+  "total": 1209.08,
+  "covers": 6,
+  "subtotal": 1140.0,
+  "service": null,
+  "vat": null,
+  "fees": 69.08,
+  "items": [
+   {
+    "name": "Large Still Eira",
+    "qty": 3,
+    "price": 102.0
+   },
+   {
+    "name": "Business Lunch",
+    "qty": 6,
+    "price": 1014.0
+   },
+   {
+    "name": "Small Still Eira",
+    "qty": 1,
+    "price": 24.0
+   }
+  ],
+  "source": "Naver Blog (Korean)",
+  "source_url": "https://m.blog.naver.com/thanatorome/224106560867",
+  "posted": "",
+  "notes": "Business lunch for 6, Restaurant Table 401, 'Draft receipt #1' (printed check before payment), printed 5/2/25 1:39 PM (day/month order not stated: 5 Feb or 2 May 2025). Only drinks are still water. Footer: prices in AED inclusive of 10% service and 5% VAT, plus 7% municipality fee. Server name blurred.",
+  "math_note": "VAT and service included in item prices; only the 7% municipality fee (69.08, printed) is added: 1,140 + 69.08 = 1,209.08.",
+  "id": "cloud-fifty-one-cafe-restaurant-2025-02-05-1209",
+  "image": "images/cloud-fifty-one-cafe-restaurant-2025-02-05-1209.jpg",
   "alcohol": "None on the bill",
   "added": "2026-12-10"
  },
@@ -1617,6 +1718,74 @@
   "added": "2026-12-09"
  },
  {
+  "restaurant": "La Petite Maison",
+  "area": "Gate Village 08, DIFC",
+  "date": "2019-01-17",
+  "date_source": "receipt",
+  "total": 846.93,
+  "covers": 4,
+  "subtotal": 794.0,
+  "service": null,
+  "vat": 37.81,
+  "fees": 52.93,
+  "items": [
+   {
+    "name": "Badoit",
+    "qty": 2,
+    "price": 60.0
+   },
+   {
+    "name": "Burrata & tomato",
+    "qty": 1,
+    "price": 110.0
+   },
+   {
+    "name": "Arrabiata",
+    "qty": 1,
+    "price": 95.0
+   },
+   {
+    "name": "Bass",
+    "qty": 1,
+    "price": 290.0
+   },
+   {
+    "name": "Gnocchi",
+    "qty": 1,
+    "price": 85.0
+   },
+   {
+    "name": "Broccoli",
+    "qty": 1,
+    "price": 45.0
+   },
+   {
+    "name": "Creme Brulee",
+    "qty": 1,
+    "price": 65.0
+   },
+   {
+    "name": "Americano",
+    "qty": 1,
+    "price": 22.0
+   },
+   {
+    "name": "Double Espresso",
+    "qty": 1,
+    "price": 22.0
+   }
+  ],
+  "source": "Tripadvisor",
+  "source_url": "https://www.tripadvisor.com/LocationPhotoDirectLink-g295424-d2139844-i54804210-LPM_Restaurant_Bar-Dubai_Emirate_of_Dubai.html",
+  "posted": "2019-01-17",
+  "notes": "Tax invoice, dinner for 4, 8:18pm; Badoit = sparkling water; 'Service charge is not included'; no names to blur (server name only).",
+  "math_note": "Subtotal 794.00 is VAT-inclusive (VAT 37.81 shown separately as info); +7% authority fee 52.93 = 846.93.",
+  "id": "la-petite-maison-2019-01-17-847",
+  "image": "images/la-petite-maison-2019-01-17-847.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
+ },
+ {
   "restaurant": "Sky View Bar (Burj Al Arab)",
   "area": "Umm Suqeim / Burj Al Arab",
   "date": "2018-10-04",
@@ -1978,6 +2147,54 @@
   "image": "images/al-hallab-bab-el-bahr-2017-09-06-786.jpg",
   "alcohol": "None on the bill",
   "added": "2026-12-09"
+ },
+ {
+  "restaurant": "Nusr-Et Steak House",
+  "area": "Four Seasons Resort, Jumeirah Beach",
+  "date": "2017-04-28",
+  "date_source": "receipt",
+  "total": 1672.0,
+  "covers": 2,
+  "subtotal": 1520.0,
+  "service": null,
+  "vat": null,
+  "fees": 152.0,
+  "items": [
+   {
+    "name": "Goat's Che. Salad",
+    "qty": 1,
+    "price": 45.0
+   },
+   {
+    "name": "Istanbul S.Loin",
+    "qty": 1,
+    "price": 400.0
+   },
+   {
+    "name": "Ottoman Steak",
+    "qty": 1,
+    "price": 950.0
+   },
+   {
+    "name": "Nusret Baklava",
+    "qty": 1,
+    "price": 55.0
+   },
+   {
+    "name": "Sparkling 800",
+    "qty": 2,
+    "price": 70.0
+   }
+  ],
+  "source": "YouTube",
+  "source_url": "https://www.youtube.com/watch?v=4PalVUBkaEs",
+  "posted": "2017-04-28",
+  "notes": "Video thumbnail 'Paying 1500 TL bill in Nusret's Dubai branch'; lunch for 2; pre-VAT era, 10% municipality tax only; 'Sparkling 800' = 800 ml sparkling water; image cropped to the receipt (vlogger's face removed); name shown is the server.",
+  "math_note": "Items 1520 + municipality tax 152 = 1672; no service line printed.",
+  "id": "nusr-et-steak-house-2017-04-28-1672",
+  "image": "images/nusr-et-steak-house-2017-04-28-1672.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
  },
  {
   "restaurant": "NAR Restaurant",
