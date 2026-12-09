@@ -868,6 +868,44 @@
   "added": "2026-12-09"
  },
  {
+  "restaurant": "Al Iwan (Burj Al Arab)",
+  "area": "Jumeirah - Burj Al Arab",
+  "date": "2025-02-08",
+  "date_source": "receipt",
+  "total": 1440.0,
+  "covers": 3,
+  "subtotal": 1440.0,
+  "service": 199.85,
+  "vat": 64.65,
+  "fees": null,
+  "items": [
+   {
+    "name": "Al Iwan Dinner Buffet",
+    "qty": 1,
+    "price": 480.0
+   },
+   {
+    "name": "Al Iwan Dinner Buffet",
+    "qty": 1,
+    "price": 480.0
+   },
+   {
+    "name": "Al Iwan Dinner Buffet",
+    "qty": 1,
+    "price": 480.0
+   }
+  ],
+  "source": "TikTok",
+  "source_url": "https://www.tiktok.com/@cenandoconpablo/video/7480515287482141974",
+  "posted": "2025-03-11",
+  "notes": "Spanish couple vlog (cenandoconpablo) staying at Burj Al Arab; dinner buffet for 3 guests, CHK 807, 21:34. Prices inclusive: Net 1,175.50 + MF & SVC 199.85 + VAT 5% 64.65 = 1,440. Name/room/signature lines blank. No drinks on bill.",
+  "math_note": "VAT/service/municipality fee inclusive in item prices (footer: Price Incl. 7% M.Fees, 10% SC & 5% VAT); subtotal = total.",
+  "id": "al-iwan-burj-al-arab-2025-02-08-1440",
+  "image": "images/al-iwan-burj-al-arab-2025-02-08-1440.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
+ },
+ {
   "restaurant": "Sexy Fish Dubai",
   "area": "DIFC",
   "date": "2025-01-29",
