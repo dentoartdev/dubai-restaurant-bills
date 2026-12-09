@@ -225,6 +225,142 @@
   "added": "2026-12-09"
  },
  {
+  "restaurant": "Ristorante L'Olivo at Al Mahara (Burj Al Arab)",
+  "area": "Burj Al Arab, Umm Suqeim",
+  "date": "2025-10-10",
+  "date_source": "receipt",
+  "total": 1628.02,
+  "covers": 3,
+  "subtotal": 1535.0,
+  "service": 132.9,
+  "vat": 73.1,
+  "fees": 93.02,
+  "items": [
+   {
+    "name": "Evain 0.75L",
+    "qty": 2,
+    "price": 110.0
+   },
+   {
+    "name": "King Crab",
+    "qty": 1,
+    "price": 285.0
+   },
+   {
+    "name": "Fassona Tartare",
+    "qty": 1,
+    "price": 245.0
+   },
+   {
+    "name": "Tagliolini",
+    "qty": 1,
+    "price": 295.0
+   },
+   {
+    "name": "Red Snapper",
+    "qty": 1,
+    "price": 360.0
+   },
+   {
+    "name": "Vegetble & Savory",
+    "qty": 1,
+    "price": 240.0
+   }
+  ],
+  "source": "Blog (Naver)",
+  "source_url": "https://m.blog.naver.com/dnfldkfk05/224473030240",
+  "posted": "2026-11-11",
+  "notes": "Korean couple+1 staying at Burj Al Arab; outlet named in post text (header cropped, Jumeirah Beach Resort LLC TRN). Prices include 10% SC + 5% VAT; 7% municipality fee added on top.",
+  "math_note": "Subtotal is inclusive of SVC and VAT; total = 1535.00 + 93.02 municipality fee",
+  "id": "ristorante-l-olivo-at-al-mahara-burj-al--2025-10-10-1628",
+  "image": "images/ristorante-l-olivo-at-al-mahara-burj-al--2025-10-10-1628.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-09"
+ },
+ {
+  "restaurant": "Sobahn Korean Restaurant",
+  "area": "",
+  "date": "2025-09-23",
+  "date_source": "receipt",
+  "total": 795.0,
+  "covers": 5,
+  "subtotal": 795.0,
+  "service": null,
+  "vat": 37.86,
+  "fees": null,
+  "items": [
+   {
+    "name": "Chili Saewoo",
+    "qty": 1,
+    "price": 80
+   },
+   {
+    "name": "Yuk Jeon",
+    "qty": 1,
+    "price": 100
+   },
+   {
+    "name": "Yangyeom Chicken",
+    "qty": 1,
+    "price": 90
+   },
+   {
+    "name": "Dolsot Bibimpab",
+    "qty": 1,
+    "price": 60
+   },
+   {
+    "name": "Chinese Fried Rice",
+    "qty": 1,
+    "price": 70
+   },
+   {
+    "name": "Chadol Doenjang",
+    "qty": 1,
+    "price": 60
+   },
+   {
+    "name": "Rice Cake",
+    "qty": 1,
+    "price": 80
+   },
+   {
+    "name": "Local Mineral L.",
+    "qty": 1,
+    "price": 15
+   },
+   {
+    "name": "ZERO COKE",
+    "qty": 5,
+    "price": 50
+   },
+   {
+    "name": "Jumbbo Jjajang",
+    "qty": 1,
+    "price": 150
+   },
+   {
+    "name": "Patbingsu",
+    "qty": 1,
+    "price": 25
+   },
+   {
+    "name": "Espresso",
+    "qty": 1,
+    "price": 15
+   }
+  ],
+  "source": "Blog (Naver)",
+  "source_url": "https://m.blog.naver.com/shchoi97/224024160448",
+  "posted": "",
+  "notes": "Korean expat group of 5. VAT-inclusive (before VAT 757.14).",
+  "math_note": "VAT included in 795.00",
+  "id": "sobahn-korean-restaurant-2025-09-23-795",
+  "image": "images/sobahn-korean-restaurant-2025-09-23-795.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-09"
+ },
+ {
   "restaurant": "At.mosphere Burj Khalifa - The Lounge",
   "area": "Downtown Dubai (Burj Khalifa)",
   "date": "2025-09-16",
@@ -283,6 +419,44 @@
   "notes": "Breakfast at At.mosphere The Lounge, Chk 32836, Tbl 204/1, Gst 2, 16 Sep 2025 7:17 AM. Tax invoice header TRN 100479384000003. No alcohol: sparkling water and teas only. VAT/fees not broken out on the visible part (prices are probably inclusive).",
   "id": "at-mosphere-burj-khalifa-the-lounge-2025-09-16-631",
   "image": "images/at-mosphere-burj-khalifa-the-lounge-2025-09-16-631.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-09"
+ },
+ {
+  "restaurant": "Al Mahara (Burj Al Arab)",
+  "area": "Burj Al Arab, Umm Suqeim",
+  "date": "2025-07-03",
+  "date_source": "receipt",
+  "total": 2503.02,
+  "covers": 2,
+  "subtotal": 2360.0,
+  "service": 204.32,
+  "vat": 112.39,
+  "fees": 143.02,
+  "items": [
+   {
+    "name": "San Pellegrino 0.75L",
+    "qty": 2,
+    "price": 110.0
+   },
+   {
+    "name": "Signature Menu",
+    "qty": 2,
+    "price": 1900.0
+   },
+   {
+    "name": "Oyster 6 pcs",
+    "qty": 1,
+    "price": 350.0
+   }
+  ],
+  "source": "Blog (Naver)",
+  "source_url": "https://m.blog.naver.com/daily_jihae/223926621099",
+  "posted": "",
+  "notes": "Korean couple, hotel guests. Prices include 10% SC + 5% VAT; 7% M. Fee on top. Printed 'Total Due AED 1,972.72' is after a printed room-charge credit of AED 530.30 (F&B booking).",
+  "math_note": "2360.00 + 143.02 = 2503.02 bill total; minus room charge credit 530.30 = printed Total Due 1972.72",
+  "id": "al-mahara-burj-al-arab-2025-07-03-2503",
+  "image": "images/al-mahara-burj-al-arab-2025-07-03-2503.jpg",
   "alcohol": "None on the bill",
   "added": "2026-12-09"
  },
@@ -776,6 +950,59 @@
   "added": "2026-12-09"
  },
  {
+  "restaurant": "Nusr-Et",
+  "area": "Four Seasons Jumeirah",
+  "date": "2022-10-30",
+  "date_source": "receipt",
+  "total": 1350.0,
+  "covers": 2,
+  "subtotal": null,
+  "service": null,
+  "vat": 60.27,
+  "fees": 84.37,
+  "items": [
+   {
+    "name": "Nusret Special 2",
+    "qty": 1,
+    "price": 975.0
+   },
+   {
+    "name": "Truffle Fries",
+    "qty": 1,
+    "price": 95.0
+   },
+   {
+    "name": "Jacket Potato",
+    "qty": 1,
+    "price": 50.0
+   },
+   {
+    "name": "Nusret Baklava",
+    "qty": 1,
+    "price": 90.0
+   },
+   {
+    "name": "Still Water 800",
+    "qty": 1,
+    "price": 50.0
+   },
+   {
+    "name": "Coca Cola Zero",
+    "qty": 2,
+    "price": 90.0
+   }
+  ],
+  "source": "Blog (Naver)",
+  "source_url": "https://m.blog.naver.com/heybanana_/222933779015",
+  "posted": "",
+  "notes": "Korean couple, lunch. Prices inclusive of 7% municipality fee and 5% VAT; service not included.",
+  "math_note": "VAT and municipality tax are included in the 1350.00 amount due",
+  "id": "nusr-et-2022-10-30-1350",
+  "image": "images/nusr-et-2022-10-30-1350.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-09"
+ },
+ {
   "restaurant": "YABA (Chef Shaheen)",
   "area": "Dubai",
   "date": "2022-07-15",
@@ -850,6 +1077,49 @@
   "math_note": "Lines 47.50+0+23.75+104.50+45.60+57.00+228.00+475.00+32.00 = 1,013.35 = printed Sub Total; VAT 5% 50.67 (label hidden by sticker; amount = 5% of 1,013.35); total AED 1,064.02. No service charge.",
   "id": "yaba-chef-shaheen-2022-07-15-1064",
   "image": "images/yaba-chef-shaheen-2022-07-15-1064.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-09"
+ },
+ {
+  "restaurant": "Nusr-Et",
+  "area": "Four Seasons Jumeirah",
+  "date": "2022-05-26",
+  "date_source": "receipt",
+  "total": 2440.0,
+  "covers": 2,
+  "subtotal": null,
+  "service": null,
+  "vat": 108.92,
+  "fees": 152.51,
+  "items": [
+   {
+    "name": "Goat's Che Salad",
+    "qty": 1,
+    "price": 95.0
+   },
+   {
+    "name": "Ottoman 1750G",
+    "qty": 1,
+    "price": 2200.0
+   },
+   {
+    "name": "Truffle Fries",
+    "qty": 1,
+    "price": 95.0
+   },
+   {
+    "name": "Sparkling 800",
+    "qty": 1,
+    "price": 50.0
+   }
+  ],
+  "source": "Blog (Naver)",
+  "source_url": "https://m.blog.naver.com/tlsdmsrud98/222771799649",
+  "posted": "",
+  "notes": "Korean couple. Prices inclusive of 7% municipality fee and 5% VAT; service not included. Receipt photographed at an angle next to a 500 AED note; small print but legible.",
+  "math_note": "VAT and municipality tax are included in the 2440.00 amount due",
+  "id": "nusr-et-2022-05-26-2440",
+  "image": "images/nusr-et-2022-05-26-2440.jpg",
   "alcohol": "None on the bill",
   "added": "2026-12-09"
  },
