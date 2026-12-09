@@ -1824,6 +1824,44 @@
   "added": "2026-12-09"
  },
  {
+  "restaurant": "Nusr-Et (Nusret Restaurant LLC, Four Seasons Jumeirah)",
+  "area": "Jumeirah (Four Seasons Resort)",
+  "date": "2018-06-09",
+  "date_source": "receipt",
+  "total": 1020.0,
+  "covers": 2,
+  "subtotal": 1020.0,
+  "service": null,
+  "vat": 48.56,
+  "fees": 88.33,
+  "items": [
+   {
+    "name": "Istanbul S.Loin",
+    "qty": 2,
+    "price": 924.0
+   },
+   {
+    "name": "Chips",
+    "qty": 2,
+    "price": 56.0
+   },
+   {
+    "name": "Still Water 800",
+    "qty": 1,
+    "price": 40.0
+   }
+  ],
+  "source": "Tripadvisor",
+  "source_url": "https://www.tripadvisor.ru/LocationPhotoDirectLink-g295424-d7684584-i327690097-Nusr_Et_Steakhouse_Dubai-Dubai_Emirate_of_Dubai.html",
+  "posted": "2018-06",
+  "notes": "Tripadvisor (RU) traveller photo, full-res. Table 96, 2 guests, chk 5850, invoice 352. Water only, no alcohol. No customer name.",
+  "math_note": "Prices inclusive of 5% VAT and 10% Municipality fee, no service charge; items sum to 1020.00 = Amount Due.",
+  "id": "nusr-et-nusret-restaurant-llc-four-seaso-2018-06-09-1020",
+  "image": "images/nusr-et-nusret-restaurant-llc-four-seaso-2018-06-09-1020.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
+ },
+ {
   "restaurant": "Al Hallab Bab El Bahr",
   "area": "Downtown Dubai",
   "date": "2017-09-06",
