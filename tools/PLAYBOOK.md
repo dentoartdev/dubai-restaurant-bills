@@ -72,3 +72,6 @@ Raw per-query log: `_incoming/LEARNINGS.md` (155+ lines).
 - DEAD: Thai/Viet/Indo/Filipino blogs, Pantip, Lemon8; Instagram #dubaibill; Reddit (blocked).
 - RATE LIMIT: shared IP → Google ~40 queries then captcha, Yahoo JP/Brave/Bing block fast. Keep ≤3 search agents at once.
 - Rejected 3000+: At.mosphere 3165 (gin), Nusr-Et 4625 (wine), ~3000 (sangria).
+- BEST NEW VEIN (10 Dec): self-paying "honest review" IG accounts that end reels with the printed bill. @nojokereview.ae = gold (all 78 reels mined; only check new ones). Grab reel mp4 URL from page + ffmpeg frame (scratchpad/ig/grab.sh). Paid influencers never show bills.
+- Also good: Arab YouTube vloggers «أغلى مطعم في دبي» show bill near end (TakaHisa 2265).
+- add.py: "VIRGIN Pass Mojito" allowed; keep notes free of the word Ramadan (keyword check).
