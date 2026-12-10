@@ -1985,6 +1985,64 @@ window.INVOICES = [
   "added": "2026-12-10"
  },
  {
+  "restaurant": "GAL Restaurant and Cafe",
+  "area": "Downtown Dubai",
+  "date": "2025-07-09",
+  "date_source": "receipt",
+  "total": 1225.0,
+  "covers": 2,
+  "subtotal": 1050.0,
+  "service": 105.0,
+  "vat": 70.0,
+  "fees": null,
+  "items": [
+   {
+    "name": "Passion Strawberry Basil",
+    "qty": 2,
+    "price": 160.0
+   },
+   {
+    "name": "Truffle Carpaccio",
+    "qty": 1,
+    "price": 190.0
+   },
+   {
+    "name": "Truffle Pizza",
+    "qty": 1,
+    "price": 235.0
+   },
+   {
+    "name": "Lamb Chops",
+    "qty": 1,
+    "price": 295.0
+   },
+   {
+    "name": "Fries Truffle",
+    "qty": 1,
+    "price": 85.0
+   },
+   {
+    "name": "Tiramisu",
+    "qty": 1,
+    "price": 85.0
+   },
+   {
+    "name": "Comp Turkish Tea",
+    "qty": 2,
+    "price": 0.0
+   }
+  ],
+  "source": "TikTok",
+  "source_url": "https://www.tiktok.com/@assyawoman/photo/7526599290194562326",
+  "posted": "2025-07-13",
+  "notes": "Slide 6 of a 6-image carousel. Dinner for 2, 20:59, tax invoice. Passion Strawberry Basil is a mocktail (house drink, no spirit named). Two Turkish teas complimentary. No alcohol lines.",
+  "math_note": "Lines sum to 1050.00 subtotal + 105.00 service + 70.00 tax = 1225.00.",
+  "id": "gal-restaurant-and-cafe-2025-07-09-1225",
+  "image": "images/gal-restaurant-and-cafe-2025-07-09-1225.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
+ },
+ {
   "restaurant": "Al Mahara (Burj Al Arab)",
   "area": "Burj Al Arab, Umm Suqeim",
   "date": "2025-07-03",
