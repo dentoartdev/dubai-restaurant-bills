@@ -1402,6 +1402,39 @@ window.INVOICES = [
   "added": "2026-12-09"
  },
  {
+  "restaurant": "Sushisamba Dubai",
+  "area": "Palm Jumeirah (The St. Regis Gardens)",
+  "date": "2023-02-17",
+  "date_source": "receipt",
+  "total": 738.18,
+  "covers": 4,
+  "subtotal": 696.0,
+  "service": null,
+  "vat": null,
+  "fees": 42.18,
+  "items": [
+   {
+    "name": "Large Sparkling Eira",
+    "qty": 2,
+    "price": 60.0
+   },
+   {
+    "name": "Business Lunch",
+    "qty": 4,
+    "price": 636.0
+   }
+  ],
+  "source": "Naver blog",
+  "source_url": "https://m.blog.naver.com/ssalnim/223045417627",
+  "posted": "2023-03-15",
+  "notes": "Korean blogger, business lunch for 4 at 12:58, sparkling water only (Eira = water brand). Draft receipt #1. Prices inclusive of VAT and service.",
+  "math_note": "Municipality fee 7% (42.18) is computed on the net of the VAT/service-inclusive 696.00 subtotal; 696.00 + 42.18 = 738.18.",
+  "id": "sushisamba-dubai-2023-02-17-738",
+  "image": "images/sushisamba-dubai-2023-02-17-738.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
+ },
+ {
   "restaurant": "Nusr-Et",
   "area": "Four Seasons Jumeirah",
   "date": "2022-12-23",
