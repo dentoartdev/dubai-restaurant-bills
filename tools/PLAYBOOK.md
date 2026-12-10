@@ -81,3 +81,5 @@ Raw per-query log: `_incoming/LEARNINGS.md` (155+ lines).
 - TikTok photo search «فاتورة <مطعم> دبي» / "we spent aed dubai dinner" / «الحساب صدمة دبي» = WORKS (Cullinan 2138, Zuma 1958, 3 Fils 953). Group words (عزيمة/طلعة الشباب/group dinner) = DEAD. Direct fetch now returns "Please wait" — capture search results in-page.
 - DEAD: IG web location pages (grid won't load), IG «فاتورة <venue>» search (0 results), Yandex similar-image (all variants exhausted).
 - LEAD: Turkish "hesap" bill accounts (@hesapkocaeli Dubai Oct 2024, @hesapciofficial) post every bill incl. trips abroad.
+- #1 SOURCE NOW: TikTok photo search English "<restaurant> dubai review" / "<restaurant> dubai receipt" + OCR on EVERY carousel slide (bill often slide 6–20) → 15 bills in 2h. Sexy Fish DIFC richest. "<restaurant> dubai bill" = 0. Arabic spellings of Western names = junk.
+- Reject any bill with a "Liquor/Liqour" category line even if items are AF.
