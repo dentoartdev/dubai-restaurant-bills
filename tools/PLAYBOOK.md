@@ -85,3 +85,4 @@ Raw per-query log: `_incoming/LEARNINGS.md` (155+ lines).
 - Reject any bill with a "Liquor/Liqour" category line even if items are AF.
 - TikTok occasion words ("dubai birthday/anniversary dinner", "date night restaurant", "rating everything i tried dubai", «فاتورة مطعم <cuisine> دبي») ≈1 bill/20 queries. Area words, Russian, Hindi = dead.
 - Agents must NOT run add.py themselves (one added an unverified bill).
+- 10 Dec late: TikTok photo search is near-exhausted (50–65% of results already seen; last sweeps 0–1 bills/2h). Shift to: deep-scroll proven venues (40–60 results), Arabic/Gulf news viral-bill route, big-group Arabic phrasing.
