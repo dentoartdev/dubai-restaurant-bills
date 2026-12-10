@@ -78,3 +78,4 @@ Raw per-query log: `_incoming/LEARNINGS.md` (155+ lines).
 - TikTok PHOTO search (carousels ending in the bill) >> video search; images curl-able. TikTok blocks after ~40 videos.
 - Honest-review accounts (1–3 diners) = 200–700 AED; for 3000+ target GROUP meals (عزيمة / طلعة الشباب / birthday).
 - Bill-showing accounts: @marwaaltamimi_ (TikTok), @hndddiaries, @bite_tour, @sheno_hajyahia, @qnoha, @burnteaters, @dodi_tries, @foodreviewswithm.
+- TikTok photo search «فاتورة <مطعم> دبي» / "we spent aed dubai dinner" / «الحساب صدمة دبي» = WORKS (Cullinan 2138, Zuma 1958, 3 Fils 953). Group words (عزيمة/طلعة الشباب/group dinner) = DEAD. Direct fetch now returns "Please wait" — capture search results in-page.
