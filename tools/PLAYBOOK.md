@@ -75,3 +75,6 @@ Raw per-query log: `_incoming/LEARNINGS.md` (155+ lines).
 - BEST NEW VEIN (10 Dec): self-paying "honest review" IG accounts that end reels with the printed bill. @nojokereview.ae = gold (all 78 reels mined; only check new ones). Grab reel mp4 URL from page + ffmpeg frame (scratchpad/ig/grab.sh). Paid influencers never show bills.
 - Also good: Arab YouTube vloggers «أغلى مطعم في دبي» show bill near end (TakaHisa 2265).
 - add.py: "VIRGIN Pass Mojito" allowed; keep notes free of the word Ramadan (keyword check).
+- TikTok PHOTO search (carousels ending in the bill) >> video search; images curl-able. TikTok blocks after ~40 videos.
+- Honest-review accounts (1–3 diners) = 200–700 AED; for 3000+ target GROUP meals (عزيمة / طلعة الشباب / birthday).
+- Bill-showing accounts: @marwaaltamimi_ (TikTok), @hndddiaries, @bite_tour, @sheno_hajyahia, @qnoha, @burnteaters, @dodi_tries, @foodreviewswithm.
