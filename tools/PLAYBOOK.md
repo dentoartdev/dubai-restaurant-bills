@@ -59,3 +59,4 @@ Raw per-query log: `_incoming/LEARNINGS.md` (155+ lines).
 - Hotel-stay vlogs (EU couples, "makan di burj al arab habis") → Al Iwan 1,440 buffet bill. Malay/Indonesian, Gulf-phrasing, Persian/Turkish/Hindi TikTok, Google Maps, Bing/Pinterest/FB reposts, Arabic news image search, JP/CN blogs: all dead for 3,000+.
 - TikTok buffet/brunch + EU hotel-stay vlogs: dead (videos show food, not bills); TikTok search rate-limits after ~20 queries. YouTube long vlogs: dead. Best remaining: Tripadvisor "Picture of <restaurant> Dubai" via Yahoo JP + OCR all photos.
 - Zomato galleries (curl works, 0 receipts/1,000 photos), Foursquare (login), Yelp (403), direct Tripadvisor pages (DataDome captcha after ~40 loads): dead. TA via image search now mostly duplicates.
+- Naver venue-name queries revived: At.mosphere 2,072, Cloud Fifty One 1,209 (business lunch for 6). Bing multilingual image search, TikTok creator mining: dead.
