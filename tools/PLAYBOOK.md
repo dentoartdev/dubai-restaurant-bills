@@ -86,3 +86,4 @@ Raw per-query log: `_incoming/LEARNINGS.md` (155+ lines).
 - TikTok occasion words ("dubai birthday/anniversary dinner", "date night restaurant", "rating everything i tried dubai", «فاتورة مطعم <cuisine> دبي») ≈1 bill/20 queries. Area words, Russian, Hindi = dead.
 - Agents must NOT run add.py themselves (one added an unverified bill).
 - 10 Dec late: TikTok photo search is near-exhausted (50–65% of results already seen; last sweeps 0–1 bills/2h). Shift to: deep-scroll proven venues (40–60 results), Arabic/Gulf news viral-bill route, big-group Arabic phrasing.
+- 11 Dec: Arabic news route exhausted (only known viral bills). Google captchas after ~50 in-page queries; Bing junk; Yahoo Japan images works slowly. Tripadvisor caption searches ("Picture of" Dubai "total bill"/"dinner bill"/"bill for 6") = best remaining.
