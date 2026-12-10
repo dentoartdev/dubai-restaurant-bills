@@ -74,8 +74,11 @@
     el.innerHTML = `<option value="">${label}</option>` + values.map((v) => `<option>${esc(v)}</option>`).join("");
   }
 
+  const MARK = JSON.parse(localStorage.getItem("billMarks") || "{}");
+  const saveMarks = () => localStorage.setItem("billMarks", JSON.stringify(MARK));
   function card(inv, idx) {
-    return `<button class="card" data-i="${idx}">
+    const m = MARK[inv.id] || {};
+    return `<div class="cardwrap${m.done ? " done" : ""}"><button class="card" data-i="${idx}">
       <div class="thumb">
         <img loading="lazy" src="${esc(inv.image)}" alt="Bill from ${esc(inv.restaurant)}">
         <span class="src">${esc(inv.source)}</span>
@@ -85,7 +88,11 @@
         <b>${esc(inv.restaurant)}</b>
         <span>${esc(inv.area || "Dubai")} · ${fmtDate(inv.date)}</span>
       </div>
-    </button>`;
+    </button>
+    <div class="mark" data-id="${esc(inv.id)}">
+      <label><input type="checkbox" class="mk" ${m.done ? "checked" : ""}> Done</label>
+      <textarea class="nt" rows="2" placeholder="Notes…">${esc(m.note || "")}</textarea>
+    </div></div>`;
   }
 
   function table(list) {
@@ -196,6 +203,17 @@
     state.view = b.dataset.view;
     document.querySelectorAll("#viewSeg button").forEach((x) => x.classList.toggle("on", x === b));
     render();
+  });
+  $("#list").addEventListener("change", (e) => {
+    if (!e.target.classList.contains("mk")) return;
+    const id = e.target.closest(".mark").dataset.id;
+    MARK[id] = { ...(MARK[id] || {}), done: e.target.checked }; saveMarks();
+    e.target.closest(".cardwrap").classList.toggle("done", e.target.checked);
+  });
+  $("#list").addEventListener("input", (e) => {
+    if (!e.target.classList.contains("nt")) return;
+    const id = e.target.closest(".mark").dataset.id;
+    MARK[id] = { ...(MARK[id] || {}), note: e.target.value }; saveMarks();
   });
   $("#list").addEventListener("click", (e) => { const el = e.target.closest("[data-i]"); if (el) open(Number(el.dataset.i)); });
   render();

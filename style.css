@@ -114,3 +114,10 @@ h3{font-size:14px;margin:14px 0 6px;color:var(--muted);font-weight:600}
   .num input{width:78px}
   .ghost{margin-inline-start:0}
 }
+
+.cardwrap{display:flex;flex-direction:column;gap:6px;transition:opacity .2s}
+.cardwrap.done .card{opacity:.4}
+.mark{display:flex;flex-direction:column;gap:6px;padding:0 2px}
+.mark label{display:flex;align-items:center;gap:6px;font-size:13px;cursor:pointer}
+.mark input{width:18px;height:18px;accent-color:#16a34a}
+.mark textarea{width:100%;box-sizing:border-box;font:inherit;font-size:13px;border:1px solid #e5e7eb;border-radius:8px;padding:6px 8px;resize:vertical}
