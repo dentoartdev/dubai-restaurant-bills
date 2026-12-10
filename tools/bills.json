@@ -1896,6 +1896,94 @@
   "added": "2026-12-09"
  },
  {
+  "restaurant": "Ying Ke Ge",
+  "area": "",
+  "date": "2025-08-30",
+  "date_source": "receipt",
+  "total": 694.0,
+  "covers": 7,
+  "subtotal": 660.95,
+  "service": null,
+  "vat": 33.05,
+  "fees": null,
+  "items": [
+   {
+    "name": "Steamed Chicken & Prawn Sui",
+    "qty": 2,
+    "price": 50.0
+   },
+   {
+    "name": "Deep Fried Wanton",
+    "qty": 1,
+    "price": 35.0
+   },
+   {
+    "name": "Hot & Sour Soup",
+    "qty": 1,
+    "price": 30.0
+   },
+   {
+    "name": "Crispy Duck With Pancake",
+    "qty": 1,
+    "price": 150.0
+   },
+   {
+    "name": "Squid",
+    "qty": 1,
+    "price": 45.0
+   },
+   {
+    "name": "Crispy Shredded Beef",
+    "qty": 1,
+    "price": 68.0
+   },
+   {
+    "name": "Sweet And Sour Chicken",
+    "qty": 1,
+    "price": 60.0
+   },
+   {
+    "name": "Sambal Tofu With Minced Chicken",
+    "qty": 1,
+    "price": 52.0
+   },
+   {
+    "name": "Yang Chow Fried Rice",
+    "qty": 2,
+    "price": 72.0
+   },
+   {
+    "name": "Wok Fried Rice Vermicelli",
+    "qty": 1,
+    "price": 48.0
+   },
+   {
+    "name": "Coke Zero",
+    "qty": 2,
+    "price": 24.0
+   },
+   {
+    "name": "Ice Tea",
+    "qty": 2,
+    "price": 36.0
+   },
+   {
+    "name": "Masafi Water Large",
+    "qty": 2,
+    "price": 24.0
+   }
+  ],
+  "source": "TikTok",
+  "source_url": "https://www.tiktok.com/@xojoannjxo/photo/7544714184131431698",
+  "posted": "2025-08-31",
+  "notes": "Birthday dinner for 5 adults and 2 kids (VIP room 5). The restaurant name is cut off at the top; it comes from the caption. The 04 phone prefix points to Dubai. VAT-inclusive; no service charge. No alcohol.",
+  "math_note": "Lines sum to 694.00 (VAT-inclusive); before tax 660.95 + VAT 33.05 = 694.00.",
+  "id": "ying-ke-ge-2025-08-30-694",
+  "image": "images/ying-ke-ge-2025-08-30-694.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
+ },
+ {
   "restaurant": "Al Mahara (Burj Al Arab)",
   "area": "Burj Al Arab, Umm Suqeim",
   "date": "2025-07-03",
@@ -1932,89 +2020,6 @@
   "image": "images/al-mahara-burj-al-arab-2025-07-03-2503.jpg",
   "alcohol": "None on the bill",
   "added": "2026-12-09"
- },
- {
-  "restaurant": "Amelia Restaurant and Cafe",
-  "area": "Address Sky View, Downtown",
-  "date": "2025-06-19",
-  "date_source": "post",
-  "total": 1421.21,
-  "covers": null,
-  "subtotal": 1340.0,
-  "service": null,
-  "vat": 63.81,
-  "fees": 81.21,
-  "items": [
-   {
-    "name": "EDAMAME AJI",
-    "qty": 1,
-    "price": 48.0
-   },
-   {
-    "name": "GUACAMOLE",
-    "qty": 2,
-    "price": 178.0
-   },
-   {
-    "name": "BURRATA",
-    "qty": 1,
-    "price": 94.0
-   },
-   {
-    "name": "ROLLO DE CAMARONES",
-    "qty": 1,
-    "price": 94.0
-   },
-   {
-    "name": "ROLLO DE SALMON",
-    "qty": 1,
-    "price": 98.0
-   },
-   {
-    "name": "FLAMMKUCHEN A LA TRUFA",
-    "qty": 1,
-    "price": 172.0
-   },
-   {
-    "name": "MACHU PICCHU",
-    "qty": 1,
-    "price": 345.0
-   },
-   {
-    "name": "PURE DE PAPAS",
-    "qty": 1,
-    "price": 49.0
-   },
-   {
-    "name": "PELOTA DE CHOCOLATE",
-    "qty": 1,
-    "price": 80.0
-   },
-   {
-    "name": "GEISHA",
-    "qty": 1,
-    "price": 49.0
-   },
-   {
-    "name": "PASSION VIRGIN MOJITO",
-    "qty": 2,
-    "price": 98.0
-   },
-   {
-    "name": "ST. PELLEGRINO BIG",
-    "qty": 1,
-    "price": 35.0
-   }
-  ],
-  "source": "TikTok",
-  "source_url": "https://www.tiktok.com/@marwaaltamimi_/photo/7517634651754630408",
-  "posted": "2025-06-19",
-  "notes": "Slide 12 of a fine-dining review carousel. The creator added a caption bar over the header area, but no line is covered. Prices include 10% service and 5% VAT; 7% municipality fee added. GEISHA at 49 AED is priced like the mocktails (not a cocktail price), but this is unconfirmed. Receipt date not visible, so the post date is used.",
-  "math_note": "Subtotal 1,340.00 (includes service and VAT; VAT 63.81 shown for info) + municipality 81.21 = 1,421.21.",
-  "id": "amelia-restaurant-and-cafe-2025-06-19-1421",
-  "image": "images/amelia-restaurant-and-cafe-2025-06-19-1421.jpg",
-  "alcohol": "None on the bill",
-  "added": "2026-12-10"
  },
  {
   "restaurant": "Eugene Eugene (Eugene Eugene Restaurant LLC)",
