@@ -1,6 +1,54 @@
 // Generated from tools/bills.json by tools/add.py — newest first.
 window.INVOICES = [
  {
+  "restaurant": "Almaskoof Alasli Restaurant - Jumeirah Branch",
+  "area": "Jumeirah",
+  "date": "2026-12-03",
+  "date_source": "receipt",
+  "total": 636.3,
+  "covers": null,
+  "subtotal": 606.0,
+  "service": null,
+  "vat": 30.3,
+  "fees": null,
+  "items": [
+   {
+    "name": "Wagyu Beef Cheek",
+    "qty": 1,
+    "price": 282.45
+   },
+   {
+    "name": "Lamb Chops and Marrow",
+    "qty": 1,
+    "price": 198.45
+   },
+   {
+    "name": "Wagyu Oxtail Taco",
+    "qty": 1,
+    "price": 57.75
+   },
+   {
+    "name": "Chimichurri Brain",
+    "qty": 1,
+    "price": 61.95
+   },
+   {
+    "name": "Coke Zero",
+    "qty": 2,
+    "price": 35.7
+   }
+  ],
+  "source": "TikTok",
+  "source_url": "https://www.tiktok.com/@arylalmond/photo/7715199561395866887",
+  "posted": "2026-12-04",
+  "notes": "Iraqi restaurant lunch review carousel (slide 10). Order/table numbers partly covered by poster's stickers; no customer name shown.",
+  "math_note": "Item line prices are VAT-inclusive (sum 636.30 = total); printed Subtotal 606.00 is net of 5% VAT 30.30.",
+  "id": "almaskoof-alasli-restaurant-jumeirah-bra-2026-12-03-636",
+  "image": "images/almaskoof-alasli-restaurant-jumeirah-bra-2026-12-03-636.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
+ },
+ {
   "restaurant": "3 Fils Restaurant",
   "area": "Jumeirah Fishing Harbour",
   "date": "2026-10-08",
