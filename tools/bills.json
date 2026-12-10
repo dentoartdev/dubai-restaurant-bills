@@ -1574,6 +1574,54 @@
   "added": "2026-12-10"
  },
  {
+  "restaurant": "Zuma",
+  "area": "Gate Village 6, DIFC",
+  "date": "2024-01-13",
+  "date_source": "receipt",
+  "total": 658.13,
+  "covers": 2,
+  "subtotal": 617.0,
+  "service": null,
+  "vat": 29.38,
+  "fees": 41.13,
+  "items": [
+   {
+    "name": "Elra Sparkling",
+    "qty": 1,
+    "price": 35.0
+   },
+   {
+    "name": "Ebi Maki",
+    "qty": 1,
+    "price": 86.0
+   },
+   {
+    "name": "Roasted Potato",
+    "qty": 1,
+    "price": 82.0
+   },
+   {
+    "name": "Spicy Beef Tenderloin",
+    "qty": 1,
+    "price": 236.0
+   },
+   {
+    "name": "Ebi Yuzu Kosho",
+    "qty": 1,
+    "price": 178.0
+   }
+  ],
+  "source": "TikTok",
+  "source_url": "https://www.tiktok.com//video/7324257746268867847",
+  "posted": "2024-01-15",
+  "notes": "review reel, bill at ~97% of video. Elra Sparkling = mineral water. Prices VAT-inclusive; Municipality fee 7% added. Covers not printed (couple).",
+  "math_note": "subtotal 617 + municipality fee 41.13 = 658.13; VAT 29.38 is included in prices",
+  "id": "zuma-2024-01-13-658",
+  "image": "images/zuma-2024-01-13-658.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
+ },
+ {
   "restaurant": "Al Mahara (Burj Al Arab) - Jumeirah Beach Resort LLC",
   "area": "Umm Suqeim (Burj Al Arab)",
   "date": "2023-09-24",
