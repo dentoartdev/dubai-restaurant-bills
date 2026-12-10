@@ -892,6 +892,89 @@
   "added": "2026-12-10"
  },
  {
+  "restaurant": "Sexy Fish Dubai",
+  "area": "DIFC",
+  "date": "2025-11-16",
+  "date_source": "receipt",
+  "total": 1791.99,
+  "covers": null,
+  "subtotal": 1680.0,
+  "service": null,
+  "vat": 80.0,
+  "fees": 111.99,
+  "items": [
+   {
+    "name": "Salt & Pepper Squid",
+    "qty": 1,
+    "price": 79
+   },
+   {
+    "name": "Wagyu & Foie Gras, Young Peach",
+    "qty": 4,
+    "price": 340
+   },
+   {
+    "name": "Salmon Carpaccio",
+    "qty": 1,
+    "price": 90
+   },
+   {
+    "name": "K.Crab Potato Salad",
+    "qty": 1,
+    "price": 180
+   },
+   {
+    "name": "Pink Shrimp & Yuzu Mayo",
+    "qty": 1,
+    "price": 108
+   },
+   {
+    "name": "Wagyu Gyoza",
+    "qty": 1,
+    "price": 188
+   },
+   {
+    "name": "Grilled Sweetcorn",
+    "qty": 1,
+    "price": 62
+   },
+   {
+    "name": "Tiger Prawn Tempura Maki",
+    "qty": 1,
+    "price": 87
+   },
+   {
+    "name": "Soft Shell Crab & Seaweed Mayo",
+    "qty": 1,
+    "price": 105
+   },
+   {
+    "name": "Classic Dessert Platter",
+    "qty": 1,
+    "price": 330
+   },
+   {
+    "name": "Eira Still Large",
+    "qty": 2,
+    "price": 66
+   },
+   {
+    "name": "AF Fit as Fiddle",
+    "qty": 1,
+    "price": 45
+   }
+  ],
+  "source_url": "https://www.tiktok.com/@yswa_wla/photo/7574525275963149576",
+  "posted": "2025-11-19",
+  "notes": "Last slide of a photo carousel captioned Sexy Fish DIFC. The receipt header is cut off above the date line, but the layout and the 7% Authority Fee match the other Sexy Fish DIFC bills. AF = alcohol-free mocktail. No alcohol.",
+  "math_note": "Items add up to 1,680.00; + 7% Authority Fee 111.99 = 1,791.99; VAT 80.00 included. The printed Food/Non-Alcoholic split shows 1,569 + 66; the 45 AF drink is not shown in that split.",
+  "source": "TikTok",
+  "id": "sexy-fish-dubai-2025-11-16-1792",
+  "image": "images/sexy-fish-dubai-2025-11-16-1792.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
+ },
+ {
   "restaurant": "Carbone",
   "area": "Palm Jumeirah (Atlantis The Royal)",
   "date": "2025-10-25",
@@ -1003,6 +1086,69 @@
   "image": "images/carbone-2025-10-25-3214.jpg",
   "alcohol": "None on the bill",
   "added": "2026-12-09"
+ },
+ {
+  "restaurant": "Sexy Fish Dubai",
+  "area": "Innovation One, DIFC",
+  "date": "2025-10-19",
+  "date_source": "receipt",
+  "total": 1075.19,
+  "covers": 2,
+  "subtotal": 1008.0,
+  "service": null,
+  "vat": 48.0,
+  "fees": 67.19,
+  "items": [
+   {
+    "name": "Takoyaki Croquettes",
+    "qty": 1,
+    "price": 74
+   },
+   {
+    "name": "Duck Salad & Watermelon",
+    "qty": 1,
+    "price": 162
+   },
+   {
+    "name": "Pink Shrimp & Yuzu Mayo",
+    "qty": 1,
+    "price": 108
+   },
+   {
+    "name": "Salmon & Avocado",
+    "qty": 1,
+    "price": 69
+   },
+   {
+    "name": "Braised Short Ribs",
+    "qty": 1,
+    "price": 330
+   },
+   {
+    "name": "Mushroom Fried Rice",
+    "qty": 1,
+    "price": 82
+   },
+   {
+    "name": "Vanilla Cheesecake",
+    "qty": 1,
+    "price": 150
+   },
+   {
+    "name": "Eira Still Large",
+    "qty": 1,
+    "price": 33
+   }
+  ],
+  "source_url": "https://www.tiktok.com/@itsmejayte/photo/7563016695871229192",
+  "posted": "2025-10-19",
+  "notes": "Last slide of a photo carousel. Dinner for 2, 18:55. Food and water only. A deposit of 1,000 was redeemed, so the amount printed as due is 75.19.",
+  "math_note": "1,008.00 + 7% Authority Fee 67.19 = 1,075.19 bill total (VAT 48.00 included); the deposit redeemed (1,000.00) leaves 75.19 printed as Total Due.",
+  "source": "TikTok",
+  "id": "sexy-fish-dubai-2025-10-19-1075",
+  "image": "images/sexy-fish-dubai-2025-10-19-1075.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
  },
  {
   "restaurant": "Ristorante L'Olivo at Al Mahara (Burj Al Arab)",
