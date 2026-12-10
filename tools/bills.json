@@ -185,6 +185,64 @@
   "added": "2026-12-09"
  },
  {
+  "restaurant": "Cloud Fifty One Cafe & Restaurant",
+  "area": "Palm Jumeirah",
+  "date": "2026-01-30",
+  "date_source": "receipt",
+  "total": 1098.81,
+  "covers": 2,
+  "subtotal": 1036.0,
+  "service": null,
+  "vat": null,
+  "fees": 62.81,
+  "items": [
+   {
+    "name": "Business Lunch",
+    "qty": 5,
+    "price": 845.0
+   },
+   {
+    "name": "Burnt Cheese",
+    "qty": 1,
+    "price": 62.0
+   },
+   {
+    "name": "Mango",
+    "qty": 1,
+    "price": 25.0
+   },
+   {
+    "name": "Americano",
+    "qty": 1,
+    "price": 26.0
+   },
+   {
+    "name": "Decaf Americano",
+    "qty": 1,
+    "price": 26.0
+   },
+   {
+    "name": "Capuccino Decaf",
+    "qty": 1,
+    "price": 26.0
+   },
+   {
+    "name": "Latte Decaf",
+    "qty": 1,
+    "price": 26.0
+   }
+  ],
+  "source": "Naver Blog (Korean)",
+  "source_url": "https://m.blog.naver.com/bgclam/224165835171",
+  "posted": "",
+  "notes": "Business lunch, Samba Room Table 707 (printed '2 covers' but 5 business lunches), 30 Jan 2026 1:47 PM, 'Draft receipt #2' printed check. Drinks: coffees and 'Mango' (25 AED, fruit juice/smoothie line) — no alcohol. Footer: prices inclusive of 10% service and 5% VAT, plus 7% municipality fee. Staff names blurred. Same venue as the 1,209.08 bill but a different visit/blogger.",
+  "math_note": "VAT and service included in prices; only the 7% municipality fee (62.81) is added: 1,036 + 62.81 = 1,098.81.",
+  "id": "cloud-fifty-one-cafe-restaurant-2026-01-30-1099",
+  "image": "images/cloud-fifty-one-cafe-restaurant-2026-01-30-1099.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
+ },
+ {
   "restaurant": "Coffeemania GCC",
   "area": "",
   "date": "2026-01-04",
@@ -323,6 +381,39 @@
   "image": "images/nobu-2025-12-26-834.jpg",
   "alcohol": "None on the bill",
   "added": "2026-12-09"
+ },
+ {
+  "restaurant": "Ling Ling",
+  "area": "Atlantis The Royal, Palm Jumeirah",
+  "date": "2025-12-12",
+  "date_source": "receipt",
+  "total": 730.0,
+  "covers": 2,
+  "subtotal": 730.0,
+  "service": null,
+  "vat": null,
+  "fees": null,
+  "items": [
+   {
+    "name": "Half Board Adults 2025",
+    "qty": 2,
+    "price": 730.0
+   },
+   {
+    "name": "Fire Dessert",
+    "qty": 1,
+    "price": 0.0
+   }
+  ],
+  "source": "Naver Blog (Korean)",
+  "source_url": "https://m.blog.naver.com/jaeho89-/224139658978",
+  "posted": "",
+  "notes": "Ling Ling (Atlantis The Royal) half-board set dinner for 2 adults, Chk 81763, Tbl 142/4, 12 Dec 2025 8:09 PM. No drinks on the bill. Footer: prices inclusive of 7% municipality fee, 10% service charge and 5% VAT. Server name blurred; top of header (address) folded under the holder but restaurant name and TRN printed.",
+  "math_note": "All-inclusive prices; subtotal = amount due 730.00.",
+  "id": "ling-ling-2025-12-12-730",
+  "image": "images/ling-ling-2025-12-12-730.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
  },
  {
   "restaurant": "Carbone",
@@ -1650,6 +1741,59 @@
   "added": "2026-12-09"
  },
  {
+  "restaurant": "Shanghai Me Dubai",
+  "area": "Gate Village 11, DIFC",
+  "date": "2020-03-10",
+  "date_source": "receipt",
+  "total": 638.4,
+  "covers": 1,
+  "subtotal": 570.0,
+  "service": null,
+  "vat": 28.5,
+  "fees": 39.9,
+  "items": [
+   {
+    "name": "Chick&Prawn Nems",
+    "qty": 1,
+    "price": 70.0
+   },
+   {
+    "name": "Prawn Rice",
+    "qty": 1,
+    "price": 60.0
+   },
+   {
+    "name": "Short Rib",
+    "qty": 1,
+    "price": 175.0
+   },
+   {
+    "name": "Sweet Sour Prawn",
+    "qty": 1,
+    "price": 160.0
+   },
+   {
+    "name": "Chocolate Fondant",
+    "qty": 1,
+    "price": 50.0
+   },
+   {
+    "name": "Fortune Cookie",
+    "qty": 1,
+    "price": 55.0
+   }
+  ],
+  "source": "Tripadvisor",
+  "source_url": "https://www.tripadvisor.com/LocationPhotoDirectLink-g295424-d19447075-i442349204-Shanghai_Me-Dubai_Emirate_of_Dubai.html",
+  "posted": "2020-03-10",
+  "notes": "Tax invoice, dinner 9:30pm, Gst 1; 'All prices are in AED', 'Service Charge is Not Included'; food only; small print but every amount legible.",
+  "math_note": "570.00 + authority fee 39.90 (7%) + VAT 28.50 = 638.40.",
+  "id": "shanghai-me-dubai-2020-03-10-638",
+  "image": "images/shanghai-me-dubai-2020-03-10-638.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
+ },
+ {
   "restaurant": "Hakkasan",
   "area": "Atlantis The Palm, Crescent Road, Palm Jumeirah",
   "date": "2019-08-03",
@@ -2258,6 +2402,39 @@
   "image": "images/nar-restaurant-2017-01-07-655.jpg",
   "alcohol": "None on the bill",
   "added": "2026-12-09"
+ },
+ {
+  "restaurant": "Asia Asia",
+  "area": "Pier 7, Dubai Marina Mall",
+  "date": "2016-12-27",
+  "date_source": "receipt",
+  "total": 856.0,
+  "covers": 1,
+  "subtotal": 856.0,
+  "service": null,
+  "vat": null,
+  "fees": null,
+  "items": [
+   {
+    "name": "San Pellegrino 750ml",
+    "qty": 2,
+    "price": 58.0
+   },
+   {
+    "name": "AA Tasting Menu",
+    "qty": 2,
+    "price": 798.0
+   }
+  ],
+  "source": "Tripadvisor",
+  "source_url": "https://www.tripadvisor.com/LocationPhotoDirectLink-g295424-d6956894-i438235336-Asia_Asia-Dubai_Emirate_of_Dubai.html",
+  "posted": "2016-12-27",
+  "notes": "11:35pm; two tasting menus + sparkling water; pre-VAT era; printed 'Cust 1' though 2 tasting menus ordered; no customer names.",
+  "math_note": "Footer: 'All prices are inclusive of 10% Municipality Tax'; 58 + 798 = 856.",
+  "id": "asia-asia-2016-12-27-856",
+  "image": "images/asia-asia-2016-12-27-856.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
  },
  {
   "restaurant": "La Petite Maison",
