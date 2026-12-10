@@ -1172,6 +1172,59 @@ window.INVOICES = [
   "added": "2026-12-09"
  },
  {
+  "restaurant": "Al Mahara (Burj Al Arab) - Jumeirah Beach Resort LLC",
+  "area": "Umm Suqeim (Burj Al Arab)",
+  "date": "2023-09-24",
+  "date_source": "receipt",
+  "total": 1075.0,
+  "covers": 2,
+  "subtotal": 877.55,
+  "service": 149.19,
+  "vat": 48.26,
+  "fees": null,
+  "items": [
+   {
+    "name": "Acqua Panna 0.75L",
+    "qty": 1,
+    "price": 55.0
+   },
+   {
+    "name": "Risotto Amberjack",
+    "qty": 1,
+    "price": 350.0
+   },
+   {
+    "name": "Calamarata Pasta",
+    "qty": 1,
+    "price": 390.0
+   },
+   {
+    "name": "Chocolate Souffle",
+    "qty": 1,
+    "price": 120.0
+   },
+   {
+    "name": "Pistachio",
+    "qty": 1,
+    "price": 120.0
+   },
+   {
+    "name": "Americano Coffee",
+    "qty": 1,
+    "price": 40.0
+   }
+  ],
+  "source": "Naver Blog",
+  "source_url": "https://m.blog.naver.com/dhdbswjd201/223240973816",
+  "posted": "2023-10-19",
+  "notes": "Korean honeymoon couple, dinner 18:24, walk-in tourist, GST 2. Prices inclusive of 7% municipality fee, 10% service, 5% VAT (printed). Bill total 1,075.00; 500 AED was paid via room-charge/half-board credit, 575 balance due. No alcohol (water + coffee only). Name/room/signature fields blank.",
+  "math_note": "Items sum 1,075.00 = net 877.55 + MF&SVC 149.19 + VAT 48.26; VAT/fees inclusive in item prices. 500 payment line is a room-charge credit, not a discount.",
+  "id": "al-mahara-burj-al-arab-jumeirah-beach-re-2023-09-24-1075",
+  "image": "images/al-mahara-burj-al-arab-jumeirah-beach-re-2023-09-24-1075.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
+ },
+ {
   "restaurant": "SUSHISAMBA Dubai",
   "area": "Palm Jumeirah (The St. Regis Gardens)",
   "date": "2023-07-14",
