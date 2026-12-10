@@ -1,6 +1,99 @@
 // Generated from tools/bills.json by tools/add.py — newest first.
 window.INVOICES = [
  {
+  "restaurant": "3 Fils Restaurant",
+  "area": "Jumeirah Fishing Harbour",
+  "date": "2026-10-08",
+  "date_source": "receipt",
+  "total": 953.0,
+  "covers": null,
+  "subtotal": 907.62,
+  "service": null,
+  "vat": 45.38,
+  "fees": null,
+  "items": [
+   {
+    "name": "Coke Regular",
+    "qty": 2,
+    "price": 32.0
+   },
+   {
+    "name": "Coke Zero",
+    "qty": 4,
+    "price": 64.0
+   },
+   {
+    "name": "Acqua Panna 500ml Cold",
+    "qty": 1,
+    "price": 15.0
+   },
+   {
+    "name": "Salmon Handroll",
+    "qty": 2,
+    "price": 64.0
+   },
+   {
+    "name": "Salmon Nigiri 4 Pcs",
+    "qty": 1,
+    "price": 49.0
+   },
+   {
+    "name": "Hokkaido Scallops Nigiri w Caviar",
+    "qty": 2,
+    "price": 164.0
+   },
+   {
+    "name": "Salmon Hashies",
+    "qty": 2,
+    "price": 134.0
+   },
+   {
+    "name": "Wagyu Burger w Truffle",
+    "qty": 1,
+    "price": 98.0
+   },
+   {
+    "name": "Wagyu Burger",
+    "qty": 1,
+    "price": 79.0
+   },
+   {
+    "name": "Lamb Ribs",
+    "qty": 1,
+    "price": 68.0
+   },
+   {
+    "name": "Nesesume Salad",
+    "qty": 1,
+    "price": 36.0
+   },
+   {
+    "name": "Spicy Tuna",
+    "qty": 1,
+    "price": 62.0
+   },
+   {
+    "name": "Spicy Beef Tartare",
+    "qty": 1,
+    "price": 48.0
+   },
+   {
+    "name": "Fries",
+    "qty": 2,
+    "price": 40.0
+   }
+  ],
+  "source": "TikTok",
+  "source_url": "https://www.tiktok.com/@skintyaf/photo/7716217525620444436",
+  "posted": "2026-12-06",
+  "notes": "Last slide of a photo carousel; group meal (22 products, 6 soft drinks). No alcohol. Service charge not included.",
+  "math_note": "Item prices VAT-inclusive: lines sum to 953.00 = subtotal 907.62 + VAT 45.38.",
+  "id": "3-fils-restaurant-2026-10-08-953",
+  "image": "images/3-fils-restaurant-2026-10-08-953.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
+ },
+ {
   "restaurant": "La Maison Ani",
   "area": "Downtown Dubai",
   "date": "2026-08-30",
@@ -404,6 +497,104 @@ window.INVOICES = [
   "math_note": "VAT and service included in prices; only the 7% municipality fee (62.81) is added: 1,036 + 62.81 = 1,098.81.",
   "id": "cloud-fifty-one-cafe-restaurant-2026-01-30-1099",
   "image": "images/cloud-fifty-one-cafe-restaurant-2026-01-30-1099.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
+ },
+ {
+  "restaurant": "Cullinan",
+  "area": "Marsa Al Arab, Jumeirah",
+  "date": "2026-01-25",
+  "date_source": "receipt",
+  "total": 2138.0,
+  "covers": 5,
+  "subtotal": 2138.0,
+  "service": null,
+  "vat": 95.99,
+  "fees": null,
+  "items": [
+   {
+    "name": "Bread & Butter",
+    "qty": 3,
+    "price": 0.0
+   },
+   {
+    "name": "Large Etra Still @ 39.00",
+    "qty": 2,
+    "price": 78.0
+   },
+   {
+    "name": "Cauliflower & Kholrabi",
+    "qty": 1,
+    "price": 69.0
+   },
+   {
+    "name": "Wagyu Sliders",
+    "qty": 1,
+    "price": 95.0
+   },
+   {
+    "name": "Tagliolini With Truffle",
+    "qty": 1,
+    "price": 185.0
+   },
+   {
+    "name": "S. Axe Ribeye",
+    "qty": 1,
+    "price": 540.0
+   },
+   {
+    "name": "S. Axe Sirloin",
+    "qty": 1,
+    "price": 485.0
+   },
+   {
+    "name": "Potato Pave Chips @ 45.00",
+    "qty": 3,
+    "price": 135.0
+   },
+   {
+    "name": "Mint Lemonade @ 55.00",
+    "qty": 2,
+    "price": 110.0
+   },
+   {
+    "name": "Creamy Vanilla Cheesecake",
+    "qty": 1,
+    "price": 75.0
+   },
+   {
+    "name": "Chou A La Creme",
+    "qty": 1,
+    "price": 78.0
+   },
+   {
+    "name": "Hot Chocolate @ 75.00",
+    "qty": 2,
+    "price": 150.0
+   },
+   {
+    "name": "Cappuccino",
+    "qty": 1,
+    "price": 35.0
+   },
+   {
+    "name": "Black Tea Jin Jun Mei",
+    "qty": 1,
+    "price": 58.0
+   },
+   {
+    "name": "Tropical Rooibos",
+    "qty": 1,
+    "price": 45.0
+   }
+  ],
+  "source": "TikTok",
+  "source_url": "https://www.tiktok.com/@anny.where_/photo/7693912629366017287",
+  "posted": "2026-10-07",
+  "notes": "Birthday dinner, 5 guests, last slide of a photo carousel. Food AED 1,662 + non-alcoholic beverage AED 476. VAT-inclusive (VAT 5% 95.99 printed). No alcohol.",
+  "math_note": "Prices VAT-inclusive: Food 1,662 + Non-alc beverage 476 = Total Due 2,138; VAT 95.99 is included, not added.",
+  "id": "cullinan-2026-01-25-2138",
+  "image": "images/cullinan-2026-01-25-2138.jpg",
   "alcohol": "None on the bill",
   "added": "2026-12-10"
  },
@@ -823,6 +1014,79 @@ window.INVOICES = [
   "image": "images/ristorante-l-olivo-at-al-mahara-burj-al--2025-10-10-1628.jpg",
   "alcohol": "None on the bill",
   "added": "2026-12-09"
+ },
+ {
+  "restaurant": "Zuma (Zuma Club Ltd)",
+  "area": "Gate Village 6, DIFC",
+  "date": "2025-10-03",
+  "date_source": "receipt",
+  "total": 1958.4,
+  "covers": null,
+  "subtotal": 1836.0,
+  "service": null,
+  "vat": 87.43,
+  "fees": 122.4,
+  "items": [
+   {
+    "name": "eira still",
+    "qty": 1,
+    "price": 38.0
+   },
+   {
+    "name": "zuma salad",
+    "qty": 1,
+    "price": 75.0
+   },
+   {
+    "name": "lobster tempura",
+    "qty": 1,
+    "price": 291.0
+   },
+   {
+    "name": "nasu gyoza",
+    "qty": 1,
+    "price": 98.0
+   },
+   {
+    "name": "ebi maki",
+    "qty": 1,
+    "price": 95.0
+   },
+   {
+    "name": "dynamite spider maki",
+    "qty": 1,
+    "price": 114.0
+   },
+   {
+    "name": "half roasted lobster",
+    "qty": 1,
+    "price": 291.0
+   },
+   {
+    "name": "japanese wagyu",
+    "qty": 1,
+    "price": 750.0
+   },
+   {
+    "name": "coke zero",
+    "qty": 1,
+    "price": 28.0
+   },
+   {
+    "name": "orange juice @ 28.00",
+    "qty": 2,
+    "price": 56.0
+   }
+  ],
+  "source": "TikTok",
+  "source_url": "https://www.tiktok.com/@waatan.alnahaar/photo/7561078201439505682",
+  "posted": "2025-10-14",
+  "notes": "Last slide of a photo carousel (13 images). Subtotal + Municipality Fee 7% = Total Due; VAT 5% 87.43 printed as included. No alcohol.",
+  "math_note": "1,836.00 + municipality fee 122.40 = 1,958.40; VAT 87.43 is included in prices, not added.",
+  "id": "zuma-zuma-club-ltd-2025-10-03-1958",
+  "image": "images/zuma-zuma-club-ltd-2025-10-03-1958.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
  },
  {
   "restaurant": "At.mosphere Burj Khalifa - The Restaurant",
