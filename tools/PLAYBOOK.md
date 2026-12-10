@@ -83,3 +83,5 @@ Raw per-query log: `_incoming/LEARNINGS.md` (155+ lines).
 - LEAD: Turkish "hesap" bill accounts (@hesapkocaeli Dubai Oct 2024, @hesapciofficial) post every bill incl. trips abroad.
 - #1 SOURCE NOW: TikTok photo search English "<restaurant> dubai review" / "<restaurant> dubai receipt" + OCR on EVERY carousel slide (bill often slide 6–20) → 15 bills in 2h. Sexy Fish DIFC richest. "<restaurant> dubai bill" = 0. Arabic spellings of Western names = junk.
 - Reject any bill with a "Liquor/Liqour" category line even if items are AF.
+- TikTok occasion words ("dubai birthday/anniversary dinner", "date night restaurant", "rating everything i tried dubai", «فاتورة مطعم <cuisine> دبي») ≈1 bill/20 queries. Area words, Russian, Hindi = dead.
+- Agents must NOT run add.py themselves (one added an unverified bill).
