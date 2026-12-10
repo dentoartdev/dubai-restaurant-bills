@@ -64,6 +64,39 @@
   "added": "2026-12-09"
  },
  {
+  "restaurant": "Spice Island (Crowne Plaza Dubai - Deira)",
+  "area": "Deira",
+  "date": "2026-06-06",
+  "date_source": "receipt",
+  "total": 692.0,
+  "covers": 8,
+  "subtotal": 692.0,
+  "service": 56.49,
+  "vat": 31.07,
+  "fees": 39.54,
+  "items": [
+   {
+    "name": "Dinner Buffet - AED 99",
+    "qty": 6,
+    "price": 594.0
+   },
+   {
+    "name": "Dinner Buffet Kids",
+    "qty": 2,
+    "price": 98.0
+   }
+  ],
+  "source": "Tripadvisor",
+  "source_url": "https://media-cdn.tripadvisor.com/media/photo-o/33/7c/cd/91/caption.jpg",
+  "posted": "2026-06-06",
+  "notes": "Tripadvisor traveller photo found via DuckDuckGo images (query 'Spice Island Dubai tripadvisor bill'). Family dinner buffet, 6 adults + 2 kids, Visa 692.00, dated outside the holy month. No drinks lines at all. Staff name blurred.",
+  "math_note": "Prices are inclusive: the receipt prints 'Above prices are inclusive of 7% MF + 10% SVC + 5% VAT', so SubTotal 692.00 = Total Due; the 39.54 / 56.49 / 31.07 lines are the embedded breakdown.",
+  "id": "spice-island-crowne-plaza-dubai-deira-2026-06-06-692",
+  "image": "images/spice-island-crowne-plaza-dubai-deira-2026-06-06-692.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
+ },
+ {
   "restaurant": "RSVP Restaurant",
   "area": "Box Park, Al Wasl Road",
   "date": "2026-05-31",
@@ -110,6 +143,137 @@
   "image": "images/rsvp-restaurant-2026-05-31-607.jpg",
   "alcohol": "None on the bill",
   "added": "2026-12-09"
+ },
+ {
+  "restaurant": "Cullinan",
+  "area": "Jumeirah Marsa Al Arab",
+  "date": "2026-05-01",
+  "date_source": "receipt",
+  "total": 2162.0,
+  "covers": 2,
+  "subtotal": 2162.0,
+  "service": null,
+  "vat": 97.07,
+  "fees": null,
+  "items": [
+   {
+    "name": "Large Eira Sparkling",
+    "qty": 1,
+    "price": 41.0
+   },
+   {
+    "name": "Bread & Butter",
+    "qty": 1,
+    "price": 0.0
+   },
+   {
+    "name": "Wagyu Carpaccio",
+    "qty": 1,
+    "price": 96.0
+   },
+   {
+    "name": "Wood-Fired Prawns",
+    "qty": 1,
+    "price": 95.0
+   },
+   {
+    "name": "Wagyu Sliders",
+    "qty": 1,
+    "price": 95.0
+   },
+   {
+    "name": "Mayura S - Ribeye",
+    "qty": 1,
+    "price": 690.0
+   },
+   {
+    "name": "Saroma Sirloin",
+    "qty": 1,
+    "price": 880.0
+   },
+   {
+    "name": "Tagliolini With Truffle",
+    "qty": 1,
+    "price": 185.0
+   },
+   {
+    "name": "Mushroom Cafe Au Lait",
+    "qty": 1,
+    "price": 35.0
+   },
+   {
+    "name": "VIRGIN Pass Mojito",
+    "qty": 1,
+    "price": 45.0
+   }
+  ],
+  "source": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DYIXDnetvot/",
+  "posted": "2026-05",
+  "notes": "@nojokereview.ae reel, bill frame ~49s. GST 2. Food 2,076 + non-alc beverage 86. Prices VAT-inclusive (VAT 5% 97.07 shown). Virgin mojito = non-alcoholic.",
+  "math_note": "VAT-inclusive: items sum 2,162.00 = total",
+  "id": "cullinan-2026-05-01-2162",
+  "image": "images/cullinan-2026-05-01-2162.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
+ },
+ {
+  "restaurant": "Window",
+  "area": "Alserkal Avenue, Al Quoz",
+  "date": "2026-04-14",
+  "date_source": "receipt",
+  "total": 657.0,
+  "covers": 2,
+  "subtotal": 657.0,
+  "service": null,
+  "vat": 31.29,
+  "fees": null,
+  "items": [
+   {
+    "name": "Bolognese Toast",
+    "qty": 1,
+    "price": 65.0
+   },
+   {
+    "name": "Burger",
+    "qty": 2,
+    "price": 300.0
+   },
+   {
+    "name": "Flatbread Cheese",
+    "qty": 1,
+    "price": 80.0
+   },
+   {
+    "name": "Lasagna Bolognese",
+    "qty": 1,
+    "price": 95.0
+   },
+   {
+    "name": "Tomato Salad",
+    "qty": 1,
+    "price": 75.0
+   },
+   {
+    "name": "Frio",
+    "qty": 1,
+    "price": 20.0
+   },
+   {
+    "name": "Sparkling Water",
+    "qty": 1,
+    "price": 22.0
+   }
+  ],
+  "source": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DXPHjprCJev/",
+  "posted": "2026-04",
+  "notes": "@nojokereview.ae reel, bill frame ~56s. 2 guests, table 22. All prices VAT-inclusive. 'Frio' 20 AED = soft/cold drink (no alcohol on bill).",
+  "math_note": "VAT-inclusive: items sum 657.00 = total",
+  "id": "window-2026-04-14-657",
+  "image": "images/window-2026-04-14-657.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
  },
  {
   "restaurant": "Thiptara (The Palace Downtown)",
@@ -239,6 +403,84 @@
   "math_note": "VAT and service included in prices; only the 7% municipality fee (62.81) is added: 1,036 + 62.81 = 1,098.81.",
   "id": "cloud-fifty-one-cafe-restaurant-2026-01-30-1099",
   "image": "images/cloud-fifty-one-cafe-restaurant-2026-01-30-1099.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
+ },
+ {
+  "restaurant": "TakaHisa (Business Bay)",
+  "area": "Business Bay",
+  "date": "2026-01-13",
+  "date_source": "receipt",
+  "total": 2265.0,
+  "covers": 3,
+  "subtotal": 2022.32,
+  "service": null,
+  "vat": 101.12,
+  "fees": 141.56,
+  "items": [
+   {
+    "name": "Antipodes 1L (water)",
+    "qty": 1,
+    "price": 45.0
+   },
+   {
+    "name": "Coco cola",
+    "qty": 1,
+    "price": 25.0
+   },
+   {
+    "name": "Coca Zero",
+    "qty": 1,
+    "price": 25.0
+   },
+   {
+    "name": "Nameko Soup",
+    "qty": 1,
+    "price": 50.0
+   },
+   {
+    "name": "Salmon Maki",
+    "qty": 1,
+    "price": 120.0
+   },
+   {
+    "name": "Beef Carpaccio",
+    "qty": 1,
+    "price": 330.0
+   },
+   {
+    "name": "Beef Gyoza",
+    "qty": 1,
+    "price": 250.0
+   },
+   {
+    "name": "Chicken Karage",
+    "qty": 1,
+    "price": 150.0
+   },
+   {
+    "name": "Ebi Furai",
+    "qty": 1,
+    "price": 360.0
+   },
+   {
+    "name": "Hisa Ramen",
+    "qty": 1,
+    "price": 230.0
+   },
+   {
+    "name": "Sukiyaki w/ Truffle",
+    "qty": 1,
+    "price": 680.0
+   }
+  ],
+  "source": "YouTube",
+  "source_url": "https://www.youtube.com/watch?v=VhMPVR8GESw&t=980",
+  "posted": "2026-02-11",
+  "notes": "Emirati food vlogger, 'أغلى مطعم في دبي' video, bill at ~16:20. Check 10100601, table 32/1, 3 guests, 13 Jan 2026 21:01 (not Ramadan). Japanese fine dining; menu in video shows Ozaki beef / Hisa items -> TakaHisa (verify). No alcohol (Antipodes = NZ mineral water). Server name blurred. Prices print one column-row lower than item names; mapped in order (11 items, 11 prices, sum 2,265).",
+  "math_note": "Inclusive pricing: items sum 2,265.00 = Net Amount 2,022.32 + Municipality fee 7% 141.56 + VAT 5% 101.12. 'subtotal' = printed Net Amount.",
+  "id": "takahisa-name-inferred-header-cut-off-to-2026-01-13-2265",
+  "image": "images/takahisa-name-inferred-header-cut-off-to-2026-01-13-2265.jpg",
   "alcohol": "None on the bill",
   "added": "2026-12-10"
  },
@@ -1171,6 +1413,167 @@
   "added": "2026-12-09"
  },
  {
+  "restaurant": "Loona Dubai (AVA Team)",
+  "area": "Vida Downtown Residences, Downtown Dubai",
+  "date": "2024-09-28",
+  "date_source": "receipt",
+  "total": 1263.91,
+  "covers": 3,
+  "subtotal": 1036.0,
+  "service": 103.6,
+  "vat": 51.8,
+  "fees": 72.51,
+  "items": [
+   {
+    "name": "San Pellegrino 0.75",
+    "qty": 1,
+    "price": 35.0
+   },
+   {
+    "name": "Sicilian shrimp (100 gr)",
+    "qty": 1,
+    "price": 99.0
+   },
+   {
+    "name": "Prawns in Sicilian style",
+    "qty": 1,
+    "price": 65.0
+   },
+   {
+    "name": "Salmon and cream cheese 2pc",
+    "qty": 1,
+    "price": 72.0
+   },
+   {
+    "name": "Zucchini flowers with shrimp",
+    "qty": 1,
+    "price": 70.0
+   },
+   {
+    "name": "Beef tartare",
+    "qty": 1,
+    "price": 95.0
+   },
+   {
+    "name": "Pizza A la tartufo",
+    "qty": 1,
+    "price": 125.0
+   },
+   {
+    "name": "Arrabbiata with prawns",
+    "qty": 1,
+    "price": 95.0
+   },
+   {
+    "name": "Seabass baked with olives and tomatoes",
+    "qty": 1,
+    "price": 130.0
+   },
+   {
+    "name": "Loona Burger with truffle fries",
+    "qty": 1,
+    "price": 105.0
+   },
+   {
+    "name": "Raspberry - Coconut",
+    "qty": 1,
+    "price": 35.0
+   },
+   {
+    "name": "Lemon tart with meringues",
+    "qty": 1,
+    "price": 55.0
+   },
+   {
+    "name": "Pistachio semifreddo with raspberries",
+    "qty": 1,
+    "price": 55.0
+   }
+  ],
+  "source": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DBHYj31vNBQ/",
+  "posted": "2024-10",
+  "notes": "@nojokereview.ae reel, bill frame ~28.5s (the creator's '8/10' rating overlay sits over the word 'Subtotal' only; all amounts readable). 3 guests, table 42. Service charge 10% 103.60 + DM (municipality) 7% 72.51 + VAT 5% 51.80.",
+  "math_note": "1036.00 + 103.60 + 72.51 = 1212.11 before VAT; + 51.80 = 1263.91",
+  "id": "loona-dubai-ava-team-2024-09-28-1264",
+  "image": "images/loona-dubai-ava-team-2024-09-28-1264.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
+ },
+ {
+  "restaurant": "Scalini Cucina Restaurant & Cafe",
+  "area": "Dubai Mall, Downtown",
+  "date": "2024-09-10",
+  "date_source": "receipt",
+  "total": 1030.0,
+  "covers": 2,
+  "subtotal": 1030.0,
+  "service": null,
+  "vat": 49.05,
+  "fees": null,
+  "items": [
+   {
+    "name": "San Pellegrino",
+    "qty": 1,
+    "price": 25.0
+   },
+   {
+    "name": "Portofino",
+    "qty": 2,
+    "price": 90.0
+   },
+   {
+    "name": "Carpacio Rucola Parmig",
+    "qty": 1,
+    "price": 120.0
+   },
+   {
+    "name": "Polpo Patate",
+    "qty": 1,
+    "price": 125.0
+   },
+   {
+    "name": "Calamari Fritti",
+    "qty": 1,
+    "price": 70.0
+   },
+   {
+    "name": "Tartufo",
+    "qty": 1,
+    "price": 205.0
+   },
+   {
+    "name": "Spaghetti Lobster",
+    "qty": 1,
+    "price": 195.0
+   },
+   {
+    "name": "Tagliata File Manzo",
+    "qty": 1,
+    "price": 200.0
+   },
+   {
+    "name": "Send Whats Ready",
+    "qty": 1,
+    "price": 0.0
+   },
+   {
+    "name": "Sharing",
+    "qty": 1,
+    "price": 0.0
+   }
+  ],
+  "source": "Instagram",
+  "source_url": "https://www.instagram.com/reel/C_5OoNXtyOW/",
+  "posted": "2024-09",
+  "notes": "@nojokereview.ae reel, bill frame ~53s. GST 2. VAT-inclusive. 'Portofino' 2 x 45 = mocktail at the Dubai Mall Cucina outlet (mall venue, 45 AED price point) — please eyeball if strict on drink names.",
+  "math_note": "VAT-inclusive: items sum 1,030.00 = total",
+  "id": "scalini-cucina-restaurant-cafe-2024-09-10-1030",
+  "image": "images/scalini-cucina-restaurant-cafe-2024-09-10-1030.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
+ },
+ {
   "restaurant": "Al Mahara (Burj Al Arab) - Jumeirah Beach Resort LLC",
   "area": "Umm Suqeim (Burj Al Arab)",
   "date": "2023-09-24",
@@ -2085,6 +2488,64 @@
   "image": "images/sky-view-bar-burj-al-arab-2018-10-04-1370.jpg",
   "alcohol": "None on the bill",
   "added": "2026-12-09"
+ },
+ {
+  "restaurant": "Prime68 Steakhouse (JW Marriott Marquis Dubai)",
+  "area": "Business Bay",
+  "date": "2018-09-17",
+  "date_source": "receipt",
+  "total": 1900.0,
+  "covers": 4,
+  "subtotal": 1900.0,
+  "service": null,
+  "vat": 83.27,
+  "fees": null,
+  "items": [
+   {
+    "name": "Evian Gls Lrg",
+    "qty": 2,
+    "price": 70.0
+   },
+   {
+    "name": "Red Bull",
+    "qty": 1,
+    "price": 45.0
+   },
+   {
+    "name": "Citrus Sunrise",
+    "qty": 1,
+    "price": 45.0
+   },
+   {
+    "name": "Crab Cake",
+    "qty": 1,
+    "price": 90.0
+   },
+   {
+    "name": "Meat Balls",
+    "qty": 1,
+    "price": 90.0
+   },
+   {
+    "name": "Best of Best",
+    "qty": 1,
+    "price": 1525.0
+   },
+   {
+    "name": "Truffle Fries",
+    "qty": 1,
+    "price": 35.0
+   }
+  ],
+  "source": "Tripadvisor",
+  "source_url": "https://media-cdn.tripadvisor.com/media/photo-o/15/c4/c4/9d/photo0jpg.jpg",
+  "posted": "2018-09",
+  "notes": "Tripadvisor traveller photo (photo0jpg) found via DuckDuckGo images ('Prime68 Dubai tripadvisor bill'). 4 guests, 17 Sep 2018, outside the holy month. Drinks are water, Red Bull and 'Citrus Sunrise' (AED 45, same price as the Red Bull, so it reads as a mocktail; please eyeball). 'Best of Best' = 1,525 steak platter. Guest and server names blurred.",
+  "math_note": "VAT-inclusive pricing: items sum to 1,900.00 = Subtotal = Total Due; '83.27 = VAT 5%' is the embedded VAT.",
+  "id": "prime68-steakhouse-jw-marriott-marquis-d-2018-09-17-1900",
+  "image": "images/prime68-steakhouse-jw-marriott-marquis-d-2018-09-17-1900.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
  },
  {
   "restaurant": "Nusr-Et (Nusret Restaurant LLC, Four Seasons Jumeirah)",

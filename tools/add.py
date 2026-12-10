@@ -8,7 +8,7 @@ import json, sys, re, shutil, subprocess, datetime, os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BJ = os.path.join(ROOT, "tools/bills.json")
 OLD = json.load(open(os.path.join(ROOT, "tools/old_index.json")))
-ALC = re.compile(r"\b(wine|beer|champagne|prosecco|(?<!shrimp )(?<!prawn )cocktail|vodka|whisk(e)?y|gin|rum|tequila|sake|soju|cava|rose wine|rosé|spritz|aperol|negroni|margarita|(?<!virgin )mojito|martini|bourbon|cognac|brandy|lager|ipa|stella|heineken|corona|moet|moët|dom perignon|veuve|petrus|sauvignon|chardonnay|merlot|cabernet|pinot|malbec|shiraz|riesling|bellini|sangria|hennessy|baileys|jagermeister|absolut|grey goose|belvedere|patron|don julio|glenfiddich|macallan|johnnie walker|chivas|bucket of)\b", re.I)
+ALC = re.compile(r"\b(wine|beer|champagne|prosecco|(?<!shrimp )(?<!prawn )cocktail|vodka|whisk(e)?y|gin|rum|tequila|sake|soju|cava|rose wine|rosé|spritz|aperol|negroni|margarita|(?<!virgin )(?<!pass )mojito|martini|bourbon|cognac|brandy|lager|ipa|stella|heineken|corona|moet|moët|dom perignon|veuve|petrus|sauvignon|chardonnay|merlot|cabernet|pinot|malbec|shiraz|riesling|bellini|sangria|hennessy|baileys|jagermeister|absolut|grey goose|belvedere|patron|don julio|glenfiddich|macallan|johnnie walker|chivas|bucket of)\b", re.I)
 RAM = re.compile(r"\b(suhoor|sohour|iftar|ramadan|سحور|فطور رمضان|إفطار|افطار|رمضان)\b", re.I)
 def num(x): return None if x in (None, "") else float(x)
 def slug(s): return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")[:40]
