@@ -75,7 +75,11 @@
   }
 
   const MARK = JSON.parse(localStorage.getItem("billMarks") || "{}");
+  const API = "https://bill-marks.dentoart-ig-dm-bot.workers.dev";
   const saveMarks = () => localStorage.setItem("billMarks", JSON.stringify(MARK));
+  const timers = {};
+  const sync = (id) => { clearTimeout(timers[id]); timers[id] = setTimeout(() => fetch(API, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ id, ...MARK[id] }) }).catch(() => {}), 500); };
+  fetch(API).then((r) => r.json()).then((d) => { Object.keys(MARK).forEach((k) => delete MARK[k]); Object.assign(MARK, d); saveMarks(); if (!document.activeElement?.classList?.contains("nt")) render(); }).catch(() => {});
   function card(inv, idx) {
     const m = MARK[inv.id] || {};
     return `<div class="cardwrap${m.done ? " done" : ""}"><button class="card" data-i="${idx}">
@@ -207,13 +211,13 @@
   $("#list").addEventListener("change", (e) => {
     if (!e.target.classList.contains("mk")) return;
     const id = e.target.closest(".mark").dataset.id;
-    MARK[id] = { ...(MARK[id] || {}), done: e.target.checked }; saveMarks();
+    MARK[id] = { ...(MARK[id] || {}), done: e.target.checked }; saveMarks(); sync(id);
     e.target.closest(".cardwrap").classList.toggle("done", e.target.checked);
   });
   $("#list").addEventListener("input", (e) => {
     if (!e.target.classList.contains("nt")) return;
     const id = e.target.closest(".mark").dataset.id;
-    MARK[id] = { ...(MARK[id] || {}), note: e.target.value }; saveMarks();
+    MARK[id] = { ...(MARK[id] || {}), note: e.target.value }; saveMarks(); sync(id);
   });
   $("#list").addEventListener("click", (e) => { const el = e.target.closest("[data-i]"); if (el) open(Number(el.dataset.i)); });
   render();
