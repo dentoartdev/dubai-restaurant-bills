@@ -2726,5 +2726,48 @@ window.INVOICES = [
   "image": "images/nusr-et-steakhouse-2015-11-06-3850.jpg",
   "alcohol": "None on the bill",
   "added": "2026-12-09"
+ },
+ {
+  "restaurant": "Sky View Bar, Burj Al Arab",
+  "area": "Burj Al Arab, Jumeirah",
+  "date": "2014-11-15",
+  "date_source": "receipt",
+  "total": 1120.0,
+  "covers": 2,
+  "subtotal": null,
+  "service": null,
+  "vat": null,
+  "fees": null,
+  "items": [
+   {
+    "name": "Jing Bag Lem&Ging (tea)",
+    "qty": 1,
+    "price": 0.0
+   },
+   {
+    "name": "Caram Ice Coffee",
+    "qty": 1,
+    "price": 0.0
+   },
+   {
+    "name": "Cafe Latte",
+    "qty": 1,
+    "price": 0.0
+   },
+   {
+    "name": "A/Tea @ 560",
+    "qty": 2,
+    "price": 1120.0
+   }
+  ],
+  "source": "Blog (found via Yandex similar-image search)",
+  "source_url": "https://burjkhalifahotelpricepernight.wordpress.com/wp-content/uploads/2018/01/1e6a6-burj-al-arab-afternoon-tea-441.jpg",
+  "posted": "2018-01",
+  "notes": "Afternoon tea for 2 at Sky View (Burj Al Arab), 15 Nov 2014 13:17, table 80/1, check 4761. Drinks are part of the set (0.00). No alcohol. Before VAT came in (2018), and no service or municipality line is printed, so prices include everything. The poster had already covered the server's surname with a white box, so no extra blur needed. Image is 640x416 but every line is legible. The source_url is the direct image file (WordPress uploads, Jan 2018). I could not find the post that holds it.",
+  "math_note": "2 x 560 = 1120 = Total; the receipt prints no subtotal, VAT or fee lines (2014 inclusive pricing).",
+  "id": "sky-view-bar-burj-al-arab-2014-11-15-1120",
+  "image": "images/sky-view-bar-burj-al-arab-2014-11-15-1120.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
  }
 ];
