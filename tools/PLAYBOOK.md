@@ -69,3 +69,6 @@ Raw per-query log: `_incoming/LEARNINGS.md` (155+ lines).
 - Business-lunch draft receipts at Cloud 51/Sushisamba/Filia = ~169 AED pp → only 4+ diners reach 600.
 - Trying: Yandex/Instagram/Reddit, Thai/Viet/Indo/Filipino blogs, German/French/Italian/Spanish blogs.
 - Agent gotcha: `( … ) &` chains inside Bash get killed silently — use run_in_background.
+- DEAD: Thai/Viet/Indo/Filipino blogs, Pantip, Lemon8; Instagram #dubaibill; Reddit (blocked).
+- RATE LIMIT: shared IP → Google ~40 queries then captcha, Yahoo JP/Brave/Bing block fast. Keep ≤3 search agents at once.
+- Rejected 3000+: At.mosphere 3165 (gin), Nusr-Et 4625 (wine), ~3000 (sangria).
