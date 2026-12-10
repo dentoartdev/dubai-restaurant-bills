@@ -2213,6 +2213,59 @@
   "added": "2026-12-09"
  },
  {
+  "restaurant": "Nusr-Et (Nusret Restaurant LLC, Four Seasons Jumeirah)",
+  "area": "Jumeirah",
+  "date": "2018-06-23",
+  "date_source": "receipt",
+  "total": 931.0,
+  "covers": 2,
+  "subtotal": 931.0,
+  "service": null,
+  "vat": 44.33,
+  "fees": 80.6,
+  "items": [
+   {
+    "name": "Nusret Burger",
+    "qty": 1,
+    "price": 138.0
+   },
+   {
+    "name": "Nusret Special 2",
+    "qty": 1,
+    "price": 577.0
+   },
+   {
+    "name": "Spinach",
+    "qty": 1,
+    "price": 28.0
+   },
+   {
+    "name": "Jacket Potato",
+    "qty": 1,
+    "price": 28.0
+   },
+   {
+    "name": "Nusret Baklava",
+    "qty": 2,
+    "price": 126.0
+   },
+   {
+    "name": "Sprite",
+    "qty": 2,
+    "price": 34.0
+   }
+  ],
+  "source": "Tripadvisor (via Yandex Images similar-image search)",
+  "source_url": "https://media-cdn.tripadvisor.com/media/photo-s/13/71/fb/1f/photo4jpg.jpg",
+  "posted": "2018-06-23",
+  "notes": "Tax invoice Chk 8534, Tbl 3/1, 2 guests, 23 Jun 2018 (after Eid al-Fitr, not Ramadan). No alcohol. Server name blurred. Invoice 218519.",
+  "math_note": "Lines sum to 931.00 = Amount Due; prices are inclusive of 5% VAT (44.33) and 10% municipality fee (80.60), no service charge.",
+  "id": "nusr-et-nusret-restaurant-llc-four-seaso-2018-06-23-931",
+  "image": "images/nusr-et-nusret-restaurant-llc-four-seaso-2018-06-23-931.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
+ },
+ {
   "restaurant": "Al Hallab Bab El Bahr",
   "area": "Downtown Dubai",
   "date": "2017-09-06",
