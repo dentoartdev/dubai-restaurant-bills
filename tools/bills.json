@@ -157,6 +157,150 @@
   "added": "2026-12-09"
  },
  {
+  "restaurant": "MamaBella Ristorante",
+  "area": "Kempinski The Boulevard, Downtown Dubai",
+  "date": "2026-08-16",
+  "date_source": "receipt",
+  "total": 634.67,
+  "covers": 2,
+  "subtotal": 595.0,
+  "service": null,
+  "vat": null,
+  "fees": 39.67,
+  "items": [
+   {
+    "name": "Calamari E Gamberi",
+    "qty": 1,
+    "price": 130.0
+   },
+   {
+    "name": "Bella Insalata",
+    "qty": 1,
+    "price": 105.0
+   },
+   {
+    "name": "Parmigiana Di Melanzane",
+    "qty": 1,
+    "price": 125.0
+   },
+   {
+    "name": "Diavola Pizza",
+    "qty": 1,
+    "price": 165.0
+   },
+   {
+    "name": "Cocacola Zero",
+    "qty": 2,
+    "price": 70.0
+   }
+  ],
+  "source_url": "https://www.tiktok.com/@foodsuae/photo/7674669924287122695",
+  "posted": "2026-08-19",
+  "notes": "Photo carousel slide. Lunch for 2, 13:22. The VAT 5% line below the total is hidden by the folder, but every item, the subtotal, the authority fee and the total are readable. No alcohol.",
+  "math_note": "595.00 + 7% Authority Fee 39.67 = 634.67.",
+  "source": "TikTok",
+  "id": "mamabella-ristorante-2026-08-16-635",
+  "image": "images/mamabella-ristorante-2026-08-16-635.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
+ },
+ {
+  "restaurant": "Mimi Kakushi (Denka Restaurant LLC)",
+  "area": "Four Seasons Resort Dubai at Jumeirah Beach",
+  "date": "2026-07-04",
+  "date_source": "receipt",
+  "total": 729.7,
+  "covers": 2,
+  "subtotal": 688.0,
+  "service": null,
+  "vat": 32.76,
+  "fees": 41.7,
+  "items": [
+   {
+    "name": "Citrus Edamame GRP",
+    "qty": 2,
+    "price": 0.0
+   },
+   {
+    "name": "Yushoku Set Menu",
+    "qty": 2,
+    "price": 580.0
+   },
+   {
+    "name": "Chocolate Mi Cult",
+    "qty": 1,
+    "price": 69.0
+   },
+   {
+    "name": "Coconut Ice Cream",
+    "qty": 1,
+    "price": 39.0
+   },
+   {
+    "name": "Evian Sparkling",
+    "qty": 1,
+    "price": 0.0
+   }
+  ],
+  "source_url": "https://www.tiktok.com/@amandaolesen1/photo/7662314777946885396",
+  "posted": "2026-07-15",
+  "notes": "Photo carousel slide captioned 'Bill'. Anniversary dinner for 2, Saturday 23:21. Prices include 5% VAT and service. Edamame and sparkling water have no charge printed (the edamame is part of the set). No alcohol.",
+  "math_note": "688.00 + 7% municipality fee 41.70 = 729.70; VAT 32.76 included. Each line amount prints one row above its item name.",
+  "source": "TikTok",
+  "id": "mimi-kakushi-denka-restaurant-llc-2026-07-04-730",
+  "image": "images/mimi-kakushi-denka-restaurant-llc-2026-07-04-730.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
+ },
+ {
+  "restaurant": "Cloud Fifty One Cafe & Restaurant LLC",
+  "area": "Palm Jumeirah",
+  "date": "2026-06-29",
+  "date_source": "receipt",
+  "total": 801.83,
+  "covers": 2,
+  "subtotal": 756.0,
+  "service": null,
+  "vat": 36.0,
+  "fees": 45.83,
+  "items": [
+   {
+    "name": "Pepsi",
+    "qty": 2,
+    "price": 64.0
+   },
+   {
+    "name": "Samba Dubai Maki",
+    "qty": 1,
+    "price": 178.0
+   },
+   {
+    "name": "Shrimp Tempura",
+    "qty": 1,
+    "price": 75.0
+   },
+   {
+    "name": "Lobster Taq",
+    "qty": 1,
+    "price": 110.0
+   },
+   {
+    "name": "Tenderloin & Foie Gra",
+    "qty": 1,
+    "price": 329.0
+   }
+  ],
+  "source_url": "https://www.tiktok.com/@ditchndine/photo/7671295278107872520",
+  "posted": "2026-07-06",
+  "notes": "Photo carousel slide (draft receipt). Lounge table, 2 covers, 20:21. Prices include 10% service and 5% VAT. No alcohol.",
+  "math_note": "756.00 + 7% municipality fee 45.83 = 801.83; VAT (33.92 + 2.06 = 35.98) is included.",
+  "source": "TikTok",
+  "id": "cloud-fifty-one-cafe-restaurant-llc-2026-06-29-802",
+  "image": "images/cloud-fifty-one-cafe-restaurant-llc-2026-06-29-802.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
+ },
+ {
   "restaurant": "Spice Island (Crowne Plaza Dubai - Deira)",
   "area": "Deira",
   "date": "2026-06-06",
@@ -783,6 +927,69 @@
   "added": "2026-12-09"
  },
  {
+  "restaurant": "Zuma",
+  "area": "Gate Village 6, DIFC",
+  "date": "2026-01-01",
+  "date_source": "receipt",
+  "total": 1050.67,
+  "covers": null,
+  "subtotal": 985.0,
+  "service": null,
+  "vat": 46.9,
+  "fees": 65.67,
+  "items": [
+   {
+    "name": "coke zero",
+    "qty": 2,
+    "price": 56.0
+   },
+   {
+    "name": "crispy squid",
+    "qty": 1,
+    "price": 80.0
+   },
+   {
+    "name": "prawn tempura",
+    "qty": 1,
+    "price": 133.0
+   },
+   {
+    "name": "king crab salad",
+    "qty": 1,
+    "price": 205.0
+   },
+   {
+    "name": "crispy california maki",
+    "qty": 1,
+    "price": 105.0
+   },
+   {
+    "name": "spicy beef tenderloin",
+    "qty": 1,
+    "price": 243.0
+   },
+   {
+    "name": "roasted potato",
+    "qty": 1,
+    "price": 85.0
+   },
+   {
+    "name": "special chocolate",
+    "qty": 1,
+    "price": 78.0
+   }
+  ],
+  "source": "TikTok",
+  "source_url": "https://www.tiktok.com/@foodsuae/photo/7601849766917459218",
+  "posted": "2026-02-01",
+  "notes": "Dinner at Zuma DIFC on New Year's Day; last slide of a TikTok photo carousel. Prices inclusive of 5% VAT (46.90 shown); 7% municipality fee; no service line. Name on bill is the server's.",
+  "math_note": "985.00 + 65.67 municipality fee = 1050.67; VAT 46.90 included in prices",
+  "id": "zuma-2026-01-01-1051",
+  "image": "images/zuma-2026-01-01-1051.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
+ },
+ {
   "restaurant": "Nobu",
   "area": "Atlantis The Palm",
   "date": "2025-12-26",
@@ -971,6 +1178,94 @@
   "source": "TikTok",
   "id": "sexy-fish-dubai-2025-11-16-1792",
   "image": "images/sexy-fish-dubai-2025-11-16-1792.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
+ },
+ {
+  "restaurant": "Urla Coastal Aegean Cuisine",
+  "area": "Address Downtown, Downtown Dubai",
+  "date": "2025-11-15",
+  "date_source": "receipt",
+  "total": 2080.17,
+  "covers": 2,
+  "subtotal": 1783.0,
+  "service": 178.3,
+  "vat": null,
+  "fees": 118.87,
+  "items": [
+   {
+    "name": "Eira Still Large",
+    "qty": 1,
+    "price": 47.0
+   },
+   {
+    "name": "Amuse Bouche",
+    "qty": 1,
+    "price": 0.0
+   },
+   {
+    "name": "Coca Cola Zero",
+    "qty": 2,
+    "price": 98.0
+   },
+   {
+    "name": "Urla Meze Platter",
+    "qty": 1,
+    "price": 135.0
+   },
+   {
+    "name": "Skewers",
+    "qty": 1,
+    "price": 175.0
+   },
+   {
+    "name": "Tenderloin",
+    "qty": 1,
+    "price": 420.0
+   },
+   {
+    "name": "Carrillera",
+    "qty": 1,
+    "price": 265.0
+   },
+   {
+    "name": "Asparagus",
+    "qty": 1,
+    "price": 55.0
+   },
+   {
+    "name": "Al Fakher",
+    "qty": 1,
+    "price": 375.0
+   },
+   {
+    "name": "Cacao",
+    "qty": 1,
+    "price": 125.0
+   },
+   {
+    "name": "SM Tea",
+    "qty": 2,
+    "price": 0.0
+   },
+   {
+    "name": "Turkish Coffee",
+    "qty": 1,
+    "price": 44.0
+   },
+   {
+    "name": "Turkish Coffee",
+    "qty": 1,
+    "price": 44.0
+   }
+  ],
+  "source": "TikTok",
+  "source_url": "https://www.tiktok.com/@basakberivan/photo/7575589998825655570",
+  "posted": "2025-11-22",
+  "notes": "Turkish couple's dinner at Urla, Dubai Mall / Address Downtown; last slide of a TikTok photo carousel. Prices include 5% VAT; 10% service + municipality fee. Al Fakher = shisha. Name on bill is the server's.",
+  "math_note": "1783.00 + 178.30 service + 118.87 municipality fee = 2080.17; VAT included in item prices",
+  "id": "urla-coastal-aegean-cuisine-2025-11-15-2080",
+  "image": "images/urla-coastal-aegean-cuisine-2025-11-15-2080.jpg",
   "alcohol": "None on the bill",
   "added": "2026-12-10"
  },
@@ -2480,6 +2775,54 @@
   "math_note": "VAT-inclusive pricing; fees field = 7% municipality fee + 10% service charge combined as printed.",
   "id": "sahn-eddar-burj-al-arab-2023-05-08-615",
   "image": "images/sahn-eddar-burj-al-arab-2023-05-08-615.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
+ },
+ {
+  "restaurant": "Nammos Dubai (Terrace)",
+  "area": "Four Seasons Resort Dubai at Jumeirah Beach",
+  "date": "2023-05-08",
+  "date_source": "receipt",
+  "total": 925.0,
+  "covers": 2,
+  "subtotal": 925.0,
+  "service": null,
+  "vat": 41.29,
+  "fees": 57.81,
+  "items": [
+   {
+    "name": "Bread",
+    "qty": 2,
+    "price": 0.0
+   },
+   {
+    "name": "Nammos Salad",
+    "qty": 1,
+    "price": 95.0
+   },
+   {
+    "name": "Pap. Burrata",
+    "qty": 1,
+    "price": 135.0
+   },
+   {
+    "name": "Premium Black Angus Tender (0.400 kg @ 1650/kg)",
+    "qty": 1,
+    "price": 660.0
+   },
+   {
+    "name": "Still Water 75cl",
+    "qty": 1,
+    "price": 35.0
+   }
+  ],
+  "source_url": "https://www.tiktok.com/@travelugc/photo/7522499008040881424",
+  "posted": "2025-07-02",
+  "notes": "Photo carousel slide. Dinner for 2, 19:17. The receipt is printed as a Four Seasons Jumeirah tax invoice. Service charge is not included. No alcohol.",
+  "math_note": "Prices include tax: net 825.90 + VAT 41.29 + municipality fee 57.81 = 925.00.",
+  "source": "TikTok",
+  "id": "nammos-dubai-terrace-2023-05-08-925",
+  "image": "images/nammos-dubai-terrace-2023-05-08-925.jpg",
   "alcohol": "None on the bill",
   "added": "2026-12-10"
  },
