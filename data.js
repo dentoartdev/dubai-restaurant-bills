@@ -1402,6 +1402,44 @@ window.INVOICES = [
   "added": "2026-12-09"
  },
  {
+  "restaurant": "Sahn Eddar (Burj Al Arab)",
+  "area": "Umm Suqeim",
+  "date": "2023-05-08",
+  "date_source": "receipt",
+  "total": 615.0,
+  "covers": 2,
+  "subtotal": 615.0,
+  "service": null,
+  "vat": 27.61,
+  "fees": 85.35,
+  "items": [
+   {
+    "name": "Cappuccino Gold",
+    "qty": 2,
+    "price": 240.0
+   },
+   {
+    "name": "Club Sandwich",
+    "qty": 1,
+    "price": 170.0
+   },
+   {
+    "name": "Wagyu Burger",
+    "qty": 1,
+    "price": 205.0
+   }
+  ],
+  "source": "Naver blog (via Daum)",
+  "source_url": "https://blog.naver.com/mk3530/223125634927",
+  "posted": "2023-06-11",
+  "notes": "Walk-in lunch for 2 at Burj Al Arab lobby lounge. Prices inclusive: net 502.04 + MF & SVC 85.35 + VAT 27.61 = 615. No names on bill.",
+  "math_note": "VAT-inclusive pricing; fees field = 7% municipality fee + 10% service charge combined as printed.",
+  "id": "sahn-eddar-burj-al-arab-2023-05-08-615",
+  "image": "images/sahn-eddar-burj-al-arab-2023-05-08-615.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
+ },
+ {
   "restaurant": "Sushisamba Dubai",
   "area": "Palm Jumeirah (The St. Regis Gardens)",
   "date": "2023-02-17",
