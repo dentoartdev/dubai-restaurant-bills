@@ -302,6 +302,79 @@ window.INVOICES = [
   "added": "2026-12-10"
  },
  {
+  "restaurant": "SLRP Ramen and Rolls",
+  "area": "Dubai Mall",
+  "date": "2026-06-13",
+  "date_source": "receipt",
+  "total": 805.0,
+  "covers": null,
+  "subtotal": 766.67,
+  "service": null,
+  "vat": 38.33,
+  "fees": null,
+  "items": [
+   {
+    "name": "Salmon Carpaccio",
+    "qty": 1,
+    "price": 56.0
+   },
+   {
+    "name": "Prawn Tom Yum Ramen - SLRP",
+    "qty": 2,
+    "price": 136.0
+   },
+   {
+    "name": "Nesesume Salad",
+    "qty": 2,
+    "price": 72.0
+   },
+   {
+    "name": "Snow Crab Grab Handroll",
+    "qty": 3,
+    "price": 183.0
+   },
+   {
+    "name": "Shroom Handroll",
+    "qty": 6,
+    "price": 138.0
+   },
+   {
+    "name": "Dragon Roll",
+    "qty": 1,
+    "price": 48.0
+   },
+   {
+    "name": "Wagyu Indomie",
+    "qty": 1,
+    "price": 48.0
+   },
+   {
+    "name": "Crispy Cajun Calamari",
+    "qty": 1,
+    "price": 44.0
+   },
+   {
+    "name": "Coke",
+    "qty": 2,
+    "price": 32.0
+   },
+   {
+    "name": "Coke Zero",
+    "qty": 3,
+    "price": 48.0
+   }
+  ],
+  "source": "TikTok",
+  "source_url": "https://www.tiktok.com/@ditchndine/photo/7651220567542009106",
+  "posted": "2026-06-14",
+  "notes": "Slide 12 of a photo carousel. Printed check, Table 25, 22 products. Prices VAT-inclusive; no service charge. No alcohol; no customer name printed.",
+  "math_note": "Line prices sum to 805.00 (VAT-inclusive); subtotal 766.67 + VAT 38.33 = 805.00.",
+  "id": "slrp-ramen-and-rolls-2026-06-13-805",
+  "image": "images/slrp-ramen-and-rolls-2026-06-13-805.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
+ },
+ {
   "restaurant": "Spice Island (Crowne Plaza Dubai - Deira)",
   "area": "Deira",
   "date": "2026-06-06",
@@ -381,6 +454,49 @@ window.INVOICES = [
   "image": "images/rsvp-restaurant-2026-05-31-607.jpg",
   "alcohol": "None on the bill",
   "added": "2026-12-09"
+ },
+ {
+  "restaurant": "Rowley's Restaurant & Bar",
+  "area": "DIFC (Central Park Office Towers)",
+  "date": "2026-05-07",
+  "date_source": "receipt",
+  "total": 648.53,
+  "covers": 2,
+  "subtotal": 608.0,
+  "service": null,
+  "vat": 28.95,
+  "fees": 40.53,
+  "items": [
+   {
+    "name": "Wagyu Ribeye (Secret SC, Truffle Frites)",
+    "qty": 1,
+    "price": 255.0
+   },
+   {
+    "name": "Wagyu Ribeye (Secret SC, Parmesan Frites)",
+    "qty": 1,
+    "price": 240.0
+   },
+   {
+    "name": "Chocolate Mousse",
+    "qty": 1,
+    "price": 29.0
+   },
+   {
+    "name": "coke zero",
+    "qty": 3,
+    "price": 84.0
+   }
+  ],
+  "source": "TikTok",
+  "source_url": "https://www.tiktok.com/@lifewithveniceb/photo/7637809057386040583",
+  "posted": "2026-05-09",
+  "notes": "Slide 14 of a wedding-anniversary dinner carousel. Prices include 5% VAT; 7% DIFC Authority Fee added. No alcohol; no customer name printed.",
+  "math_note": "Item total 608.00 (VAT-inclusive, VAT 28.95 shown for info) + DIFC fee 40.53 = 648.53.",
+  "id": "rowley-s-restaurant-bar-2026-05-07-649",
+  "image": "images/rowley-s-restaurant-bar-2026-05-07-649.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
  },
  {
   "restaurant": "Cullinan",
@@ -1817,6 +1933,89 @@ window.INVOICES = [
   "image": "images/al-mahara-burj-al-arab-2025-07-03-2503.jpg",
   "alcohol": "None on the bill",
   "added": "2026-12-09"
+ },
+ {
+  "restaurant": "Amelia Restaurant and Cafe",
+  "area": "Address Sky View, Downtown",
+  "date": "2025-06-19",
+  "date_source": "post",
+  "total": 1421.21,
+  "covers": null,
+  "subtotal": 1340.0,
+  "service": null,
+  "vat": 63.81,
+  "fees": 81.21,
+  "items": [
+   {
+    "name": "EDAMAME AJI",
+    "qty": 1,
+    "price": 48.0
+   },
+   {
+    "name": "GUACAMOLE",
+    "qty": 2,
+    "price": 178.0
+   },
+   {
+    "name": "BURRATA",
+    "qty": 1,
+    "price": 94.0
+   },
+   {
+    "name": "ROLLO DE CAMARONES",
+    "qty": 1,
+    "price": 94.0
+   },
+   {
+    "name": "ROLLO DE SALMON",
+    "qty": 1,
+    "price": 98.0
+   },
+   {
+    "name": "FLAMMKUCHEN A LA TRUFA",
+    "qty": 1,
+    "price": 172.0
+   },
+   {
+    "name": "MACHU PICCHU",
+    "qty": 1,
+    "price": 345.0
+   },
+   {
+    "name": "PURE DE PAPAS",
+    "qty": 1,
+    "price": 49.0
+   },
+   {
+    "name": "PELOTA DE CHOCOLATE",
+    "qty": 1,
+    "price": 80.0
+   },
+   {
+    "name": "GEISHA",
+    "qty": 1,
+    "price": 49.0
+   },
+   {
+    "name": "PASSION VIRGIN MOJITO",
+    "qty": 2,
+    "price": 98.0
+   },
+   {
+    "name": "ST. PELLEGRINO BIG",
+    "qty": 1,
+    "price": 35.0
+   }
+  ],
+  "source": "TikTok",
+  "source_url": "https://www.tiktok.com/@marwaaltamimi_/photo/7517634651754630408",
+  "posted": "2025-06-19",
+  "notes": "Slide 12 of a fine-dining review carousel. The creator added a caption bar over the header area, but no line is covered. Prices include 10% service and 5% VAT; 7% municipality fee added. GEISHA at 49 AED is priced like the mocktails (not a cocktail price), but this is unconfirmed. Receipt date not visible, so the post date is used.",
+  "math_note": "Subtotal 1,340.00 (includes service and VAT; VAT 63.81 shown for info) + municipality 81.21 = 1,421.21.",
+  "id": "amelia-restaurant-and-cafe-2025-06-19-1421",
+  "image": "images/amelia-restaurant-and-cafe-2025-06-19-1421.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
  },
  {
   "restaurant": "Eugene Eugene (Eugene Eugene Restaurant LLC)",
