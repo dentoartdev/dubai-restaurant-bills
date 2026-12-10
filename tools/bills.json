@@ -4145,6 +4145,69 @@
   "added": "2026-12-09"
  },
  {
+  "restaurant": "Ting Irie",
+  "area": "Downtown Dubai (Souk Al Manzil)",
+  "date": "2017-07-07",
+  "date_source": "receipt",
+  "total": 705.0,
+  "covers": null,
+  "subtotal": 705.0,
+  "service": null,
+  "vat": null,
+  "fees": null,
+  "items": [
+   {
+    "name": "Oxtail Sandwiches",
+    "qty": 1,
+    "price": 75.0
+   },
+   {
+    "name": "Chips Oman Burger",
+    "qty": 1,
+    "price": 70.0
+   },
+   {
+    "name": "Patty Nachos",
+    "qty": 1,
+    "price": 85.0
+   },
+   {
+    "name": "Dat Lamb Tho",
+    "qty": 1,
+    "price": 165.0
+   },
+   {
+    "name": "Shrimp & Plantain",
+    "qty": 1,
+    "price": 115.0
+   },
+   {
+    "name": "Crunky Monkey",
+    "qty": 1,
+    "price": 75.0
+   },
+   {
+    "name": "Nojito",
+    "qty": 2,
+    "price": 80.0
+   },
+   {
+    "name": "Frothy N Gingery",
+    "qty": 1,
+    "price": 40.0
+   }
+  ],
+  "source": "Tripadvisor",
+  "source_url": "https://media-cdn.tripadvisor.com/media/photo-o/0f/ce/88/d3/photo7jpg.jpg",
+  "posted": "2017-07-07",
+  "notes": "Jamaican restaurant, Downtown Dubai. Check 123850, table 16, 07-07-2017 21:13 (after the holy month that year). Lines sum exactly to 705.00. Printed footer: 10% service and 10% municipality fee included in the total (pre-VAT era). Drinks: Nojito (the non-alcoholic mojito name) and Frothy N Gingery (ginger drink); Crunky Monkey is a 75 AED item, assumed dessert/shake. Venue understood to be unlicensed, but verify Crunky Monkey before publishing. Found via Google Images '\"total bill\" \"Picture of\" Dubai'.",
+  "math_note": "Service and municipality fee are included in the item prices (printed footer).",
+  "id": "ting-irie-2017-07-07-705",
+  "image": "images/ting-irie-2017-07-07-705.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
+ },
+ {
   "restaurant": "Nusr-Et Steak House",
   "area": "Four Seasons Resort, Jumeirah Beach",
   "date": "2017-04-28",
