@@ -63,3 +63,9 @@ Raw per-query log: `_incoming/LEARNINGS.md` (155+ lines).
 - TOP NOW: Daum blog tab (search.daum.net/search?w=fusion&col=blog&DA=STC&p=1..3&q=…) surfaces ~1,400 Naver posts unseen by Naver search → At.mosphere 2,072, Cloud Fifty One ×2, Ling Ling 730. Queries: "두바이 레스토랑 디르함 총", "두바이 맛집 영수증", "두바이 <area/cuisine> 디르함". Tistory/Brunch dead.
 - RULE: add.py now rejects any bill DATED inside Ramadan (removed Scalini 11 Jun 2018 + Nusr-Et 9 Jun 2018).
 - Korean business-lunch "draft receipts" (Sushisamba, Cloud Fifty One) = clean no-alcohol bills; next: «두바이 비즈니스 런치 후기», «<venue> 비즈니스 런치».
+
+## 10 Dec 2026 update
+- DEAD now: ALL Korean (Naver+Daum) incl. venue names, business lunch (couples only, <600), family/occasion (food photos, no bills). 27.8k posts seen.
+- Business-lunch draft receipts at Cloud 51/Sushisamba/Filia = ~169 AED pp → only 4+ diners reach 600.
+- Trying: Yandex/Instagram/Reddit, Thai/Viet/Indo/Filipino blogs, German/French/Italian/Spanish blogs.
+- Agent gotcha: `( … ) &` chains inside Bash get killed silently — use run_in_background.
