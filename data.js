@@ -2267,6 +2267,59 @@ window.INVOICES = [
   "added": "2026-12-10"
  },
  {
+  "restaurant": "Nusr-Et (Nusret Restaurant LLC, Four Seasons Jumeirah)",
+  "area": "Jumeirah (Four Seasons Resort)",
+  "date": "2018-04-26",
+  "date_source": "receipt",
+  "total": 681.0,
+  "covers": 2,
+  "subtotal": 681.0,
+  "service": null,
+  "vat": 32.43,
+  "fees": 58.95,
+  "items": [
+   {
+    "name": "Goat's Che.Salad",
+    "qty": 1,
+    "price": 51.0
+   },
+   {
+    "name": "Istanbul S.Loin",
+    "qty": 1,
+    "price": 462.0
+   },
+   {
+    "name": "Mash",
+    "qty": 1,
+    "price": 28.0
+   },
+   {
+    "name": "Nusret Baklava",
+    "qty": 1,
+    "price": 63.0
+   },
+   {
+    "name": "Sparkling 375",
+    "qty": 1,
+    "price": 31.0
+   },
+   {
+    "name": "Virgin Mojito",
+    "qty": 1,
+    "price": 46.0
+   }
+  ],
+  "source": "Tripadvisor",
+  "source_url": "https://media-cdn.tripadvisor.com/media/photo-o/12/c7/ef/01/photo0jpg.jpg",
+  "posted": "2018-04",
+  "notes": "Tripadvisor traveller photo (found via DDG images 'Nusr-Et Dubai bill'), full-res photo-o 2048px. Tbl 97, 2 guests, chk 6596. No alcohol: Sparkling 375 = sparkling water, Virgin Mojito. Server name blurred. outside the holy month (2018: 16 May-14 Jun).",
+  "math_note": "Prices inclusive of 5% VAT (32.43) and Municipality tax (58.95); items sum to 681.00 = Amount Due.",
+  "id": "nusr-et-nusret-restaurant-llc-four-seaso-2018-04-26-681",
+  "image": "images/nusr-et-nusret-restaurant-llc-four-seaso-2018-04-26-681.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
+ },
+ {
   "restaurant": "Al Hallab Bab El Bahr",
   "area": "Downtown Dubai",
   "date": "2017-09-06",
