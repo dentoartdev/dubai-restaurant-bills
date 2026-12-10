@@ -61,3 +61,4 @@ Raw per-query log: `_incoming/LEARNINGS.md` (155+ lines).
 - Zomato galleries (curl works, 0 receipts/1,000 photos), Foursquare (login), Yelp (403), direct Tripadvisor pages (DataDome captcha after ~40 loads): dead. TA via image search now mostly duplicates.
 - Naver venue-name queries revived: At.mosphere 2,072, Cloud Fifty One 1,209 (business lunch for 6). Bing multilingual image search, TikTok creator mining: dead.
 - TOP NOW: Daum blog tab (search.daum.net/search?w=fusion&col=blog&DA=STC&p=1..3&q=…) surfaces ~1,400 Naver posts unseen by Naver search → At.mosphere 2,072, Cloud Fifty One ×2, Ling Ling 730. Queries: "두바이 레스토랑 디르함 총", "두바이 맛집 영수증", "두바이 <area/cuisine> 디르함". Tistory/Brunch dead.
+- RULE: add.py now rejects any bill DATED inside Ramadan (removed Scalini 11 Jun 2018 + Nusr-Et 9 Jun 2018).

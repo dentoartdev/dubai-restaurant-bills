@@ -13,6 +13,10 @@ RAM = re.compile(r"\b(suhoor|sohour|iftar|ramadan|سحور|فطور رمضان|�
 def num(x): return None if x in (None, "") else float(x)
 def slug(s): return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")[:40]
 bills = json.load(open(BJ))
+RAMD={2015:("06-18","07-16"),2016:("06-06","07-05"),2017:("05-27","06-24"),2018:("05-16","06-14"),2019:("05-06","06-03"),2020:("04-24","05-23"),2021:("04-13","05-12"),2022:("04-02","05-01"),2023:("03-23","04-20"),2024:("03-11","04-09"),2025:("03-01","03-29"),2026:("02-18","03-19")}
+def in_ram(d):
+    try: y=int(d[:4]); return y in RAMD and RAMD[y][0]<=d[5:10]<=RAMD[y][1]
+    except Exception: return False
 def check(b):
     errs = []
     for k in ("restaurant", "total", "source", "image_src"):
@@ -32,6 +36,7 @@ def check(b):
     text = " ".join([b.get("notes", "")] + [i.get("name", "") for i in items])
     itext = " ".join(i.get("name", "") for i in items)
     if ALC.search(itext): errs.append(f"alcohol word: {ALC.search(itext).group(0)}")
+    if in_ram(b.get("date") or ""): errs.append("date falls in Ramadan")
     if RAM.search(re.sub(r"not ramadan[^.;)]*", "", (text + " " + b.get("restaurant", "")), flags=re.I)): errs.append("Ramadan bill")
     if not os.path.exists(b["image_src"]): errs.append("image_src not found")
     # dedupe vs site
