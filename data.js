@@ -817,6 +817,49 @@ window.INVOICES = [
   "added": "2026-12-09"
  },
  {
+  "restaurant": "Uchi",
+  "area": "DIFC",
+  "date": "2025-12-21",
+  "date_source": "receipt",
+  "total": 701.92,
+  "covers": null,
+  "subtotal": 573.0,
+  "service": 57.3,
+  "vat": 31.52,
+  "fees": 40.11,
+  "items": [
+   {
+    "name": "GINGERALE",
+    "qty": 2,
+    "price": 60.0
+   },
+   {
+    "name": "TRUFFLE LOBSTER",
+    "qty": 1,
+    "price": 223.0
+   },
+   {
+    "name": "SPICY TACO EBI",
+    "qty": 1,
+    "price": 111.0
+   },
+   {
+    "name": "WAGYU SLIDERS",
+    "qty": 1,
+    "price": 179.0
+   }
+  ],
+  "source": "TikTok",
+  "source_url": "https://www.tiktok.com/@tastebuds_ae/photo/7586392187517111559",
+  "posted": "2025-12-21",
+  "notes": "Last slide of a photo carousel; first slide shows the Uchi Dubai sign. Restaurant name line at the top of the receipt is cut off (only TRN/phone 04 546 2607 visible); DIFC Authority fee line confirms DIFC. No alcohol.",
+  "math_note": "573.00 + 40.11 + 31.52 + 57.30 = 701.93; printed total 701.92 (0.01 rounding).",
+  "id": "uchi-2025-12-21-702",
+  "image": "images/uchi-2025-12-21-702.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
+ },
+ {
   "restaurant": "Ling Ling",
   "area": "Atlantis The Royal, Palm Jumeirah",
   "date": "2025-12-12",
@@ -1335,6 +1378,64 @@ window.INVOICES = [
   "added": "2026-12-09"
  },
  {
+  "restaurant": "Eugene Eugene (Eugene Eugene Restaurant LLC)",
+  "area": "Kempinski Mall of the Emirates",
+  "date": "2025-04-27",
+  "date_source": "receipt",
+  "total": 714.85,
+  "covers": 2,
+  "subtotal": 674.0,
+  "service": null,
+  "vat": 32.09,
+  "fees": 40.85,
+  "items": [
+   {
+    "name": "Crispy Calamari",
+    "qty": 1,
+    "price": 82.0
+   },
+   {
+    "name": "Grilled Eggplant Burrata",
+    "qty": 1,
+    "price": 75.0
+   },
+   {
+    "name": "Wagyu Ribeye",
+    "qty": 1,
+    "price": 375.0
+   },
+   {
+    "name": "Pomme Puree",
+    "qty": 1,
+    "price": 38.0
+   },
+   {
+    "name": "Coke Zero",
+    "qty": 1,
+    "price": 33.0
+   },
+   {
+    "name": "Evian Still 75Cl",
+    "qty": 1,
+    "price": 38.0
+   },
+   {
+    "name": "Goldberg Ginger Ale",
+    "qty": 1,
+    "price": 33.0
+   }
+  ],
+  "source": "TikTok",
+  "source_url": "https://www.tiktok.com/@tastebuds_ae/photo/7498055871491050759",
+  "posted": "2025-04-27",
+  "notes": "Last slide of a photo carousel. Dinner for 2, Sunday 20:47. Phone +971 4 (Dubai). Ginger ale is a soft drink. No alcohol.",
+  "math_note": "674.00 + municipality fee 40.85 = 714.85; VAT 32.09 printed as included.",
+  "id": "eugene-eugene-eugene-eugene-restaurant-l-2025-04-27-715",
+  "image": "images/eugene-eugene-eugene-eugene-restaurant-l-2025-04-27-715.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
+ },
+ {
   "restaurant": "Zuma",
   "area": "DIFC (Gate Village 6)",
   "date": "2025-04-02",
@@ -1676,6 +1777,89 @@ window.INVOICES = [
   "image": "images/sexy-fish-dubai-2025-01-29-1205.jpg",
   "alcohol": "None on the bill",
   "added": "2026-12-09"
+ },
+ {
+  "restaurant": "Trove Restaurant and Cafe L.L.C",
+  "area": "Dubai Mall",
+  "date": "2024-10-23",
+  "date_source": "receipt",
+  "total": 1038.0,
+  "covers": 3,
+  "subtotal": 1038.0,
+  "service": null,
+  "vat": null,
+  "fees": null,
+  "items": [
+   {
+    "name": "Large Still",
+    "qty": 2,
+    "price": 84.0
+   },
+   {
+    "name": "Truffle Fries",
+    "qty": 1,
+    "price": 85.0
+   },
+   {
+    "name": "French Fries",
+    "qty": 1,
+    "price": 46.0
+   },
+   {
+    "name": "Broccolini",
+    "qty": 1,
+    "price": 40.0
+   },
+   {
+    "name": "Dynamite Shrimp",
+    "qty": 1,
+    "price": 98.0
+   },
+   {
+    "name": "Edamame",
+    "qty": 1,
+    "price": 38.0
+   },
+   {
+    "name": "Organic Chicken Strips",
+    "qty": 1,
+    "price": 82.0
+   },
+   {
+    "name": "Chicken Alfredo Pasta",
+    "qty": 1,
+    "price": 110.0
+   },
+   {
+    "name": "Hey Margie (pizza)",
+    "qty": 1,
+    "price": 103.0
+   },
+   {
+    "name": "Tenderloin",
+    "qty": 1,
+    "price": 265.0
+   },
+   {
+    "name": "Coke Zero",
+    "qty": 1,
+    "price": 35.0
+   },
+   {
+    "name": "Home Made Ayran",
+    "qty": 2,
+    "price": 52.0
+   }
+  ],
+  "source": "Instagram",
+  "source_url": "https://www.instagram.com/p/DBgLla5tD4D/",
+  "posted": "2024-10",
+  "notes": "Turkish bill-posting account, photo of the printed tax invoice, GST 3, 23 Oct 2024 19:43. Prices VAT-inclusive (VAT 5% 49.43 printed, net 988.57). A watermark covers the server line only; all items and totals readable.",
+  "math_note": "Items sum 1038.00 = subtotal = total; VAT 49.43 included (net 988.57)",
+  "id": "trove-restaurant-and-cafe-l-l-c-2024-10-23-1038",
+  "image": "images/trove-restaurant-and-cafe-l-l-c-2024-10-23-1038.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-10"
  },
  {
   "restaurant": "Loona Dubai (AVA Team)",
