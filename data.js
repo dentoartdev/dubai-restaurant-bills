@@ -456,6 +456,69 @@ window.INVOICES = [
   "added": "2026-12-10"
  },
  {
+  "restaurant": "Mythos Kouzina & Grill",
+  "area": "",
+  "date": "2026-06-05",
+  "date_source": "receipt",
+  "total": 939.0,
+  "covers": 4,
+  "subtotal": 896.85,
+  "service": null,
+  "vat": 42.15,
+  "fees": null,
+  "items": [
+   {
+    "name": "Tyrokafteri",
+    "qty": 1,
+    "price": 39.0
+   },
+   {
+    "name": "Pita bread",
+    "qty": 1,
+    "price": 9.0
+   },
+   {
+    "name": "Fried calamari",
+    "qty": 1,
+    "price": 72.0
+   },
+   {
+    "name": "Greek salad",
+    "qty": 1,
+    "price": 57.0
+   },
+   {
+    "name": "Mixed Grill",
+    "qty": 2,
+    "price": 546.0
+   },
+   {
+    "name": "Galaktoboureko",
+    "qty": 1,
+    "price": 56.0
+   },
+   {
+    "name": "Ice cream",
+    "qty": 1,
+    "price": 34.0
+   },
+   {
+    "name": "Coca-cola zero",
+    "qty": 6,
+    "price": 126.0
+   }
+  ],
+  "source": "TikTok",
+  "source_url": "https://www.tiktok.com/@skintyaf/photo/7669799853244861703",
+  "posted": "2026-08-03",
+  "notes": "Greek restaurant, Dubai (04 phone, UAE TRN). 4 guests, Tbl 31, Chk 5549, 5 Jun 2026 7:10 PM. Prices inclusive of 5% VAT, 7% municipality fee and 10% service. Only drinks are Coca-Cola Zero. Only name on bill is the server's (first name + initial), no customer name.",
+  "math_note": "Line prices sum to 939.00; VAT-inclusive: total before VAT 896.85 + VAT 42.15 = 939.00.",
+  "id": "mythos-kouzina-grill-2026-06-05-939",
+  "image": "images/mythos-kouzina-grill-2026-06-05-939.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-11"
+ },
+ {
   "restaurant": "RSVP Restaurant",
   "area": "Box Park, Al Wasl Road",
   "date": "2026-05-31",
