@@ -89,3 +89,4 @@ Raw per-query log: `_incoming/LEARNINGS.md` (155+ lines).
 - 11 Dec: Arabic news route exhausted (only known viral bills). Google captchas after ~50 in-page queries; Bing junk; Yahoo Japan images works slowly. Tripadvisor caption searches ("Picture of" Dubai "total bill"/"dinner bill"/"bill for 6") = best remaining.
 - 11 Dec: Tripadvisor captions on Yahoo JP also near-drained (0 bills/2h; DDG script gets 0). Trying Google Maps review photos next.
 - 11 Dec: Google Maps signed-out = limited view (7 photos/5 reviews) → dead unless signed in. TikTok proven-venue deep dive: logged-out photo search caps at 24 results; venues exhausted.
+- 11 Dec: YouTube Gulf vlogs: 575 videos → 0 usable (wrong country/<600/alcohol). Only «أغلى مطعم في دبي»/«جربت مطعم فخم دبي» ever hit. Keep YT batches ≤60 videos; watch disk (frames filled 12GB).
