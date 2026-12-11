@@ -91,3 +91,4 @@ Raw per-query log: `_incoming/LEARNINGS.md` (155+ lines).
 - 11 Dec: Google Maps signed-out = limited view (7 photos/5 reviews) → dead unless signed in. TikTok proven-venue deep dive: logged-out photo search caps at 24 results; venues exhausted.
 - 11 Dec: YouTube Gulf vlogs: 575 videos → 0 usable (wrong country/<600/alcohol). Only «أغلى مطعم في دبي»/«جربت مطعم فخم دبي» ever hit. Keep YT batches ≤60 videos; watch disk (frames filled 12GB).
 - 11 Dec: Facebook/Threads/X/Snapchat via search engines = dead (0 bills; viral fakes, other countries). X via Yahoo JP site:x.com + api.fxtwitter.com works technically but yields nothing.
+- 11 Dec: "dubai <cuisine> restaurant review" (greek, iraqi) still yields fresh bills; Persian/Afghan/mandi/Emirati/Indian-fine/Pakistani/Moroccan/Syrian/Egyptian = 0. tk3/db.json holds all seen TikTok posts.
