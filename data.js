@@ -814,6 +814,68 @@ window.INVOICES = [
   "added": "2026-12-09"
  },
  {
+  "restaurant": "CHIC NONNA",
+  "area": "DIFC",
+  "date": "2026-02-13",
+  "date_source": "receipt",
+  "total": 744.8,
+  "covers": 2,
+  "subtotal": 665.0,
+  "service": null,
+  "vat": 33.25,
+  "fees": 46.55,
+  "items": [
+   {
+    "name": "Burrata & Tomatoes",
+    "qty": 1,
+    "price": 95.0
+   },
+   {
+    "name": "Tagliatelle Bolognese",
+    "qty": 1,
+    "price": 120.0
+   },
+   {
+    "name": "Porcini Mushroom Risotto",
+    "qty": 1,
+    "price": 140.0
+   },
+   {
+    "name": "Add 1gr Black Truffle @40.00",
+    "qty": 3,
+    "price": 120.0
+   },
+   {
+    "name": "Vg Pass Mojito @60.00",
+    "qty": 2,
+    "price": 120.0
+   },
+   {
+    "name": "Torta della Nonna",
+    "qty": 1,
+    "price": 70.0
+   },
+   {
+    "name": "Petit Four",
+    "qty": 2,
+    "price": 0.0
+   },
+   {
+    "name": "Petit Four Cioccolato",
+    "qty": 2,
+    "price": 0.0
+   }
+  ],
+  "source": "TikTok",
+  "source_url": "https://www.tiktok.com/@foodfindsdxb/photo/7607080213515701522",
+  "posted": "2026-02-15",
+  "notes": "Couple dinner (GST 2, birthday). 'Vg Pass Mojito' = virgin passion-fruit mojito (non-alcoholic). Fees = municipality fee 7%. Tip line left blank.",
+  "id": "chic-nonna-2026-02-13-745",
+  "image": "images/chic-nonna-2026-02-13-745.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-11"
+ },
+ {
   "restaurant": "Cloud Fifty One Cafe & Restaurant",
   "area": "Palm Jumeirah",
   "date": "2026-01-30",
@@ -2326,6 +2388,94 @@ window.INVOICES = [
   "image": "images/zuma-2025-04-02-1030.jpg",
   "alcohol": "None on the bill",
   "added": "2026-12-09"
+ },
+ {
+  "restaurant": "MAYABAY",
+  "area": "Jumeirah Al Naseem Hotel, Madinat Jumeirah",
+  "date": "2025-03-30",
+  "date_source": "receipt",
+  "total": 1731.52,
+  "covers": null,
+  "subtotal": 1546.0,
+  "service": null,
+  "vat": 185.52,
+  "fees": null,
+  "items": [
+   {
+    "name": "Surgiva Still (L)",
+    "qty": 2,
+    "price": 56.0
+   },
+   {
+    "name": "Tom Yam Kung",
+    "qty": 1,
+    "price": 65.0
+   },
+   {
+    "name": "Dtom Khaa Prawns",
+    "qty": 1,
+    "price": 60.0
+   },
+   {
+    "name": "Dtom Khaa Chicken",
+    "qty": 1,
+    "price": 50.0
+   },
+   {
+    "name": "Veg Sp. Roll",
+    "qty": 1,
+    "price": 55.0
+   },
+   {
+    "name": "Veg Gyoza",
+    "qty": 1,
+    "price": 45.0
+   },
+   {
+    "name": "St. Caviar Kung",
+    "qty": 1,
+    "price": 165.0
+   },
+   {
+    "name": "St. Xiao Bao",
+    "qty": 1,
+    "price": 65.0
+   },
+   {
+    "name": "Chicken Kushi",
+    "qty": 1,
+    "price": 115.0
+   },
+   {
+    "name": "Pad Chicken",
+    "qty": 1,
+    "price": 115.0
+   },
+   {
+    "name": "Lamb Cutlet",
+    "qty": 1,
+    "price": 275.0
+   },
+   {
+    "name": "Roast Duck",
+    "qty": 1,
+    "price": 425.0
+   },
+   {
+    "name": "Papaya Salad",
+    "qty": 1,
+    "price": 55.0
+   }
+  ],
+  "source": "TikTok",
+  "source_url": "https://www.tiktok.com/@3bood.eats/photo/7488483164051033352",
+  "posted": "2025-04-01",
+  "notes": "Photo-carousel review, bill is slide 11. Only drink is still water. Guest count partly hidden by a caption overlay (GST 4?). VAT and municipality fee printed as one combined line (12%).",
+  "math_note": "185.52 = VAT + municipality fee combined on one line (12% of 1,546).",
+  "id": "mayabay-2025-03-30-1732",
+  "image": "images/mayabay-2025-03-30-1732.jpg",
+  "alcohol": "None on the bill",
+  "added": "2026-12-11"
  },
  {
   "restaurant": "Le Petit Beefbar (MB Hospitality Limited)",
