@@ -93,3 +93,4 @@ Raw per-query log: `_incoming/LEARNINGS.md` (155+ lines).
 - 11 Dec: Facebook/Threads/X/Snapchat via search engines = dead (0 bills; viral fakes, other countries). X via Yahoo JP site:x.com + api.fxtwitter.com works technically but yields nothing.
 - 11 Dec: "dubai <cuisine> restaurant review" (greek, iraqi) still yields fresh bills; Persian/Afghan/mandi/Emirati/Indian-fine/Pakistani/Moroccan/Syrian/Egyptian = 0. tk3/db.json holds all seen TikTok posts.
 - 11 Dec: TikTok cuisine sweep #4 (~200 queries, 72 cuisines) = 0 bills; then TikTok blocked search ("No results") for 35+ min after ~200 rapid queries. Pace ≤1 query/15s, 5-min pause every 60.
+- 11 Dec: slow-paced TikTok (1 query/15s) never got blocked over 2h; ~1 bill per 100 "<restaurant> dubai review" queries on fresh venue names. Next: hotel restaurant names.
